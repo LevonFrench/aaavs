@@ -1,0 +1,29 @@
+[
+  {
+    "name": "hash mismatch outside retained pixel samples is unverified",
+    "candidateHash": "candidate-frame",
+    "baselineHash": "baseline-frame",
+    "baselineAgainHash": "baseline-frame",
+    "candidateDiff": null,
+    "baselineNoiseDiff": null,
+    "expected": "unverified"
+  },
+  {
+    "name": "candidate variation within measured SwiftShader noise is tolerated",
+    "candidateHash": "candidate-frame",
+    "baselineHash": "baseline-frame",
+    "baselineAgainHash": "baseline-again",
+    "candidateDiff": { "max": 2, "off": 0.02 },
+    "baselineNoiseDiff": { "max": 2, "off": 0.03 },
+    "expected": "noise"
+  },
+  {
+    "name": "candidate variation beyond measured noise fails",
+    "candidateHash": "candidate-frame",
+    "baselineHash": "baseline-frame",
+    "baselineAgainHash": "baseline-again",
+    "candidateDiff": { "max": 3, "off": 0.02 },
+    "baselineNoiseDiff": { "max": 2, "off": 0.03 },
+    "expected": "regression"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  "Preset taxonomy PASS: 18-category table, synthetic and parsed presets, boundaries, ordering, robustness, confidence, titles, payload allowlist; corpus bands skipped (private collection opt-in disabled).",
+  "SKIPPED native conformance: AAAVSLibrary.h / AAAVSView.cpp (native sources absent)",
+  "SKIPPED native conformance: AAAVSTransitionNames.h (native sources absent)",
+  "SKIPPED native conformance: AAAVSView.cpp settings (native sources absent)",
+  "SKIPPED native conformance: AAAVSView.cpp stored values (native sources absent)",
+  "SKIPPED native conformance: AAAVSView.cpp transition menus (native sources absent)",
+  "SKIPPED private collection: Dynamic Movement GPU private preset audit (set AAAVS_PRIVATE_COLLECTION=1 for checks that need the development corpus)",
+  "SKIPPED private collection: GPU effects private preset audit (set AAAVS_PRIVATE_COLLECTION=1 for checks that need the development corpus)",
+  "SKIPPED private collection: Movement EEL GPU private preset audit (set AAAVS_PRIVATE_COLLECTION=1 for checks that need the development corpus)",
+  "SKIPPED private collection: local BMP corpus compatibility (set AAAVS_PRIVATE_COLLECTION=1 for checks that need the development corpus)",
+  "SKIPPED private collection: local preset source invariants (set AAAVS_PRIVATE_COLLECTION=1 for checks that need the development corpus)",
+  "SKIPPED private collection: resident Dynamic Movement GPU private preset audit (set AAAVS_PRIVATE_COLLECTION=1 for checks that need the development corpus)",
+  "SKIPPED private collection: taxonomy corpus bands (set AAAVS_PRIVATE_COLLECTION=1 for checks that need the development corpus)",
+  "avs preset sources: 124 bundled, shared lazy live/offline snapshots and personal refresh passed; private local catalog checks skipped (opt-in disabled or files absent)"
+]

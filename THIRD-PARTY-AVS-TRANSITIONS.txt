@@ -1,0 +1,2 @@
+The AVS engine port includes code derived from Nullsoft vis_avs under the BSD-3-Clause terms.
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the complete scope and license text.

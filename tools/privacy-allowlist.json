@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "path": "show-assets/fonts/library/audiowide/OFL.txt",
+      "kind": "public-email",
+      "sha256": "75de6ed4cc0b4aa1f2806b6e4aaa0cd3e3073a92f5b8cbbb4a7374504dc8c554",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/cinzeldecorative/OFL.txt",
+      "kind": "public-email",
+      "sha256": "3b6ab71a091f26379cc13688cda85e6025b25504e2c0154ae892b0755dba6b7f",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/creepster/OFL.txt",
+      "kind": "public-email",
+      "sha256": "17ad5c107adedaf33ae62996eb8014e34c64921db4ff1a98e77590b32fb0819a",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/imfellenglish/OFL.txt",
+      "kind": "public-email",
+      "sha256": "bc36c8c3b410c7db48a52425cfde8793967c414932343aa9645eb6b50f9b8460",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/metalmania/OFL.txt",
+      "kind": "public-email",
+      "sha256": "5559ffe35acff33707d40fc2996b58f0218fb16913e914a2841d2bbba8e8ad44",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/monoton/OFL.txt",
+      "kind": "public-email",
+      "sha256": "685f3e2e2160ce8ca4c441f171356bb8b67d9c55a1693b8796818afd78dde6e4",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/newrocker/OFL.txt",
+      "kind": "public-email",
+      "sha256": "63b022b054c70e4a14ba88cb059af9845144965af37d8dd2a0c4b33f35ab7b24",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/newrocker/OFL.txt",
+      "kind": "public-email",
+      "sha256": "3ee7eaee1a91773c5fa6f89e25e161fa897d606e23c6435c81c6489ecba0f963",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/newrocker/OFL.txt",
+      "kind": "public-email",
+      "sha256": "bfa87b3f11dd3b6eaba4f6b2c0f63ffa042b2d2dc6072be05128a9a53f6a70bd",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/pressstart2p/OFL.txt",
+      "kind": "public-email",
+      "sha256": "bb3b85c1bf8b39325c4b8a4a09bcf96182db68b8c2d3dc55525335aadd713e13",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/rubikmonoone/OFL.txt",
+      "kind": "public-email",
+      "sha256": "9b93a584b20c1afb7f436961d37c5faf7782135ecc5d7bada93f67a62b4ced00",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/sharetechmono/OFL.txt",
+      "kind": "public-email",
+      "sha256": "255d5522c6c97780060ebe3cb801def62d8cf5ae096438a0b0faaf67136ddc80",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    },
+    {
+      "path": "show-assets/fonts/library/vt323/OFL.txt",
+      "kind": "public-email",
+      "sha256": "fcd3a4ca4fc866327158704adbc5fc81b7e4e769e03189fb3e75cb1edd1b03f3",
+      "reason": "Public font designer contact reproduced from this font family OFL licence."
+    }
+  ]
+}

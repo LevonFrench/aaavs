@@ -1,0 +1,47 @@
+/.private/
+node_modules/
+dist/
+.tmp/
+/.local/
+__pycache__/
+*.py[cod]
+avs presets/
+
+# Golden-image failure artefacts. The baselines themselves are committed.
+tools/golden/*.actual.png
+tools/golden/*.diff.png
+
+# Private material never lives in this repo; guard against accidental copies.
+show-assets-private/
+
+# Stills tool default output (tools/render-show-stills.mjs); pass --out for anything kept
+.show-stills/
+
+# Music folders added from the Player's Music browser (machine-local paths)
+/music-folders.json
+/lyrics/
+# Font library contact sheet (tools/font-contact-sheet.mjs)
+show-assets/fonts/library/contact-sheet.html
+
+# Local media, account configuration, packages and reports must not be committed.
+/mp3/
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.ogg
+*.opus
+*.aac
+*.wma
+*.lrc
+*.webm
+*.mp4
+*.mkv
+.env
+.env.*
+/release/
+/releases/
+*.zip
+/show-packs/
+/reports/
+

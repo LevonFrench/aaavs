@@ -1,0 +1,87 @@
+import assert from 'node:assert/strict';
+import {build} from 'esbuild';
+import {createServer,request} from 'node:http';
+import {mkdtemp,readFile,rm,symlink} from 'node:fs/promises';
+import {tmpdir} from 'node:os';import {join} from 'node:path';
+import {createSpotifyHandler,verifier,challenge,privatePath} from './spotify-server.mjs';
+const load=async path=>{const b=await build({entryPoints:[path],bundle:true,format:'esm',write:false});return import('data:text/javascript;base64,'+Buffer.from(b.outputFiles[0].text).toString('base64'));};
+const {CaptureClock,LiveCapture,latencyEstimate,syncOffset}=await load('src/live-capture.ts');
+const {RollingLiveMap}=await load('src/live-analysis.ts');
+const {NowPlayingPublisher,parseNowPlaying}=await load('src/spotify-now-playing.ts');
+const {createHostTrackStore}=await load('src/show/track-host.ts');
+const {lookupTrackLyrics}=await load('src/lyrics-online.ts');
+let lyricCalls=0;const lyricFetch=async(url,init)=>{lyricCalls++;assert.equal(JSON.parse(init.body).op,'lookup-live-lyrics');return {ok:true,json:async()=>({type:'lyrics',text:'[00:01.00]Original fixture lyric'})};};
+assert.equal(await lookupTrackLyrics({basename:null,title:'Fixture'},false,new AbortController().signal,lyricFetch,true),null);assert.equal(lyricCalls,0);
+assert.ok(await lookupTrackLyrics({basename:null,title:'Fixture'},true,new AbortController().signal,lyricFetch,true));assert.equal(lyricCalls,1);
+const {adaptiveTiming}=await load('src/transition-structure.ts');
+const {MpcAutoDirector}=await load('src/mpc-auto-director.ts');
+const defaultDirector=new MpcAutoDirector(),liveDirector=new MpcAutoDirector(),delayed=[{time:.6,pcm:new Float32Array(1152).fill(.1)}];
+defaultDirector.update(1,true,delayed[0].pcm,delayed);liveDirector.update(1,true,delayed[0].pcm,delayed,false,0,.75);
+assert.equal(defaultDirector.energy,0);assert.ok(liveDirector.energy>0,'positive sync offset does not discard all tempo-estimator audio');
+
+const clock=new CaptureClock();clock.start(100);assert.equal(clock.at(100.2),.20000000000000284);assert.ok(clock.at(100.3,-300)>=.2);assert.ok(clock.at(100.4,300)>.69);assert.ok(clock.at(100.5,0)>.69);clock.start(200);assert.equal(clock.at(200),0);
+assert.equal(syncOffset(999),300);assert.equal(syncOffset(-999),-300);assert.equal(syncOffset(NaN),0);
+const estimate=latencyEstimate({sampleRate:48000,baseLatency:.01,outputLatency:.02});assert.ok(Math.abs(estimate.totalMs-42)<1e-6);assert.equal(estimate.bufferMs,12);
+const track=()=>({readyState:'live',stops:0,listeners:{},stop(){this.stops++;this.readyState='ended';},addEventListener(t,fn){this.listeners[t]=fn;}});
+const video=track(),audio=track(),stream={getTracks:()=>[video,audio],getVideoTracks:()=>[video],getAudioTracks:()=>[audio]};
+const savedStream=globalThis.MediaStream;globalThis.MediaStream=class{constructor(tracks){this.tracks=tracks;}};
+let connects=0,disconnects=0,ended=0;
+const context={createMediaStreamSource:s=>{assert.deepEqual(s.tracks,[audio]);return {connect:()=>connects++,disconnect:()=>disconnects++};}};
+const live=new LiveCapture(()=>ended++);
+try{
+ await live.start(context,{}, {getDisplayMedia:async options=>{assert.deepEqual(options,{audio:true,video:true});return stream;}});
+ assert.equal(video.stops,1);assert.equal(audio.stops,0);assert.equal(connects,1);audio.listeners.ended();assert.equal(audio.stops,1);assert.equal(ended,1);assert.equal(disconnects,1);live.stop();assert.equal(audio.stops,1);
+ await assert.rejects(live.start(context,{}, {getDisplayMedia:async()=>({getTracks:()=>[],getVideoTracks:()=>[],getAudioTracks:()=>[]})}),/No shared audio/);
+ let resolve;const old=live.start(context,{}, {getDisplayMedia:()=>new Promise(r=>resolve=r)});live.stop();const cancelled=track();resolve({getTracks:()=>[cancelled],getVideoTracks:()=>[],getAudioTracks:()=>[cancelled]});assert.equal(await old,false);assert.equal(cancelled.stops,1);
+}finally{if(savedStream===undefined)delete globalThis.MediaStream;else globalThis.MediaStream=savedStream;}
+const rolling=new RollingLiveMap(),pcm=new Float32Array(1152);
+for(let t=0;t<15;t+=.1)rolling.push(t,pcm.fill(t<8?.02:.2));assert.equal(rolling.map(15,{locked:true,bpm:120,phase:0}),null);
+for(let t=15;t<20;t+=.1)rolling.push(t,pcm.fill(.2));assert.equal(rolling.map(20,{locked:false,bpm:120,phase:0}),null);assert.ok(rolling.map(20,{locked:true,bpm:120,phase:0}));
+for(let t=20;t<400;t+=.1)rolling.push(t,pcm.fill(t%10<5?.02:.2));assert.ok(rolling.size<=240);rolling.push(401,pcm,true);assert.equal(rolling.map(401,{locked:true,bpm:120,phase:0}),null);
+const flat=new RollingLiveMap();for(let t=0;t<25;t+=.1)flat.push(t,pcm.fill(.1));assert.equal(flat.map(25,{locked:true,bpm:120,phase:0}),null);
+assert.equal(adaptiveTiming(null,10,31,77,3),null,'missing map selects the existing seeded-cycle fallback');
+const store=createHostTrackStore(),publish=new NowPlayingPublisher(store);
+const fixture={item:{type:'track',id:'track-a',name:'Paper Satellites',duration_ms:120000,artists:[{name:'Fixture'}],album:{name:'Album'}},is_playing:true,progress_ms:10000};
+const parsed=parseNowPlaying(fixture,1000);assert.equal(parsed.duration,120);assert.equal(parsed.progress,10);assert.equal(parseNowPlaying({...fixture,item:{...fixture.item,type:'episode'}}),null);assert.equal(parseNowPlaying({...fixture,progress_ms:null}),null);
+assert.equal(publish.publish(parsed,50,42,10),true);assert.equal(store.track.title,'Paper Satellites');assert.equal(store.track.album,'Album');assert.ok(Math.abs(store.playbackAt(51)-10.968)<1e-6);
+const revision=store.track.revision;assert.equal(publish.publish({...parsed,progress:13},53,42,10),false);assert.equal(store.track.revision,revision);assert.equal(store.playback.trackStart,50);
+const anchor=store.playbackAt(54);publish.publish({...parsed,progress:14.6},54,42,10);assert.ok(Math.abs(store.playbackAt(54)-anchor)<1e-6,'small poll corrections do not jump');assert.ok(Math.abs(store.playbackAt(56)-16.568)<1e-6,'correction settles after two seconds');
+store.setSidecar(publish.token,{lyrics:'old'});assert.equal(publish.publish({...parsed,id:'b',title:'Next'},56,42,0),true);assert.equal(store.track.lyrics,null);assert.equal(store.playback.trackStart,56);publish.publish(null,57,42,0);assert.equal(store.track.title,null);assert.equal(store.playback,null);
+assert.equal(challenge('dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk'),'E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM');assert.match(verifier(),/^[A-Za-z0-9_-]{43}$/);assert.notEqual(verifier(),verifier());
+for(const p of ['/.private/spotify.json','/.git/config','/alias/.private/file','/a\\.private\\file'])assert.ok(privatePath(p));assert.equal(privatePath('/dist/player.js'),false);
+const temp=await mkdtemp(join(tmpdir(),'aaavs-spotify-check-')),file=join(temp,'private','tokens.json');
+let now=100000,tokenCalls=0,playCalls=0,mode='playing',current='fixture-access',origin;
+const mockFetch=async(url,options)=>{
+ if(url.endsWith('/api/token')){tokenCalls++;assert.equal(options.method,'POST');assert.ok(options.body.get('code_verifier')||options.body.get('refresh_token'));assert.ok(!String(url).includes('fixture-access'));current='fixture-access-'+tokenCalls;return Response.json({access_token:current,refresh_token:'fixture-refresh',expires_in:60});}
+ assert.equal(url,'https://api.spotify.com/v1/me/player/currently-playing');assert.equal(options.headers.Authorization,'Bearer '+current);playCalls++;
+ if(mode==='rate')return new Response(null,{status:429,headers:{'Retry-After':'30'}});
+ if(mode==='empty')return new Response(null,{status:204});
+ if(mode==='error')throw Error('fixture-access must not leak');
+ return Response.json({...fixture,access_token:'fixture-access',refresh_token:'fixture-refresh',scope:'private'});
+};
+const handler=createSpotifyHandler({file,origin:()=>origin,fetchImpl:mockFetch,now:()=>now});
+const server=createServer(async(req,res)=>{if(!await handler(req,res)){res.writeHead(404);res.end();}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));origin='http://127.0.0.1:'+server.address().port;
+const api=async(path,body,headers={})=>{const response=await fetch(origin+path,{method:body?'POST':'GET',headers:body?{Origin:origin,'Content-Type':'application/json',...headers}:headers,body:body?JSON.stringify(body):undefined,redirect:'manual'});const text=await response.text();assert.ok(!text.includes('fixture-access')&&!text.includes('fixture-refresh'),'tokens never echoed');return {response,body:text?JSON.parse(text):null};};
+try{
+ assert.equal((await api('/api/aaavs/spotify/status')).body.connected,false);
+ assert.equal((await api('/api/aaavs/spotify/connect',{clientId:'a'.repeat(32)},{Origin:'http://evil.test'})).response.status,403);
+ assert.equal(await new Promise((resolve,reject)=>{const req=request(origin+'/api/aaavs/spotify/status',{headers:{Host:'evil.test'}},res=>{res.resume();res.on('end',()=>resolve(res.statusCode));});req.on('error',reject);req.end();}),403);
+ assert.equal((await api('/api/aaavs/spotify/connect',{clientId:'invalid'})).response.status,400);
+ const auth=(await api('/api/aaavs/spotify/connect',{clientId:'a'.repeat(32)})).body.authorizeUrl,u=new URL(auth);
+ assert.equal(u.searchParams.get('code_challenge_method'),'S256');assert.equal(u.searchParams.get('scope'),'user-read-currently-playing user-read-playback-state');assert.equal(u.searchParams.get('redirect_uri'),origin+'/spotify-callback');assert.equal(u.searchParams.has('code_verifier'),false);
+ assert.equal((await api('/spotify-callback?code=fixture-code&state=wrong')).response.status,400);
+ const callback=await api('/spotify-callback?code=fixture-code&state='+u.searchParams.get('state'));assert.equal(callback.response.status,303);assert.equal(callback.response.headers.get('location'),'/spotify-connected');
+ const done=await fetch(origin+'/spotify-connected');assert.ok((await done.text()).includes('Close this window'));assert.ok(done.headers.get('content-security-policy').includes("default-src 'none'"));
+ assert.equal((await api('/spotify-callback?code=fixture-code&state='+u.searchParams.get('state'))).response.status,400,'one-use state');
+ const status=(await api('/api/aaavs/spotify/status')).body;assert.deepEqual(Object.keys(status),['connected','redirectUri']);assert.equal(status.connected,true);
+ const stored=JSON.parse(await readFile(file,'utf8'));assert.equal(stored.access_token,current);
+ let body=(await api('/api/aaavs/spotify/now-playing?live=1')).body;assert.equal(body.track.item.name,fixture.item.name);assert.equal(body.track.access_token,undefined);assert.equal(playCalls,1);
+ await api('/api/aaavs/spotify/now-playing?live=1');assert.equal(playCalls,1,'3s cache');now+=3100;await Promise.all([api('/api/aaavs/spotify/now-playing?live=1'),api('/api/aaavs/spotify/now-playing?live=1')]);assert.equal(playCalls,2,'single-flight poll');
+ now+=35000;await api('/api/aaavs/spotify/now-playing?live=1');assert.equal(tokenCalls,2,'refresh before expiry');
+ now+=3100;mode='rate';await api('/api/aaavs/spotify/now-playing?live=1');const calls=playCalls;now+=5000;await api('/api/aaavs/spotify/now-playing?live=1');assert.equal(playCalls,calls,'Retry-After honoured');
+ now+=31000;mode='empty';assert.equal((await api('/api/aaavs/spotify/now-playing?live=1')).body.track,null);
+ now+=16000;mode='error';assert.equal((await api('/api/aaavs/spotify/now-playing?live=1')).response.status,502);
+ await api('/api/aaavs/spotify/disconnect',{});assert.equal((await api('/api/aaavs/spotify/status')).body.connected,false);await assert.rejects(readFile(file),{code:'ENOENT'});
+}finally{await new Promise(r=>server.close(r));await rm(temp,{recursive:true,force:true});}
+console.log('Live capture CPU checks PASS: monotonic clock/offset, audio-only lifecycle/cancellation, analysis-only bounded history/confidence, metadata/progress/lyrics tokens, RFC PKCE vector, loopback/origin gates, mock auth/refresh/retry/backoff, token response allowlist and disconnect. No browser, GPU or account flow.');

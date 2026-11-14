@@ -1,0 +1,1345 @@
+[
+ {
+  "id": "anton",
+  "family": "Anton",
+  "files": [
+   "Anton-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "tall condensed impact; the default \"one word fills the screen\" face",
+  "designer": "Vernon Adams",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/anton",
+  "bytes": 170812
+ },
+ {
+  "id": "bebasneue",
+  "family": "Bebas Neue",
+  "files": [
+   "BebasNeue-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "all-caps condensed; clean titles and section names",
+  "designer": "Ryoichi Tsunekawa",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bebasneue",
+  "bytes": 61400
+ },
+ {
+  "id": "bigshoulders",
+  "family": "Big Shoulders",
+  "files": [
+   "BigShoulders[opsz,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "opsz",
+    "min": 10,
+    "max": 72
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "display"
+  ],
+  "why": "Chicago-industrial condensed, variable weight and optical size",
+  "designer": "Patric King",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bigshoulders",
+  "bytes": 320800
+ },
+ {
+  "id": "archivoblack",
+  "family": "Archivo Black",
+  "files": [
+   "ArchivoBlack-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "heavy grotesk for bold display titles",
+  "designer": "Omnibus-Type",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/archivoblack",
+  "bytes": 90988
+ },
+ {
+  "id": "rubikmonoone",
+  "family": "Rubik Mono One",
+  "files": [
+   "RubikMonoOne-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "wide monospaced caps; blocky scoreboard look",
+  "designer": "Hubert and Fischer",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/rubikmonoone",
+  "bytes": 141088
+ },
+ {
+  "id": "bungee",
+  "family": "Bungee",
+  "files": [
+   "Bungee-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "vertical-friendly signage caps (also stacks top to bottom)",
+  "designer": "David Jonathan Ross",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bungee",
+  "bytes": 118996
+ },
+ {
+  "id": "bungeeshade",
+  "family": "Bungee Shade",
+  "files": [
+   "BungeeShade-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "Bungee with a built-in 3D shade layer",
+  "designer": "David Jonathan Ross",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bungeeshade",
+  "bytes": 304936
+ },
+ {
+  "id": "monoton",
+  "family": "Monoton",
+  "files": [
+   "Monoton-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "neon tube inline; club-sign glow",
+  "designer": "Vernon Adams",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/monoton",
+  "bytes": 51604
+ },
+ {
+  "id": "unbounded",
+  "family": "Unbounded",
+  "files": [
+   "Unbounded[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 200,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "display"
+  ],
+  "why": "wide rounded geometric, variable weight; modern festival poster",
+  "designer": "NaN",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/unbounded",
+  "bytes": 778272
+ },
+ {
+  "id": "climatecrisis",
+  "family": "Climate Crisis",
+  "files": [
+   "ClimateCrisis[YEAR].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "YEAR",
+    "min": 1979,
+    "max": 2050
+   }
+  ],
+  "mood": [
+   "display"
+  ],
+  "why": "variable \"year\" axis melts the letters; animate it with energy",
+  "designer": "Daniel Coull, Eino Korkala",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/climatecrisis",
+  "bytes": 3601356
+ },
+ {
+  "id": "bricolagegrotesque",
+  "family": "Bricolage Grotesque",
+  "files": [
+   "BricolageGrotesque[opsz,wdth,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "opsz",
+    "min": 12,
+    "max": 96
+   },
+   {
+    "tag": "wdth",
+    "min": 75,
+    "max": 100
+   },
+   {
+    "tag": "wght",
+    "min": 200,
+    "max": 800
+   }
+  ],
+  "mood": [
+   "display"
+  ],
+  "why": "quirky variable grotesk with width and optical size",
+  "designer": "Mathieu Triay",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque",
+  "bytes": 408496
+ },
+ {
+  "id": "oi",
+  "family": "Oi",
+  "files": [
+   "Oi-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "display"
+  ],
+  "why": "absurdly fat display; a single word on a drop",
+  "designer": "Kostas Bartsokas",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/oi",
+  "bytes": 554780
+ },
+ {
+  "id": "syne",
+  "family": "Syne",
+  "files": [
+   "Syne[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 800
+   }
+  ],
+  "mood": [
+   "display"
+  ],
+  "why": "art-gallery grotesk that gets wild at heavy weights",
+  "designer": "Bonjour Monde, Lucas Descroix, George Triantafyllakos",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/syne",
+  "bytes": 146980
+ },
+ {
+  "id": "orbitron",
+  "family": "Orbitron",
+  "files": [
+   "Orbitron[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "tech"
+  ],
+  "why": "the sci-fi HUD classic",
+  "designer": "Matt McInerney",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/orbitron",
+  "bytes": 38576
+ },
+ {
+  "id": "michroma",
+  "family": "Michroma",
+  "files": [
+   "Michroma-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "tech"
+  ],
+  "why": "wide Microgramma-style; instrument panels",
+  "designer": "Vernon Adams",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/michroma",
+  "bytes": 64344
+ },
+ {
+  "id": "audiowide",
+  "family": "Audiowide",
+  "files": [
+   "Audiowide-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "tech"
+  ],
+  "why": "rounded techno; rave-flyer energy",
+  "designer": "Astigmatic",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/audiowide",
+  "bytes": 69916
+ },
+ {
+  "id": "zendots",
+  "family": "Zen Dots",
+  "files": [
+   "ZenDots-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "tech"
+  ],
+  "why": "dotted futurist caps",
+  "designer": "Yoshimichi Ohira",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/zendots",
+  "bytes": 37112
+ },
+ {
+  "id": "tektur",
+  "family": "Tektur",
+  "files": [
+   "Tektur[wdth,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 75,
+    "max": 100
+   },
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "tech"
+  ],
+  "why": "angular variable width; mecha HUD",
+  "designer": "Adam Jagosz",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/tektur",
+  "bytes": 163160
+ },
+ {
+  "id": "chakrapetch",
+  "family": "Chakra Petch",
+  "files": [
+   "ChakraPetch-Bold.ttf",
+   "ChakraPetch-ExtraLight.ttf",
+   "ChakraPetch-Light.ttf",
+   "ChakraPetch-Medium.ttf",
+   "ChakraPetch-Regular.ttf",
+   "ChakraPetch-SemiBold.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "tech"
+  ],
+  "why": "squared Thai-Latin tech face",
+  "designer": "Cadson Demak",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/chakrapetch",
+  "bytes": 472012
+ },
+ {
+  "id": "saira",
+  "family": "Saira",
+  "files": [
+   "Saira[wdth,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wdth",
+    "min": 50,
+    "max": 125
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "tech"
+  ],
+  "why": "variable width 50–125: one family from condensed to extended",
+  "designer": "Omnibus-Type",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/saira",
+  "bytes": 483700
+ },
+ {
+  "id": "sairastencilone",
+  "family": "Saira Stencil One",
+  "files": [
+   "SairaStencilOne-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "tech"
+  ],
+  "why": "stencilled Saira; warning panels",
+  "designer": "Hector Gatti, Omnibus-Type",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/sairastencilone",
+  "bytes": 109944
+ },
+ {
+  "id": "majormonodisplay",
+  "family": "Major Mono Display",
+  "files": [
+   "MajorMonoDisplay-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "tech"
+  ],
+  "why": "thin monospaced display with odd lowercase-in-caps",
+  "designer": "Emre Parlak",
+  "category": "MONOSPACE",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/majormonodisplay",
+  "bytes": 126788
+ },
+ {
+  "id": "spacegrotesk",
+  "family": "Space Grotesk",
+  "files": [
+   "SpaceGrotesk[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 300,
+    "max": 700
+   }
+  ],
+  "mood": [
+   "tech"
+  ],
+  "why": "tech grotesk for small UI copy in shows",
+  "designer": "Florian Karsten",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/spacegrotesk",
+  "bytes": 136676
+ },
+ {
+  "id": "spacemono",
+  "family": "Space Mono",
+  "files": [
+   "SpaceMono-Bold.ttf",
+   "SpaceMono-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "readout"
+  ],
+  "why": "retro-futurist mono",
+  "designer": "Colophon Foundry",
+  "category": "MONOSPACE",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/spacemono",
+  "bytes": 197588
+ },
+ {
+  "id": "jetbrainsmono",
+  "family": "JetBrains Mono",
+  "files": [
+   "JetBrainsMono[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 800
+   }
+  ],
+  "mood": [
+   "readout"
+  ],
+  "why": "crisp variable mono; tabular digits",
+  "designer": "JetBrains, Philipp Nurullin, Konstantin Bulenkov",
+  "category": "MONOSPACE",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/jetbrainsmono",
+  "bytes": 187208
+ },
+ {
+  "id": "sharetechmono",
+  "family": "Share Tech Mono",
+  "files": [
+   "ShareTechMono-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "readout"
+  ],
+  "why": "terminal readout",
+  "designer": "Carrois Apostrophe",
+  "category": "MONOSPACE",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/sharetechmono",
+  "bytes": 43272
+ },
+ {
+  "id": "kodemono",
+  "family": "Kode Mono",
+  "files": [
+   "KodeMono[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 700
+   }
+  ],
+  "mood": [
+   "readout"
+  ],
+  "why": "variable-weight code mono with character",
+  "designer": "Isa Ozler",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/kodemono",
+  "bytes": 59968
+ },
+ {
+  "id": "vt323",
+  "family": "VT323",
+  "files": [
+   "VT323-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "readout"
+  ],
+  "why": "VT320 terminal bitmap",
+  "designer": "Peter Hull",
+  "category": "MONOSPACE",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/vt323",
+  "bytes": 153116
+ },
+ {
+  "id": "handjet",
+  "family": "Handjet",
+  "files": [
+   "Handjet[ELGR,ELSH,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "ELGR",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "tag": "ELSH",
+    "min": 0,
+    "max": 16
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "readout"
+  ],
+  "why": "variable element shape and grid: LED, dot-matrix and segment readouts from one file",
+  "designer": "Rosetta, David Březina",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/handjet",
+  "bytes": 283912
+ },
+ {
+  "id": "pressstart2p",
+  "family": "Press Start 2P",
+  "files": [
+   "PressStart2P-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "pixel"
+  ],
+  "why": "the 8-bit arcade face",
+  "designer": "CodeMan38",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/pressstart2p",
+  "bytes": 118204
+ },
+ {
+  "id": "silkscreen",
+  "family": "Silkscreen",
+  "files": [
+   "Silkscreen-Bold.ttf",
+   "Silkscreen-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "pixel"
+  ],
+  "why": "tiny crisp pixel caps; HUD labels",
+  "designer": "Jason Kottke",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/silkscreen",
+  "bytes": 62852
+ },
+ {
+  "id": "pixelifysans",
+  "family": "Pixelify Sans",
+  "files": [
+   "PixelifySans[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 700
+   }
+  ],
+  "mood": [
+   "pixel"
+  ],
+  "why": "variable-weight pixel sans",
+  "designer": "Stefie Justprince",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/pixelifysans",
+  "bytes": 79160
+ },
+ {
+  "id": "jersey10",
+  "family": "Jersey 10",
+  "files": [
+   "Jersey10-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "pixel"
+  ],
+  "why": "chunky sports-jersey pixel numbers",
+  "designer": "Sarah Cadigan-Fried",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/jersey10",
+  "bytes": 77732
+ },
+ {
+  "id": "micro5",
+  "family": "Micro 5",
+  "files": [
+   "Micro5-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "pixel"
+  ],
+  "why": "micro 5-pixel face for dense HUDs",
+  "designer": "Sarah Cadigan-Fried",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/micro5",
+  "bytes": 53936
+ },
+ {
+  "id": "tiny5",
+  "family": "Tiny5",
+  "files": [
+   "Tiny5-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "pixel"
+  ],
+  "why": "another 5-pixel face, wider",
+  "designer": "Stefan Schmidt",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/tiny5",
+  "bytes": 132124
+ },
+ {
+  "id": "sixtyfour",
+  "family": "Sixtyfour",
+  "files": [
+   "Sixtyfour[BLED,SCAN].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "BLED",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "SCAN",
+    "min": -53,
+    "max": 100
+   }
+  ],
+  "mood": [
+   "pixel"
+  ],
+  "why": "C64-style with variable scanline and bleed axes",
+  "designer": "Jens Kutílek",
+  "category": "MONOSPACE",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/sixtyfour",
+  "bytes": 71536
+ },
+ {
+  "id": "workbench",
+  "family": "Workbench",
+  "files": [
+   "Workbench[BLED,SCAN].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "BLED",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "SCAN",
+    "min": -53,
+    "max": 100
+   }
+  ],
+  "mood": [
+   "pixel"
+  ],
+  "why": "Amiga-style with a variable scanline axis",
+  "designer": "Jens Kutílek",
+  "category": "MONOSPACE",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/workbench",
+  "bytes": 32472
+ },
+ {
+  "id": "doto",
+  "family": "Doto",
+  "files": [
+   "Doto[ROND,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "ROND",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "pixel"
+  ],
+  "why": "variable dot-matrix; scoreboard lights",
+  "designer": "Óliver Lalan",
+  "category": "SANS_SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/doto",
+  "bytes": 456924
+ },
+ {
+  "id": "bitcount",
+  "family": "Bitcount",
+  "files": [
+   "Bitcount[CRSV,ELSH,ELXP,slnt,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "CRSV",
+    "min": 0,
+    "max": 1
+   },
+   {
+    "tag": "ELSH",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "ELXP",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "slnt",
+    "min": -8,
+    "max": 0
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "pixel"
+  ],
+  "why": "variable pixel grid family",
+  "designer": "Petr van Blokland",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bitcount",
+  "bytes": 257212
+ },
+ {
+  "id": "jacquard24",
+  "family": "Jacquard 24",
+  "files": [
+   "Jacquard24-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "pixel blackletter: dramatic arcade lettering",
+  "designer": "Sarah Cadigan-Fried",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/jacquard24",
+  "bytes": 313588
+ },
+ {
+  "id": "jacquardabastarda9",
+  "family": "Jacquarda Bastarda 9",
+  "files": [
+   "JacquardaBastarda9-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "smaller pixel bastarda",
+  "designer": "Sarah Cadigan-Fried",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/jacquardabastarda9",
+  "bytes": 100960
+ },
+ {
+  "id": "unifrakturmaguntia",
+  "family": "UnifrakturMaguntia",
+  "files": [
+   "UnifrakturMaguntia-Book.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "proper Fraktur",
+  "designer": "j. \\'mach\\' wust",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/unifrakturmaguntia",
+  "bytes": 88508
+ },
+ {
+  "id": "pirataone",
+  "family": "Pirata One",
+  "files": [
+   "PirataOne-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "condensed gothic, readable at speed",
+  "designer": "Rodrigo Fuenzalida, Nicolas Massi",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/pirataone",
+  "bytes": 56316
+ },
+ {
+  "id": "grenzegotisch",
+  "family": "Grenze Gotisch",
+  "files": [
+   "GrenzeGotisch[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "gothic"
+  ],
+  "why": "variable-weight modern blackletter",
+  "designer": "Omnibus-Type",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/grenzegotisch",
+  "bytes": 193492
+ },
+ {
+  "id": "newrocker",
+  "family": "New Rocker",
+  "files": [
+   "NewRocker-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "metal-band gothic",
+  "designer": "Impallari Type",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/newrocker",
+  "bytes": 173224
+ },
+ {
+  "id": "metalmania",
+  "family": "Metal Mania",
+  "files": [
+   "MetalMania-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "spiky metal logotype",
+  "designer": "Open Window",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/metalmania",
+  "bytes": 254568
+ },
+ {
+  "id": "cinzeldecorative",
+  "family": "Cinzel Decorative",
+  "files": [
+   "CinzelDecorative-Black.ttf",
+   "CinzelDecorative-Bold.ttf",
+   "CinzelDecorative-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "Roman inscriptional caps with swashes; title cards",
+  "designer": "Natanael Gama",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/cinzeldecorative",
+  "bytes": 185400
+ },
+ {
+  "id": "imfellenglish",
+  "family": "IM Fell English",
+  "files": [
+   "IMFeENit28P.ttf",
+   "IMFeENrm28P.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "gothic"
+  ],
+  "why": "17th-century print texture",
+  "designer": "Igino Marini",
+  "category": "SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/imfellenglish",
+  "bytes": 397360
+ },
+ {
+  "id": "nosifer",
+  "family": "Nosifer",
+  "files": [
+   "Nosifer-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "grunge"
+  ],
+  "why": "dripping horror",
+  "designer": "Typomondo",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/nosifer",
+  "bytes": 43272
+ },
+ {
+  "id": "creepster",
+  "family": "Creepster",
+  "files": [
+   "Creepster-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "grunge"
+  ],
+  "why": "B-movie horror",
+  "designer": "Sideshow",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/creepster",
+  "bytes": 62724
+ },
+ {
+  "id": "rubikglitch",
+  "family": "Rubik Glitch",
+  "files": [
+   "RubikGlitch-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "grunge"
+  ],
+  "why": "built-in scanline glitch cuts",
+  "designer": "NaN, Luke Prowse",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/rubikglitch",
+  "bytes": 407304
+ },
+ {
+  "id": "rubikwetpaint",
+  "family": "Rubik Wet Paint",
+  "files": [
+   "RubikWetPaint-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "grunge"
+  ],
+  "why": "running paint",
+  "designer": "NaN, Luke Prowse",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/rubikwetpaint",
+  "bytes": 442628
+ },
+ {
+  "id": "rubikmicrobe",
+  "family": "Rubik Microbe",
+  "files": [
+   "RubikMicrobe-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "grunge"
+  ],
+  "why": "organic microbe texture",
+  "designer": "NaN, Luke Prowse",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/rubikmicrobe",
+  "bytes": 1444176
+ },
+ {
+  "id": "sedgwickavedisplay",
+  "family": "Sedgwick Ave Display",
+  "files": [
+   "SedgwickAveDisplay-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "grunge"
+  ],
+  "why": "graffiti tag hand",
+  "designer": "Pedro Vergani, Kevin Burke",
+  "category": "HANDWRITING",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/sedgwickavedisplay",
+  "bytes": 140148
+ },
+ {
+  "id": "fasterone",
+  "family": "Faster One",
+  "files": [
+   "FasterOne-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "grunge"
+  ],
+  "why": "speed-lined italic racing caps",
+  "designer": "Eduardo Tunni",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/fasterone",
+  "bytes": 94044
+ },
+ {
+  "id": "foldit",
+  "family": "Foldit",
+  "files": [
+   "Foldit[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "grunge"
+  ],
+  "why": "variable-weight folded-paper/ribbon letters",
+  "designer": "Sophia Tai",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/foldit",
+  "bytes": 520484
+ },
+ {
+  "id": "nabla",
+  "family": "Nabla",
+  "files": [
+   "Nabla[EDPT,EHLT].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "EDPT",
+    "min": 0,
+    "max": 200
+   },
+   {
+    "tag": "EHLT",
+    "min": 0,
+    "max": 24
+   }
+  ],
+  "mood": [
+   "colour"
+  ],
+  "why": "isometric 3D colour blocks",
+  "designer": "Arthur Reinders Folmer, Just van Rossum",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/nabla",
+  "bytes": 1643616
+ },
+ {
+  "id": "honk",
+  "family": "Honk",
+  "files": [
+   "Honk[MORF,SHLN].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "MORF",
+    "min": 0,
+    "max": 45
+   },
+   {
+    "tag": "SHLN",
+    "min": 0,
+    "max": 100
+   }
+  ],
+  "mood": [
+   "colour"
+  ],
+  "why": "3D colour with variable morph and shadow",
+  "designer": "Ek Type",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/honk",
+  "bytes": 3820116
+ },
+ {
+  "id": "bungeespice",
+  "family": "Bungee Spice",
+  "files": [
+   "BungeeSpice-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "colour"
+  ],
+  "why": "Bungee with warm gradient fill",
+  "designer": "David Jonathan Ross",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bungeespice",
+  "bytes": 1502376
+ },
+ {
+  "id": "playfairdisplay",
+  "family": "Playfair Display",
+  "files": [
+   "PlayfairDisplay[wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "serif"
+  ],
+  "why": "high-contrast didone; editorial title cards",
+  "designer": "Claus Eggers Sørensen",
+  "category": "SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/playfairdisplay",
+  "bytes": 300724
+ },
+ {
+  "id": "fraunces",
+  "family": "Fraunces",
+  "files": [
+   "Fraunces[SOFT,WONK,opsz,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "SOFT",
+    "min": 0,
+    "max": 100
+   },
+   {
+    "tag": "WONK",
+    "min": 0,
+    "max": 1
+   },
+   {
+    "tag": "opsz",
+    "min": 9,
+    "max": 144
+   },
+   {
+    "tag": "wght",
+    "min": 100,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "serif"
+  ],
+  "why": "soft \"wonky\" variable serif with optical size",
+  "designer": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
+  "category": "SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/fraunces",
+  "bytes": 360440
+ },
+ {
+  "id": "instrumentserif",
+  "family": "Instrument Serif",
+  "files": [
+   "InstrumentSerif-Italic.ttf",
+   "InstrumentSerif-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "serif"
+  ],
+  "why": "condensed elegant serif, italic included",
+  "designer": "Rodrigo Fuenzalida, Jordan Egstad",
+  "category": "SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/instrumentserif",
+  "bytes": 141604
+ },
+ {
+  "id": "bodonimoda",
+  "family": "Bodoni Moda",
+  "files": [
+   "BodoniModa[opsz,wght].ttf"
+  ],
+  "axes": [
+   {
+    "tag": "opsz",
+    "min": 6,
+    "max": 96
+   },
+   {
+    "tag": "wght",
+    "min": 400,
+    "max": 900
+   }
+  ],
+  "mood": [
+   "serif"
+  ],
+  "why": "variable optical-size Bodoni",
+  "designer": "Owen Earl",
+  "category": "SERIF",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/bodonimoda",
+  "bytes": 162104
+ },
+ {
+  "id": "abrilfatface",
+  "family": "Abril Fatface",
+  "files": [
+   "AbrilFatface-Regular.ttf"
+  ],
+  "axes": [],
+  "mood": [
+   "serif"
+  ],
+  "why": "fat-face poster serif",
+  "designer": "TypeTogether",
+  "category": "DISPLAY",
+  "license": "OFL-1.1",
+  "source": "https://github.com/google/fonts/tree/main/ofl/abrilfatface",
+  "bytes": 67364
+ }
+]

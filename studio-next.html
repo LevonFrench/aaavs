@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AAAVS · Node Studio</title>
+<link rel="stylesheet" href="/dist/studio-next.css">
+<link rel="stylesheet" href="/dist/offline-studio.css">
+<link rel="stylesheet" href="/dist/input.css">
+<link rel="stylesheet" href="/dist/sequencer.css">
+<script>window.__aaavsHost = 'studio-next';</script>
+</head>
+<body>
+<div class="app" id="studio-app" style="--pic-h:330px">
+  <header class="top" id="studio-header"></header>
+  <nav class="workspace-tabs" id="workspace-tabs" role="tablist" aria-label="Authoring workspace" hidden>
+    <button type="button" id="workspace-library" role="tab" aria-controls="library" aria-selected="false" tabindex="-1" data-workspace="library">Library</button>
+    <button type="button" id="workspace-canvas" role="tab" aria-controls="editor" aria-selected="true" data-workspace="canvas">Canvas</button>
+    <button type="button" id="workspace-inspector" role="tab" aria-controls="properties" aria-selected="false" tabindex="-1" data-workspace="inspector">Inspector</button>
+  </nav>
+  <aside class="lib" id="library" tabindex="0" aria-label="Preset and node library"></aside>
+  <div class="splitter sl" aria-label="Resize library" role="separator" aria-orientation="vertical" tabindex="0"></div>
+  <main class="center">
+    <section class="picture" id="picture" tabindex="0" aria-label="Live picture">
+      <div class="frame16" id="picture-canvas"><canvas id="stage" aria-label="Native visualizer picture"></canvas></div>
+      <div class="ov bl" id="picture-name"></div><div class="ov tr" id="picture-time"></div>
+      <button class="picture-menu" id="picture-menu" aria-label="Picture settings">···</button>
+      <div class="maxhint"><kbd>Ctrl</kbd>+<kbd>Space</kbd> maximise picture</div>
+    </section>
+    <div class="splitter h" aria-label="Resize picture" role="separator" aria-orientation="horizontal" tabindex="0"></div>
+    <section class="editor" id="editor">
+      <div class="editor-head" id="editor-header"></div>
+      <div class="canvas" id="canvas" tabindex="0" aria-label="Node canvas"></div>
+    </section>
+  </main>
+  <div class="splitter sr" aria-label="Resize properties" role="separator" aria-orientation="vertical" tabindex="0"></div>
+  <aside class="props" id="properties" tabindex="0" aria-label="Node properties"></aside>
+  <footer class="transport" id="transport" tabindex="0" aria-label="Transport"></footer>
+</div>
+<div id="studio-notice" role="status" aria-live="polite" hidden></div>
+<dialog id="key-help" aria-label="Node Studio keyboard help"></dialog>
+<input id="audio-file" type="file" accept="audio/*" hidden>
+<input id="preset-file" type="file" accept=".json,.avs,.aaavs.json" hidden>
+<input id="bank-file" type="file" accept=".json" hidden>
+<div id="hud" hidden></div><div id="hint" hidden></div><div id="err" hidden></div>
+<div id="guideWrap" hidden><div id="guide" tabindex="-1"><button id="guideClose"></button><button id="guideGo"></button><div id="guideFlashWarning"></div></div></div>
+<script type="module" src="/dist/main.js"></script>
+<script type="module" src="/dist/studio-next.js"></script>
+</body>
+</html>

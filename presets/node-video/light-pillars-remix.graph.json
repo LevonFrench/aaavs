@@ -1,0 +1,1256 @@
+{
+  "version": 1,
+  "name": "Pillar Cathedral",
+  "seed": 1314259403,
+  "nodes": [
+    {
+      "collapsed": true,
+      "id": "depth",
+      "inputs": {
+        "architectureThickness": 0.45,
+        "bayDensity": 0.1,
+        "cathedralGain": 0.65,
+        "columnDetail": 0.25,
+        "frameScale": 2.5,
+        "horizonCenterX": 0,
+        "horizonCenterY": -0.18,
+        "travelPeriodBars": 8
+      },
+      "kind": "pass:spectral-cathedral",
+      "label": "Perspective column depth",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "depth~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "depth~mix",
+      "inputs": {
+        "opacity": 0.18
+      },
+      "kind": "mix",
+      "label": "Mix 2",
+      "props": {
+        "blend": "add"
+      },
+      "x": 550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "floor",
+      "inputs": {
+        "amp": 0.035,
+        "cols": 14,
+        "fog": 0.04,
+        "horizon": -0.45,
+        "rows": 24,
+        "thickness": 0.025,
+        "travelBeats": 4
+      },
+      "kind": "pass:wavegrid",
+      "label": "Quiet reflective corridor floor",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "floor~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "floor~mix",
+      "inputs": {
+        "opacity": 0.28
+      },
+      "kind": "mix",
+      "label": "Mix 1",
+      "props": {
+        "blend": "add"
+      },
+      "x": 300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "pillar-light",
+      "inputs": {
+        "attack": 0.06,
+        "division": "half",
+        "high": 1.7,
+        "hold": 0.18,
+        "low": 0.8,
+        "release": 0.9
+      },
+      "kind": "group:video-accent",
+      "label": "Musical accent",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-0",
+      "inputs": {
+        "loomCenterX": -0.12,
+        "loomCenterY": 1.4,
+        "loomGain": 1.2,
+        "loomScale": 3.2,
+        "stereoSpread": 0.05,
+        "threadThickness": 0.55,
+        "warpDensity": 0.1,
+        "weavePeriodBars": 8,
+        "weftDensity": 0.1
+      },
+      "kind": "pass:spectral-loom",
+      "label": "Separated tall light tubes 1",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-0~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-0~mix",
+      "inputs": {
+        "opacity": 0.65
+      },
+      "kind": "mix",
+      "label": "Mix 3",
+      "props": {
+        "blend": "add"
+      },
+      "x": 800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-1",
+      "inputs": {
+        "loomCenterX": 0,
+        "loomCenterY": 1.4,
+        "loomGain": 1.2,
+        "loomScale": 3.2,
+        "stereoSpread": 0.05,
+        "threadThickness": 0.55,
+        "warpDensity": 0.15000000000000002,
+        "weavePeriodBars": 16,
+        "weftDensity": 0.1
+      },
+      "kind": "pass:spectral-loom",
+      "label": "Separated tall light tubes 2",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 1030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-1~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-1~mix",
+      "inputs": {
+        "opacity": 0.65
+      },
+      "kind": "mix",
+      "label": "Mix 4",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-2",
+      "inputs": {
+        "loomCenterX": 0.12,
+        "loomCenterY": 1.4,
+        "loomGain": 1.2,
+        "loomScale": 3.2,
+        "stereoSpread": 0.05,
+        "threadThickness": 0.55,
+        "warpDensity": 0.2,
+        "weavePeriodBars": 24,
+        "weftDensity": 0.1
+      },
+      "kind": "pass:spectral-loom",
+      "label": "Separated tall light tubes 3",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 1280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-2~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "pillars-2~mix",
+      "inputs": {
+        "opacity": 0.65
+      },
+      "kind": "mix",
+      "label": "Mix 5",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "surround",
+      "inputs": {
+        "mix": 0.55,
+        "rotBars": 64,
+        "segments": 6
+      },
+      "kind": "pass:kaleidoscope",
+      "label": "kaleidoscope",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "surround~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "surround~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 6",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 1550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow",
+      "inputs": {
+        "mix": 1,
+        "radius": 2.1,
+        "speed": 0.25,
+        "strength": 0.85
+      },
+      "kind": "pass:bloom",
+      "label": "bloom",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 2030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 8",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 2050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon",
+      "inputs": {
+        "detail": 0.7,
+        "mix": 0.2,
+        "radius": 0.85,
+        "speed": 0.25,
+        "strength": 0.45
+      },
+      "kind": "pass:neon",
+      "label": "neon",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 7",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 1800,
+      "y": 840
+    },
+    {
+      "id": "~black",
+      "inputs": {},
+      "kind": "black",
+      "props": {},
+      "x": 0,
+      "y": 840
+    },
+    {
+      "id": "~output",
+      "inputs": {},
+      "kind": "output",
+      "label": "Protected output",
+      "props": {},
+      "x": 2590,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "~palette",
+      "inputs": {},
+      "kind": "palette",
+      "label": "Palette",
+      "props": {
+        "palette": {
+          "accent": {
+            "c": 0.085,
+            "h": 190,
+            "intensity": 3.4,
+            "l": 0.93
+          },
+          "bg": {
+            "c": 0.005,
+            "h": 160,
+            "intensity": 1,
+            "l": 0.02
+          },
+          "name": "Distributed pillar light",
+          "primary": {
+            "c": 0.17,
+            "h": 160,
+            "intensity": 3.1,
+            "l": 0.84
+          },
+          "ramp": [
+            {
+              "at": 0,
+              "color": {
+                "c": 0.12,
+                "h": 160,
+                "intensity": 1,
+                "l": 0.32
+              }
+            },
+            {
+              "at": 1,
+              "color": {
+                "c": 0.19,
+                "h": 30,
+                "intensity": 1.7,
+                "l": 0.8
+              }
+            }
+          ],
+          "secondary": {
+            "c": 0.14,
+            "h": 30,
+            "intensity": 2.8,
+            "l": 0.86
+          }
+        }
+      },
+      "x": 0,
+      "y": 100
+    },
+    {
+      "id": "~post",
+      "inputs": {
+        "bloom": 0.22,
+        "exposure": 0.75,
+        "vignette": 0.22
+      },
+      "kind": "post",
+      "label": "Finish",
+      "props": {},
+      "x": 2330,
+      "y": 840
+    }
+  ],
+  "links": [
+    {
+      "from": {
+        "node": "floor~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "depth~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "depth",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "depth~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "depth~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "depth~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "~black",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "floor~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "floor",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "floor~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "floor~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "floor~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "pillar-light",
+        "socket": "value"
+      },
+      "to": {
+        "node": "pillars-0",
+        "socket": "loomGain"
+      }
+    },
+    {
+      "from": {
+        "node": "depth~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "pillars-0~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-0",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "pillars-0~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-0~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "pillars-0~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "pillar-light",
+        "socket": "value"
+      },
+      "to": {
+        "node": "pillars-1",
+        "socket": "loomGain"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-0~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "pillars-1~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-1",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "pillars-1~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-1~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "pillars-1~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "pillar-light",
+        "socket": "value"
+      },
+      "to": {
+        "node": "pillars-2",
+        "socket": "loomGain"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-1~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "pillars-2~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-2",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "pillars-2~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-2~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "pillars-2~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-2~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "surround",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "pillars-2~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "surround~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "surround",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "surround~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "surround~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "surround~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "surround~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "surround~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "~post",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~output",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~post",
+        "socket": "in"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "color": "#569276",
+      "h": 780,
+      "id": "music",
+      "label": "Music · editable musical groups",
+      "note": "Absolute beat clock; no wall time and no accumulated parameter writes.",
+      "w": 2930,
+      "x": -40,
+      "y": 1380
+    },
+    {
+      "color": "#6864b8",
+      "h": 1300,
+      "id": "picture",
+      "label": "Picture · Pillar Cathedral",
+      "note": "Separated tall warp tubes span a quiet floor over a dim perspective column corridor; beat accents change light without compact EQ silhouettes.",
+      "w": 2930,
+      "x": -40,
+      "y": 40
+    }
+  ],
+  "groups": [
+    {
+      "id": "video-accent",
+      "name": "Musical accent",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": "beat",
+            "drivable": false,
+            "label": "Division",
+            "name": "division",
+            "targets": [
+              {
+                "node": "pulse",
+                "path": [
+                  "division"
+                ]
+              }
+            ],
+            "type": "text"
+          },
+          {
+            "default": 0.025,
+            "drivable": true,
+            "label": "Attack (beats)",
+            "name": "attack",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "attack"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Hold (beats)",
+            "name": "hold",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "hold"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.6,
+            "drivable": true,
+            "label": "Release (beats)",
+            "name": "release",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "release"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.8,
+            "drivable": true,
+            "label": "Rest value",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 1.2,
+            "drivable": true,
+            "label": "Accent value",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "envelope",
+          "inputs": {
+            "attack": 0.025,
+            "hold": 0.08,
+            "release": 0.6
+          },
+          "kind": "sig:envelope",
+          "props": {},
+          "x": 250,
+          "y": 40
+        },
+        {
+          "id": "pulse",
+          "inputs": {},
+          "kind": "sig:pulse",
+          "label": "Musical pulse",
+          "props": {
+            "division": "beat",
+            "euclidK": 1,
+            "euclidN": 1,
+            "offsetSteps": 0,
+            "probability": 1
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 1.2,
+            "toMin": 0.8
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 500,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "pulse",
+            "socket": "trigger"
+          },
+          "to": {
+            "node": "envelope",
+            "socket": "trigger"
+          }
+        },
+        {
+          "from": {
+            "node": "envelope",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 440,
+          "id": "accent-body",
+          "label": "Pulse → envelope → authored range",
+          "w": 780,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "video-sweep",
+      "name": "Musical sweep",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": 2,
+            "drivable": true,
+            "label": "Period (bars)",
+            "name": "periodBars",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "periodBars"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0,
+            "drivable": true,
+            "label": "Phase",
+            "name": "phase",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "phase"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Start",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 2.2,
+            "drivable": true,
+            "label": "End",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "lfo",
+          "inputs": {
+            "periodBars": 2,
+            "phase": 0
+          },
+          "kind": "sig:lfo",
+          "props": {
+            "shape": "saw"
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 2.2,
+            "toMin": 0.08
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 250,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "lfo",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 410,
+          "id": "sweep-body",
+          "label": "Absolute bar phase → geometry range",
+          "w": 530,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "view": {
+    "x": 40,
+    "y": 40,
+    "zoom": 0.4166666666666667
+  },
+  "meta": {
+    "migratedFrom": "preset-v1"
+  }
+}

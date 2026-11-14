@@ -1,0 +1,1386 @@
+{
+  "version": 1,
+  "name": "Radial spoke flight · Study",
+  "seed": 1314258978,
+  "nodes": [
+    {
+      "collapsed": true,
+      "id": "accent",
+      "inputs": {
+        "division": "beat",
+        "high": 0.95,
+        "low": 0.65
+      },
+      "kind": "group:video-accent",
+      "label": "Musical accent",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "depth-0",
+      "inputs": {
+        "high": 1.7,
+        "low": 0.08,
+        "periodBars": 2,
+        "phase": 0
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "depth-1",
+      "inputs": {
+        "high": 1.7,
+        "low": 0.08,
+        "periodBars": 2,
+        "phase": 0.2
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 530,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "depth-2",
+      "inputs": {
+        "high": 1.7,
+        "low": 0.08,
+        "periodBars": 2,
+        "phase": 0.4
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 780,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "depth-3",
+      "inputs": {
+        "high": 1.7,
+        "low": 0.08,
+        "periodBars": 2,
+        "phase": 0.6
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 1030,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "depth-4",
+      "inputs": {
+        "high": 1.7,
+        "low": 0.08,
+        "periodBars": 2,
+        "phase": 0.8
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 1280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "edges",
+      "inputs": {
+        "mix": 0.45,
+        "radius": 0.45,
+        "strength": 0.018
+      },
+      "kind": "pass:chromatic",
+      "label": "chromatic",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "edges~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "edges~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 6",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 1550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-0",
+      "inputs": {
+        "bars": 24,
+        "bodyLevel": 1.3,
+        "capLevel": 0.8,
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 2.6,
+        "gamma": 0.4,
+        "gap": 0.72,
+        "innerRadius": 0.1,
+        "reach": 0.15,
+        "spinBars": 64,
+        "sweep": 1
+      },
+      "kind": "pass:radialbars",
+      "label": "Spoke depth 1",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-0~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-0~mix",
+      "inputs": {
+        "opacity": 0.85
+      },
+      "kind": "mix",
+      "label": "Mix 1",
+      "props": {
+        "blend": "add"
+      },
+      "x": 300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-1",
+      "inputs": {
+        "bars": 24,
+        "bodyLevel": 1.3,
+        "capLevel": 0.8,
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 2.6,
+        "gamma": 0.4,
+        "gap": 0.72,
+        "innerRadius": 0.39,
+        "reach": 0.19,
+        "spinBars": 64,
+        "sweep": 1
+      },
+      "kind": "pass:radialbars",
+      "label": "Spoke depth 2",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-1~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-1~mix",
+      "inputs": {
+        "opacity": 0.85
+      },
+      "kind": "mix",
+      "label": "Mix 2",
+      "props": {
+        "blend": "add"
+      },
+      "x": 550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-2",
+      "inputs": {
+        "bars": 24,
+        "bodyLevel": 1.3,
+        "capLevel": 0.8,
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 2.6,
+        "gamma": 0.4,
+        "gap": 0.72,
+        "innerRadius": 0.6799999999999999,
+        "reach": 0.22999999999999998,
+        "spinBars": 64,
+        "sweep": 1
+      },
+      "kind": "pass:radialbars",
+      "label": "Spoke depth 3",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-2~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-2~mix",
+      "inputs": {
+        "opacity": 0.85
+      },
+      "kind": "mix",
+      "label": "Mix 3",
+      "props": {
+        "blend": "add"
+      },
+      "x": 800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-3",
+      "inputs": {
+        "bars": 24,
+        "bodyLevel": 1.3,
+        "capLevel": 0.8,
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 2.6,
+        "gamma": 0.4,
+        "gap": 0.72,
+        "innerRadius": 0.9699999999999999,
+        "reach": 0.27,
+        "spinBars": 64,
+        "sweep": 1
+      },
+      "kind": "pass:radialbars",
+      "label": "Spoke depth 4",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 1030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-3~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-3~mix",
+      "inputs": {
+        "opacity": 0.85
+      },
+      "kind": "mix",
+      "label": "Mix 4",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-4",
+      "inputs": {
+        "bars": 24,
+        "bodyLevel": 1.3,
+        "capLevel": 0.8,
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 2.6,
+        "gamma": 0.4,
+        "gap": 0.72,
+        "innerRadius": 1.26,
+        "reach": 0.31,
+        "spinBars": 64,
+        "sweep": 1
+      },
+      "kind": "pass:radialbars",
+      "label": "Spoke depth 5",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-4~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "spokes-4~mix",
+      "inputs": {
+        "opacity": 0.85
+      },
+      "kind": "mix",
+      "label": "Mix 5",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow",
+      "inputs": {
+        "mix": 1,
+        "radius": 2.1,
+        "speed": 0.25,
+        "strength": 0.85
+      },
+      "kind": "pass:bloom",
+      "label": "bloom",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 2030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 8",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 2050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon",
+      "inputs": {
+        "detail": 0.7,
+        "mix": 0.2,
+        "radius": 0.85,
+        "speed": 0.25,
+        "strength": 0.45
+      },
+      "kind": "pass:neon",
+      "label": "neon",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 7",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 1800,
+      "y": 840
+    },
+    {
+      "id": "~black",
+      "inputs": {},
+      "kind": "black",
+      "props": {},
+      "x": 0,
+      "y": 840
+    },
+    {
+      "id": "~output",
+      "inputs": {},
+      "kind": "output",
+      "label": "Protected output",
+      "props": {},
+      "x": 2590,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "~palette",
+      "inputs": {},
+      "kind": "palette",
+      "label": "Palette",
+      "props": {
+        "palette": {
+          "accent": {
+            "c": 0.085,
+            "h": 110,
+            "intensity": 3.4,
+            "l": 0.93
+          },
+          "bg": {
+            "c": 0.005,
+            "h": 310,
+            "intensity": 1,
+            "l": 0.02
+          },
+          "name": "Spoke contrast",
+          "primary": {
+            "c": 0.17,
+            "h": 310,
+            "intensity": 3.1,
+            "l": 0.84
+          },
+          "ramp": [
+            {
+              "at": 0,
+              "color": {
+                "c": 0.12,
+                "h": 310,
+                "intensity": 1,
+                "l": 0.32
+              }
+            },
+            {
+              "at": 1,
+              "color": {
+                "c": 0.19,
+                "h": 210,
+                "intensity": 1.7,
+                "l": 0.8
+              }
+            }
+          ],
+          "secondary": {
+            "c": 0.14,
+            "h": 210,
+            "intensity": 2.8,
+            "l": 0.86
+          }
+        }
+      },
+      "x": 0,
+      "y": 100
+    },
+    {
+      "id": "~post",
+      "inputs": {
+        "bloom": 0.25,
+        "exposure": 0.8,
+        "vignette": 0.15
+      },
+      "kind": "post",
+      "label": "Finish",
+      "props": {},
+      "x": 2330,
+      "y": 840
+    }
+  ],
+  "links": [
+    {
+      "from": {
+        "node": "spokes-4~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "edges",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-4~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "edges~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "edges",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "edges~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "edges~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "edges~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "depth-0",
+        "socket": "value"
+      },
+      "to": {
+        "node": "spokes-0",
+        "socket": "innerRadius"
+      }
+    },
+    {
+      "from": {
+        "node": "~black",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-0~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-0",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-0~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-0~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "spokes-0~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "depth-1",
+        "socket": "value"
+      },
+      "to": {
+        "node": "spokes-1",
+        "socket": "innerRadius"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-0~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-1~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-1",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-1~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-1~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "spokes-1~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "depth-2",
+        "socket": "value"
+      },
+      "to": {
+        "node": "spokes-2",
+        "socket": "innerRadius"
+      }
+    },
+    {
+      "from": {
+        "node": "accent",
+        "socket": "value"
+      },
+      "to": {
+        "node": "spokes-2",
+        "socket": "reach"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-1~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-2~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-2",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-2~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-2~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "spokes-2~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "depth-3",
+        "socket": "value"
+      },
+      "to": {
+        "node": "spokes-3",
+        "socket": "innerRadius"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-2~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-3~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-3",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-3~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-3~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "spokes-3~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "depth-4",
+        "socket": "value"
+      },
+      "to": {
+        "node": "spokes-4",
+        "socket": "innerRadius"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-3~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-4~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-4",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "spokes-4~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "spokes-4~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "spokes-4~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "edges~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "edges~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "~post",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~output",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~post",
+        "socket": "in"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "color": "#569276",
+      "h": 780,
+      "id": "music",
+      "label": "Music · editable musical groups",
+      "note": "Absolute beat clock; no wall time and no accumulated parameter writes.",
+      "w": 2930,
+      "x": -40,
+      "y": 1380
+    },
+    {
+      "color": "#6864b8",
+      "h": 1300,
+      "id": "picture",
+      "label": "Picture · Radial spoke flight · Study",
+      "note": "Separated radial luminous bars repeated through depth, with chromatic edges.",
+      "w": 2930,
+      "x": -40,
+      "y": 40
+    }
+  ],
+  "groups": [
+    {
+      "id": "video-accent",
+      "name": "Musical accent",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": "beat",
+            "drivable": false,
+            "label": "Division",
+            "name": "division",
+            "targets": [
+              {
+                "node": "pulse",
+                "path": [
+                  "division"
+                ]
+              }
+            ],
+            "type": "text"
+          },
+          {
+            "default": 0.025,
+            "drivable": true,
+            "label": "Attack (beats)",
+            "name": "attack",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "attack"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Hold (beats)",
+            "name": "hold",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "hold"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.6,
+            "drivable": true,
+            "label": "Release (beats)",
+            "name": "release",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "release"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.8,
+            "drivable": true,
+            "label": "Rest value",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 1.2,
+            "drivable": true,
+            "label": "Accent value",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "envelope",
+          "inputs": {
+            "attack": 0.025,
+            "hold": 0.08,
+            "release": 0.6
+          },
+          "kind": "sig:envelope",
+          "props": {},
+          "x": 250,
+          "y": 40
+        },
+        {
+          "id": "pulse",
+          "inputs": {},
+          "kind": "sig:pulse",
+          "label": "Musical pulse",
+          "props": {
+            "division": "beat",
+            "euclidK": 1,
+            "euclidN": 1,
+            "offsetSteps": 0,
+            "probability": 1
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 1.2,
+            "toMin": 0.8
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 500,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "pulse",
+            "socket": "trigger"
+          },
+          "to": {
+            "node": "envelope",
+            "socket": "trigger"
+          }
+        },
+        {
+          "from": {
+            "node": "envelope",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 440,
+          "id": "accent-body",
+          "label": "Pulse → envelope → authored range",
+          "w": 780,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "video-sweep",
+      "name": "Musical sweep",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": 2,
+            "drivable": true,
+            "label": "Period (bars)",
+            "name": "periodBars",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "periodBars"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0,
+            "drivable": true,
+            "label": "Phase",
+            "name": "phase",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "phase"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Start",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 2.2,
+            "drivable": true,
+            "label": "End",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "lfo",
+          "inputs": {
+            "periodBars": 2,
+            "phase": 0
+          },
+          "kind": "sig:lfo",
+          "props": {
+            "shape": "saw"
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 2.2,
+            "toMin": 0.08
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 250,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "lfo",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 410,
+          "id": "sweep-body",
+          "label": "Absolute bar phase → geometry range",
+          "w": 530,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "view": {
+    "x": 40,
+    "y": 40,
+    "zoom": 0.4166666666666667
+  },
+  "meta": {
+    "migratedFrom": "preset-v1"
+  }
+}

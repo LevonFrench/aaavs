@@ -1,0 +1,1415 @@
+{
+  "version": 1,
+  "name": "Dark metal triangle · Study",
+  "seed": 1314259284,
+  "nodes": [
+    {
+      "collapsed": true,
+      "id": "edges",
+      "inputs": {
+        "amount": 1,
+        "mix": 0.45,
+        "radius": 0.45,
+        "strength": 0.018
+      },
+      "kind": "pass:chromatic",
+      "label": "chromatic",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "edges~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "edges~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 7",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 1800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "outline-1",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 0,
+        "mode": "circle",
+        "radius": 0.2,
+        "segments": 3,
+        "spinBeats": 1000000000,
+        "thickness": 0.014,
+        "weightVar": 0.5
+      },
+      "kind": "pass:scope",
+      "label": "3-vertex contour 1 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "outline-1-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 0,
+        "mode": "circle",
+        "radius": 0.2,
+        "segments": 3,
+        "spinBeats": 1000000000,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.5
+      },
+      "kind": "pass:scope",
+      "label": "3-vertex contour 1 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "outline-1-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "outline-1-shoulder~mix",
+      "inputs": {
+        "opacity": 0.16000000000000003
+      },
+      "kind": "mix",
+      "label": "Mix 1",
+      "props": {
+        "blend": "add"
+      },
+      "x": 300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "outline-1~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "outline-1~mix",
+      "inputs": {
+        "opacity": 0.9
+      },
+      "kind": "mix",
+      "label": "Mix 2",
+      "props": {
+        "blend": "add"
+      },
+      "x": 550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "outline-2",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 0,
+        "mode": "circle",
+        "radius": 0.42000000000000004,
+        "segments": 3,
+        "spinBeats": 1000000000,
+        "thickness": 0.014,
+        "weightVar": 0.5
+      },
+      "kind": "pass:scope",
+      "label": "3-vertex contour 2 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 1030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "outline-2-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 0,
+        "mode": "circle",
+        "radius": 0.42000000000000004,
+        "segments": 3,
+        "spinBeats": 1000000000,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.5
+      },
+      "kind": "pass:scope",
+      "label": "3-vertex contour 2 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "outline-2-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "outline-2-shoulder~mix",
+      "inputs": {
+        "opacity": 0.16000000000000003
+      },
+      "kind": "mix",
+      "label": "Mix 3",
+      "props": {
+        "blend": "add"
+      },
+      "x": 800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "outline-2~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "outline-2~mix",
+      "inputs": {
+        "opacity": 0.9
+      },
+      "kind": "mix",
+      "label": "Mix 4",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "outline-3",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 0,
+        "mode": "circle",
+        "radius": 0.64,
+        "segments": 3,
+        "spinBeats": 1000000000,
+        "thickness": 0.014,
+        "weightVar": 0.5
+      },
+      "kind": "pass:scope",
+      "label": "3-vertex contour 3 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "outline-3-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0,
+        "gain": 0,
+        "mode": "circle",
+        "radius": 0.64,
+        "segments": 3,
+        "spinBeats": 1000000000,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.5
+      },
+      "kind": "pass:scope",
+      "label": "3-vertex contour 3 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "outline-3-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "outline-3-shoulder~mix",
+      "inputs": {
+        "opacity": 0.16000000000000003
+      },
+      "kind": "mix",
+      "label": "Mix 5",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "outline-3~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "outline-3~mix",
+      "inputs": {
+        "opacity": 0.9
+      },
+      "kind": "mix",
+      "label": "Mix 6",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "travel-1",
+      "inputs": {
+        "high": 2,
+        "low": 0.06,
+        "periodBars": 2,
+        "phase": 0
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "travel-2",
+      "inputs": {
+        "high": 2,
+        "low": 0.06,
+        "periodBars": 2,
+        "phase": 0.3333333333333333
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 530,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "travel-3",
+      "inputs": {
+        "high": 2,
+        "low": 0.06,
+        "periodBars": 2,
+        "phase": 0.6666666666666666
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 780,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow",
+      "inputs": {
+        "mix": 1,
+        "radius": 2.1,
+        "speed": 0.25,
+        "strength": 0.85
+      },
+      "kind": "pass:bloom",
+      "label": "bloom",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 2280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 9",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 2300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon",
+      "inputs": {
+        "detail": 0.7,
+        "mix": 0.2,
+        "radius": 0.85,
+        "speed": 0.25,
+        "strength": 0.45
+      },
+      "kind": "pass:neon",
+      "label": "neon",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 2030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 8",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 2050,
+      "y": 840
+    },
+    {
+      "id": "~black",
+      "inputs": {},
+      "kind": "black",
+      "props": {},
+      "x": 0,
+      "y": 840
+    },
+    {
+      "id": "~output",
+      "inputs": {},
+      "kind": "output",
+      "label": "Protected output",
+      "props": {},
+      "x": 2840,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "~palette",
+      "inputs": {},
+      "kind": "palette",
+      "label": "Palette",
+      "props": {
+        "palette": {
+          "accent": {
+            "c": 0.085,
+            "h": 270,
+            "intensity": 3.4,
+            "l": 0.93
+          },
+          "bg": {
+            "c": 0.005,
+            "h": 240,
+            "intensity": 1,
+            "l": 0.02
+          },
+          "name": "Cold metal study",
+          "primary": {
+            "c": 0.02,
+            "h": 240,
+            "intensity": 1.6,
+            "l": 0.73
+          },
+          "ramp": [
+            {
+              "at": 0,
+              "color": {
+                "c": 0.12,
+                "h": 240,
+                "intensity": 1,
+                "l": 0.32
+              }
+            },
+            {
+              "at": 1,
+              "color": {
+                "c": 0.19,
+                "h": 205,
+                "intensity": 1.7,
+                "l": 0.8
+              }
+            }
+          ],
+          "secondary": {
+            "c": 0.08,
+            "h": 220,
+            "intensity": 1.25,
+            "l": 0.69
+          }
+        }
+      },
+      "x": 0,
+      "y": 100
+    },
+    {
+      "id": "~post",
+      "inputs": {
+        "bloom": 0.12,
+        "exposure": 0.6,
+        "vignette": 0.4
+      },
+      "kind": "post",
+      "label": "Finish",
+      "props": {},
+      "x": 2580,
+      "y": 840
+    }
+  ],
+  "links": [
+    {
+      "from": {
+        "node": "outline-3~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "edges",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-3~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "edges~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "edges",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "edges~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "edges~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "edges~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "travel-1",
+        "socket": "value"
+      },
+      "to": {
+        "node": "outline-1",
+        "socket": "radius"
+      }
+    },
+    {
+      "from": {
+        "node": "travel-1",
+        "socket": "value"
+      },
+      "to": {
+        "node": "outline-1-shoulder",
+        "socket": "radius"
+      }
+    },
+    {
+      "from": {
+        "node": "~black",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-1-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-1-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-1-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-1-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "outline-1-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-1-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-1~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-1",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-1~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-1~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "outline-1~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "travel-2",
+        "socket": "value"
+      },
+      "to": {
+        "node": "outline-2",
+        "socket": "radius"
+      }
+    },
+    {
+      "from": {
+        "node": "travel-2",
+        "socket": "value"
+      },
+      "to": {
+        "node": "outline-2-shoulder",
+        "socket": "radius"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-1~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-2-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-2-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-2-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-2-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "outline-2-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-2-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-2~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-2",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-2~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-2~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "outline-2~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "travel-3",
+        "socket": "value"
+      },
+      "to": {
+        "node": "outline-3",
+        "socket": "radius"
+      }
+    },
+    {
+      "from": {
+        "node": "travel-3",
+        "socket": "value"
+      },
+      "to": {
+        "node": "outline-3-shoulder",
+        "socket": "radius"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-2~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-3-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-3-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-3-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-3-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "outline-3-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-3-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-3~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-3",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "outline-3~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "outline-3~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "outline-3~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "edges~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "edges~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "~post",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~output",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~post",
+        "socket": "in"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "color": "#569276",
+      "h": 780,
+      "id": "music",
+      "label": "Music · editable musical groups",
+      "note": "Absolute beat clock; no wall time and no accumulated parameter writes.",
+      "w": 3180,
+      "x": -40,
+      "y": 1380
+    },
+    {
+      "color": "#6864b8",
+      "h": 1300,
+      "id": "picture",
+      "label": "Picture · Dark metal triangle · Study",
+      "note": "Sparse low-intensity three-vertex frames tumble across a dark field.",
+      "w": 3180,
+      "x": -40,
+      "y": 40
+    }
+  ],
+  "groups": [
+    {
+      "id": "video-accent",
+      "name": "Musical accent",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": "beat",
+            "drivable": false,
+            "label": "Division",
+            "name": "division",
+            "targets": [
+              {
+                "node": "pulse",
+                "path": [
+                  "division"
+                ]
+              }
+            ],
+            "type": "text"
+          },
+          {
+            "default": 0.025,
+            "drivable": true,
+            "label": "Attack (beats)",
+            "name": "attack",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "attack"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Hold (beats)",
+            "name": "hold",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "hold"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.6,
+            "drivable": true,
+            "label": "Release (beats)",
+            "name": "release",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "release"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.8,
+            "drivable": true,
+            "label": "Rest value",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 1.2,
+            "drivable": true,
+            "label": "Accent value",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "envelope",
+          "inputs": {
+            "attack": 0.025,
+            "hold": 0.08,
+            "release": 0.6
+          },
+          "kind": "sig:envelope",
+          "props": {},
+          "x": 250,
+          "y": 40
+        },
+        {
+          "id": "pulse",
+          "inputs": {},
+          "kind": "sig:pulse",
+          "label": "Musical pulse",
+          "props": {
+            "division": "beat",
+            "euclidK": 1,
+            "euclidN": 1,
+            "offsetSteps": 0,
+            "probability": 1
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 1.2,
+            "toMin": 0.8
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 500,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "pulse",
+            "socket": "trigger"
+          },
+          "to": {
+            "node": "envelope",
+            "socket": "trigger"
+          }
+        },
+        {
+          "from": {
+            "node": "envelope",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 440,
+          "id": "accent-body",
+          "label": "Pulse → envelope → authored range",
+          "w": 780,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "video-sweep",
+      "name": "Musical sweep",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": 2,
+            "drivable": true,
+            "label": "Period (bars)",
+            "name": "periodBars",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "periodBars"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0,
+            "drivable": true,
+            "label": "Phase",
+            "name": "phase",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "phase"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Start",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 2.2,
+            "drivable": true,
+            "label": "End",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "lfo",
+          "inputs": {
+            "periodBars": 2,
+            "phase": 0
+          },
+          "kind": "sig:lfo",
+          "props": {
+            "shape": "saw"
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 2.2,
+            "toMin": 0.08
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 250,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "lfo",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 410,
+          "id": "sweep-body",
+          "label": "Absolute bar phase → geometry range",
+          "w": 530,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "view": {
+    "x": 40,
+    "y": 40,
+    "zoom": 0.38461538461538464
+  },
+  "meta": {
+    "migratedFrom": "preset-v1"
+  }
+}

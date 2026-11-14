@@ -1,0 +1,2059 @@
+{
+  "format": "aaavs-remastered-manifest",
+  "version": 1,
+  "count": 84,
+  "presets": [
+    {
+      "file": "015ae58f2bf11bad--ZZZ-Nic01 - Fiery Aftermath.avs",
+      "sha256": "015ae58f2bf11bad55109f56adfaabd417741ee1321584ed5cf4dd13309b301e",
+      "bytes": 881,
+      "title": "ZZZ-Nic01 - Fiery Aftermath",
+      "source": {
+        "name": "ZZZ-Nic01 - Fiery Aftermath",
+        "sha256": "f973419972ca00d1ea60d253be92588b7b9197d42202915edf83f95bfcd538b4"
+      },
+      "author": "Nic01",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "f973419972ca00d1ea60d253be92588b7b9197d42202915edf83f95bfcd538b4"
+      }
+    },
+    {
+      "file": "0540fc7c008a462f--Event Horizon (Ice Vs Fire Remix).avs",
+      "sha256": "0540fc7c008a462ff6a78eeeaeafe401845bdfe18a98a0b552953ef3a87f6ad2",
+      "bytes": 1136,
+      "title": "Event Horizon (Ice Vs Fire Remix)",
+      "source": {
+        "name": "Event Horizon (Ice Vs Fire Remix)",
+        "sha256": "55f5e298ea4df2e27b278546756a989455b5407e057745eee24e3da478622b62"
+      },
+      "author": null,
+      "authorBasis": "unknown (compilation pack)",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "55f5e298ea4df2e27b278546756a989455b5407e057745eee24e3da478622b62",
+        "gridDynamicMovementPaths": [
+          "1.1.4",
+          "1.1.5",
+          "6"
+        ],
+        "exactMovementPaths": [
+          "4"
+        ]
+      }
+    },
+    {
+      "file": "06ee2eed4eda8704--[l0tus vs. unconed] neon nightmare.avs",
+      "sha256": "06ee2eed4eda87040578bb46afbef67decf39e29e5ea5e8cd99b09410c2fd29f",
+      "bytes": 3947,
+      "title": "[l0tus vs. unconed] neon nightmare",
+      "source": {
+        "name": "[l0tus vs. unconed] neon nightmare",
+        "sha256": "bd4fee11c073e62359f59e95ed2a6d87c6df20d865d654ea561383eae41880d5"
+      },
+      "author": "l0tus",
+      "authorBasis": "file name",
+      "credit": "with UnConeD",
+      "noticeClass": "credit",
+      "status": "unknown; notice asks for credit",
+      "flag": "credit requested",
+      "noticeSummary": "Asks for a credit when the preset is used.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "bd4fee11c073e62359f59e95ed2a6d87c6df20d865d654ea561383eae41880d5",
+        "gridDynamicMovementPaths": [
+          "3.4",
+          "4"
+        ]
+      }
+    },
+    {
+      "file": "06ee910ce1312afe--04-Something Like Silas.avs",
+      "sha256": "06ee910ce1312afef29672e8b8251ea6201784aba6e566f9d033cc5f07d9c522",
+      "bytes": 2601,
+      "title": "04-Something Like Silas",
+      "source": {
+        "name": "04-Something Like Silas",
+        "sha256": "4c78d551d31df4b9ff418878890b7b0d1236e24670a50078091804adb96cee31"
+      },
+      "author": "Amphirion",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "4c78d551d31df4b9ff418878890b7b0d1236e24670a50078091804adb96cee31"
+      }
+    },
+    {
+      "file": "08321aee7d75ab6b--01 mykaL  pattern i.avs",
+      "sha256": "08321aee7d75ab6be31408f582e7873cd71fd873bd89721447728c14698986c2",
+      "bytes": 2575,
+      "title": "01 mykaL  pattern i",
+      "source": {
+        "name": "01 mykaL  pattern i",
+        "sha256": "619b4db818cd6c7475e64a4ce1b4bc26ef988bc9498c12162999650e1b348a4c"
+      },
+      "author": "mykaL",
+      "authorBasis": "single-author pack",
+      "noticeClass": "credit",
+      "status": "unknown; notice asks for credit",
+      "flag": "credit requested",
+      "noticeSummary": "Asks for a credit when the preset is used.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "619b4db818cd6c7475e64a4ce1b4bc26ef988bc9498c12162999650e1b348a4c",
+        "gridDynamicMovementPaths": [
+          "4.3",
+          "4.6",
+          "4.7"
+        ],
+        "exactMovementPaths": [
+          "4.1",
+          "4.5"
+        ]
+      }
+    },
+    {
+      "file": "08e17621205b63c5--VisKey-9-Fire-flight.avs",
+      "sha256": "08e17621205b63c5f6960617299dea6924d413178a2bb03f4f57e2ab18cc1fa1",
+      "bytes": 1093,
+      "title": "VisKey-9-Fire-flight",
+      "source": {
+        "name": "VisKey-9-Fire-flight",
+        "sha256": "e6dac515541ab2a2bdee0ce0ccd5fe00739200c34e3ab80d89b7e18a61fc36e3"
+      },
+      "author": "VisKey",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "e6dac515541ab2a2bdee0ce0ccd5fe00739200c34e3ab80d89b7e18a61fc36e3"
+      }
+    },
+    {
+      "file": "0cc79a71943f33db--Nic01 - Randomly Walking.avs",
+      "sha256": "0cc79a71943f33db671d39667cc08e7bdcae952a447cccf99354b35c68dee5c6",
+      "bytes": 6632,
+      "title": "Nic01 - Randomly Walking",
+      "source": {
+        "name": "Nic01 - Randomly Walking",
+        "sha256": "02688b32bef0db1589169f3496db5280046705b5f56898bb7367e32aeb34f0e9"
+      },
+      "author": "Nic01",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "02688b32bef0db1589169f3496db5280046705b5f56898bb7367e32aeb34f0e9",
+        "gridDynamicMovementPaths": [
+          "9.1"
+        ],
+        "exactMovementPaths": [
+          "2.2.3"
+        ]
+      }
+    },
+    {
+      "file": "0d361246d1bd631f---BONUS- Galaxy.avs",
+      "sha256": "0d361246d1bd631fdeecda34abfcc0c641efd57f24b27d8a313ad6125b22f357",
+      "bytes": 1684,
+      "title": "-BONUS- Galaxy",
+      "source": {
+        "name": "-BONUS- Galaxy",
+        "sha256": "cb6ff13c6cc6f05396bbe7bb27128fda3cd24d0099845b1cab8dd7b97a1c2284"
+      },
+      "author": "avs-ike (Ike Delongchamp)",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "cb6ff13c6cc6f05396bbe7bb27128fda3cd24d0099845b1cab8dd7b97a1c2284",
+        "gridDynamicMovementPaths": [
+          "3.1.2",
+          "3.2",
+          "4",
+          "5"
+        ],
+        "exactMovementPaths": [
+          "2.1.1",
+          "2.2",
+          "3.1.1.2"
+        ]
+      }
+    },
+    {
+      "file": "0ede41812b2bcc34--000 . intro.avs",
+      "sha256": "0ede41812b2bcc345f35be5bcd011fee8de038b6c16ec2d8a306df1c7893c179",
+      "bytes": 10150,
+      "title": "000 . intro",
+      "source": {
+        "name": "000 . intro",
+        "sha256": "7003f471329d4f276e6148c3c01753acb78848ac04569557f2577c3b78050a10"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "7003f471329d4f276e6148c3c01753acb78848ac04569557f2577c3b78050a10",
+        "gridDynamicMovementPaths": [
+          "2.1.3.6",
+          "15.5",
+          "17",
+          "36"
+        ],
+        "exactMovementPaths": [
+          "8",
+          "10",
+          "18.1",
+          "18.5",
+          "19",
+          "26",
+          "27.1.1"
+        ]
+      }
+    },
+    {
+      "file": "10a6d88a5e1e7d54--Justin - groove.avs",
+      "sha256": "10a6d88a5e1e7d544abd19bee924a19aec0a88ed0ec169b0abd05b31a217824a",
+      "bytes": 1253,
+      "title": "Justin - groove",
+      "source": {
+        "name": "Justin - groove",
+        "sha256": "f4d3414b91916b616930c3283693884b06aae9dd182202d054a4c1dfa45301b9"
+      },
+      "author": "justin",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "f4d3414b91916b616930c3283693884b06aae9dd182202d054a4c1dfa45301b9"
+      }
+    },
+    {
+      "file": "145229a075101adc--lone - Oh my god, it's full of stars (justinmod).avs",
+      "sha256": "145229a075101adc8be3e0fd10f26ae2c86759f738eab3cd28b46bf20408c2c4",
+      "bytes": 1811,
+      "title": "lone - Oh my god, it's full of stars (justinmod)",
+      "source": {
+        "name": "lone - Oh my god, it's full of stars (justinmod)",
+        "sha256": "9133750e13322ce85a04844b8940fce6aba9fa203c54cd251c9013b9c32b6ba6"
+      },
+      "author": "lone",
+      "authorBasis": "file name",
+      "credit": "modified by justin",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "9133750e13322ce85a04844b8940fce6aba9fa203c54cd251c9013b9c32b6ba6"
+      }
+    },
+    {
+      "file": "1a4ebeb4100e2448--002 . distracter zera.avs",
+      "sha256": "1a4ebeb4100e24485de2e237a307d7e36d91ee3bed804d2fdec6f3044d22ff90",
+      "bytes": 4344,
+      "title": "002 . distracter zera",
+      "source": {
+        "name": "002 . distracter zera",
+        "sha256": "6d7fe33d9b29f88dbd898e9f197ef77fdf5678d25bd74f483cac4c2ea460414b"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "6d7fe33d9b29f88dbd898e9f197ef77fdf5678d25bd74f483cac4c2ea460414b",
+        "gridDynamicMovementPaths": [
+          "2.5.3.15",
+          "3.1",
+          "5"
+        ],
+        "exactMovementPaths": [
+          "2.5.3.14.2",
+          "3.2.2"
+        ]
+      }
+    },
+    {
+      "file": "211c5d3f75e176db--01-Userkaft - Deep Bass.avs",
+      "sha256": "211c5d3f75e176db43e60c22405f5bd4493060b4c23ffa4b4e6c579ccd89a4e4",
+      "bytes": 750,
+      "title": "01-Userkaft - Deep Bass",
+      "source": {
+        "name": "01-Userkaft - Deep Bass",
+        "sha256": "1ad169460459159d9ba2ba8e80ddeda0667f1d2aa0ec3b6f7cf061e617d5d03d"
+      },
+      "author": "Userkaft",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "1ad169460459159d9ba2ba8e80ddeda0667f1d2aa0ec3b6f7cf061e617d5d03d",
+        "exactMovementPaths": [
+          "2"
+        ]
+      }
+    },
+    {
+      "file": "27b36148b3af233b--Net2.avs",
+      "sha256": "27b36148b3af233bd207bedfdf981247f27a216de0c325744ebb40ae69d5742f",
+      "bytes": 1369,
+      "title": "Net2",
+      "source": {
+        "name": "Net2",
+        "sha256": "51ee15df2e1c17c4caf541fda18c21eeffa863aa6b8fa76602c3a5c2af14b48a"
+      },
+      "author": "vflorelo",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "51ee15df2e1c17c4caf541fda18c21eeffa863aa6b8fa76602c3a5c2af14b48a"
+      }
+    },
+    {
+      "file": "28f52ecff657bc25---BONUS- Hallucination.avs",
+      "sha256": "28f52ecff657bc25e65c95dc426351f1d0375300baa6d689244694b16a186a46",
+      "bytes": 1969,
+      "title": "-BONUS- Hallucination",
+      "source": {
+        "name": "-BONUS- Hallucination",
+        "sha256": "0fe63461974e8a035d1d3e8fa28f0909f1c4e51632029cfe2f3fd21657b989c9"
+      },
+      "author": "avs-ike (Ike Delongchamp)",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "0fe63461974e8a035d1d3e8fa28f0909f1c4e51632029cfe2f3fd21657b989c9"
+      }
+    },
+    {
+      "file": "2984eb60f29a22ce--justin - new interferences rule.avs",
+      "sha256": "2984eb60f29a22ce164d050bcf364aeeced629ba18c739490d2f292f0b521661",
+      "bytes": 540,
+      "title": "justin - new interferences rule",
+      "source": {
+        "name": "justin - new interferences rule",
+        "sha256": "8e2440f3120bed0d16e5de9331ead0e8e9f25a2e43fc73b58b3efeb9b6c4a8e4"
+      },
+      "author": "justin",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "8e2440f3120bed0d16e5de9331ead0e8e9f25a2e43fc73b58b3efeb9b6c4a8e4",
+        "exactMovementPaths": [
+          "3"
+        ]
+      }
+    },
+    {
+      "file": "2c055175dcfa4a35--02-Userkaft - MARION.avs",
+      "sha256": "2c055175dcfa4a3549a6033de6c6a0316cc68d0f6e021e6d929fd0a66449bfa0",
+      "bytes": 1242,
+      "title": "02-Userkaft - MARION",
+      "source": {
+        "name": "02-Userkaft - MARION",
+        "sha256": "05c341de5c9caf59a5afb40ec42fcf824bd12ec7cafefc0334bfcc04340e7dab"
+      },
+      "author": "Userkaft",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "05c341de5c9caf59a5afb40ec42fcf824bd12ec7cafefc0334bfcc04340e7dab"
+      }
+    },
+    {
+      "file": "2e6a7593d6b06116--02 blast.avs",
+      "sha256": "2e6a7593d6b06116706b48712196e55de2d9aa53f0b30c5e9a1c97e87e1e0268",
+      "bytes": 4517,
+      "title": "02 blast",
+      "source": {
+        "name": "02 blast",
+        "sha256": "cf575cc8963c48012c203319d71b06b24bc0f03cf00c2c7506ccefaf94575d2c"
+      },
+      "author": "Shock Value",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "cf575cc8963c48012c203319d71b06b24bc0f03cf00c2c7506ccefaf94575d2c"
+      }
+    },
+    {
+      "file": "2ecf84b6783dc34e--02-Gatherer of Light.avs",
+      "sha256": "2ecf84b6783dc34eddaa974d6f7deced2771ebd74213b29a9801d3d2b38cad62",
+      "bytes": 973,
+      "title": "02-Gatherer of Light",
+      "source": {
+        "name": "02-Gatherer of Light",
+        "sha256": "687fb95e056cd30587c111e5cc92e92c09e0e02c6997b36ab111faa7efab8546"
+      },
+      "author": "Amphirion",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "687fb95e056cd30587c111e5cc92e92c09e0e02c6997b36ab111faa7efab8546"
+      }
+    },
+    {
+      "file": "331bf7a3887880bd--Tuggummi - sphere.avs",
+      "sha256": "331bf7a3887880bd2595830e5e2f5268469c89b08cc51d45513c36f6d763bd39",
+      "bytes": 2679,
+      "title": "Tuggummi - sphere",
+      "source": {
+        "name": "Tuggummi - sphere",
+        "sha256": "4632f59096975d22a98e21ba8ce204b906a5b2ac00d90246cf0c31f19e28fd01"
+      },
+      "author": "Tuggummi",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "4632f59096975d22a98e21ba8ce204b906a5b2ac00d90246cf0c31f19e28fd01"
+      }
+    },
+    {
+      "file": "335f0207fad7c86d--Digital Delta (remix).avs",
+      "sha256": "335f0207fad7c86d3dc37e4fed200d36383019196197fefb1f7a8ac9ff21065f",
+      "bytes": 2206,
+      "title": "Digital Delta (remix)",
+      "source": {
+        "name": "Digital Delta (remix)",
+        "sha256": "d48540d26eebceb0e51cc610855660dd4824a88f7ec64a9674724001c470b9d1"
+      },
+      "author": "avs-ike (Ike Delongchamp)",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "d48540d26eebceb0e51cc610855660dd4824a88f7ec64a9674724001c470b9d1"
+      }
+    },
+    {
+      "file": "382cd69ec14f7f83--mixing candy.avs",
+      "sha256": "382cd69ec14f7f83309b330f21f9b2891359e29600dbcaded875aa6daf45d9cf",
+      "bytes": 937,
+      "title": "mixing candy",
+      "source": {
+        "name": "mixing candy",
+        "sha256": "8952b8537204b7568b07e96e6b96e5c2f82c9372334e8022fd55a42309f25040"
+      },
+      "author": "unripeLemon",
+      "authorBasis": "single-author pack",
+      "noticeClass": "credit",
+      "status": "unknown; notice asks for credit",
+      "flag": "credit requested",
+      "noticeSummary": "Asks for a credit when the preset is used.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "8952b8537204b7568b07e96e6b96e5c2f82c9372334e8022fd55a42309f25040",
+        "exactDynamicMovementPaths": [
+          "6"
+        ]
+      }
+    },
+    {
+      "file": "3de072e5f5eab949--002 . lightering theatrum.avs",
+      "sha256": "3de072e5f5eab9494603bf130670a776c8af95799a9237b2d494b1f382376777",
+      "bytes": 7314,
+      "title": "002 . lightering theatrum",
+      "source": {
+        "name": "002 . lightering theatrum",
+        "sha256": "674a0389b530c3fc60b7a80df3d6e399a26e15a73b881fc64ddfbb199064670e"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "674a0389b530c3fc60b7a80df3d6e399a26e15a73b881fc64ddfbb199064670e",
+        "gridDynamicMovementPaths": [
+          "2.1.3",
+          "2.1.4",
+          "2.1.6.5",
+          "6.3.3",
+          "13.1",
+          "17",
+          "18",
+          "19"
+        ],
+        "exactMovementPaths": [
+          "14",
+          "16"
+        ]
+      }
+    },
+    {
+      "file": "3e23013427daf8dc--+p-k - pure flame (light me up rmx).avs",
+      "sha256": "3e23013427daf8dc7764ab6ee9e969d01835288438fa94d6487ded7e3a44fad1",
+      "bytes": 3083,
+      "title": "+p-k - pure flame (light me up rmx)",
+      "source": {
+        "name": "+p-k - pure flame (light me up rmx)",
+        "sha256": "dcaf6dec19e72960277087e903a4f681878961338fd8773a471bcb18a41004f3"
+      },
+      "author": "p-k",
+      "authorBasis": "file name",
+      "credit": "remix by Degnic",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "dcaf6dec19e72960277087e903a4f681878961338fd8773a471bcb18a41004f3",
+        "gridDynamicMovementPaths": [
+          "2.1",
+          "5"
+        ]
+      }
+    },
+    {
+      "file": "3ef05e64bb03eab4--+Stardust - The Eggs Show (breakfast rmx).avs",
+      "sha256": "3ef05e64bb03eab4afa2b51d803a805d498d181629bd0cf275f4995649c2a1de",
+      "bytes": 3469,
+      "title": "+Stardust - The Eggs Show (breakfast rmx)",
+      "source": {
+        "name": "+Stardust - The Eggs Show (breakfast rmx)",
+        "sha256": "53c32512b91dfbb09f8374faa79bc5ce76dd43a9d264f6364a38635d6c7b6a4b"
+      },
+      "author": "Stardust",
+      "authorBasis": "file name",
+      "credit": "remix by Degnic",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "53c32512b91dfbb09f8374faa79bc5ce76dd43a9d264f6364a38635d6c7b6a4b",
+        "gridDynamicMovementPaths": [
+          "2.1.3",
+          "2.1.4",
+          "4"
+        ],
+        "exactMovementPaths": [
+          "2.2",
+          "5.1"
+        ]
+      }
+    },
+    {
+      "file": "47542aebcb3181c7--+Nic01 - Pillars of thought (cow rmx).avs",
+      "sha256": "47542aebcb3181c7b129ec34f766847a30f92d9f6e53b2189fb8cc194b09dd1c",
+      "bytes": 6950,
+      "title": "+Nic01 - Pillars of thought (cow rmx)",
+      "source": {
+        "name": "+Nic01 - Pillars of thought (cow rmx)",
+        "sha256": "aa8860984aaceb4cd3ab7dcc7b3c4d74e309e9248820a7847d8dcf0f3150f184"
+      },
+      "author": "Nic01",
+      "authorBasis": "file name",
+      "credit": "remix by Degnic",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "aa8860984aaceb4cd3ab7dcc7b3c4d74e309e9248820a7847d8dcf0f3150f184"
+      }
+    },
+    {
+      "file": "4abcf1b923912a1a--justin - quite nice.avs",
+      "sha256": "4abcf1b923912a1a41b12b7af260894b7742903ea44adc0b12f6edcd92f4721d",
+      "bytes": 1217,
+      "title": "justin - quite nice",
+      "source": {
+        "name": "justin - quite nice",
+        "sha256": "76db03d5883e4e3ccc515d5e5758828eba3eafd59497a94907305c5ac6255f4d"
+      },
+      "author": "justin",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "76db03d5883e4e3ccc515d5e5758828eba3eafd59497a94907305c5ac6255f4d"
+      }
+    },
+    {
+      "file": "4c2bbd9d6afa135c--2 - morphing water (slow).avs",
+      "sha256": "4c2bbd9d6afa135c4da5f2430776da2ed4496206986574bdcdfd5c158194fef2",
+      "bytes": 3664,
+      "title": "2 - morphing water (slow)",
+      "source": {
+        "name": "2 - morphing water (slow)",
+        "sha256": "b7a3fbfbd3e49f6ef74203a5ed943eb2746193d4528dc46cc8ef930283ca84c1"
+      },
+      "author": "fragmer",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "b7a3fbfbd3e49f6ef74203a5ed943eb2746193d4528dc46cc8ef930283ca84c1",
+        "gridDynamicMovementPaths": [
+          "13",
+          "15.1"
+        ],
+        "exactMovementPaths": [
+          "2.1.2",
+          "2.2",
+          "3",
+          "4.2",
+          "9",
+          "14.3"
+        ]
+      }
+    },
+    {
+      "file": "4ceddac903c86db3--STRIPE 1.avs",
+      "sha256": "4ceddac903c86db3ded26056cbdbba86e28fdf3e094306de7ec19712476edd9c",
+      "bytes": 7755,
+      "title": "STRIPE 1",
+      "source": {
+        "name": "STRIPE 1",
+        "sha256": "19f8f4ea07b414a463d00a12fa1639196a1e0fc1369d99e579e1f7cde26e6dcb"
+      },
+      "author": "micro.D",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "19f8f4ea07b414a463d00a12fa1639196a1e0fc1369d99e579e1f7cde26e6dcb"
+      }
+    },
+    {
+      "file": "4e1cc4d95ed51f31---+dAsN00b+- - screenmate (rMxD bY -+dAsN00b+-).avs",
+      "sha256": "4e1cc4d95ed51f31751f580da6d95ea2d3a9f7398cd51925a90c9bc2b1eda928",
+      "bytes": 11628,
+      "title": "-+dAsN00b+- - screenmate (rMxD bY -+dAsN00b+-)",
+      "source": {
+        "name": "-+dAsN00b+- - screenmate (rMxD bY -+dAsN00b+-)",
+        "sha256": "1e0f4b19c8ed89abd27c1e3a4cc7ee64a9a758a939fc88e572d65e1266927f41"
+      },
+      "author": "dAsN00b",
+      "authorBasis": "file name",
+      "credit": "remix; original author not recorded",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "1e0f4b19c8ed89abd27c1e3a4cc7ee64a9a758a939fc88e572d65e1266927f41",
+        "gridDynamicMovementPaths": [
+          "68.5",
+          "68.8",
+          "68.10",
+          "68.13"
+        ],
+        "exactMovementPaths": [
+          "68.1.3",
+          "68.2"
+        ]
+      }
+    },
+    {
+      "file": "50e0d846a440b730--justin - superscope love.avs",
+      "sha256": "50e0d846a440b73007f87d7c15cbf49d82fdedd2c05fa0f6466246bbabfc7c7a",
+      "bytes": 2588,
+      "title": "justin - superscope love",
+      "source": {
+        "name": "justin - superscope love",
+        "sha256": "ab2590b05681e7ee328dfe1669321187891641a0c86f722863401db583bc671a"
+      },
+      "author": "justin",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "ab2590b05681e7ee328dfe1669321187891641a0c86f722863401db583bc671a",
+        "exactMovementPaths": [
+          "5"
+        ]
+      }
+    },
+    {
+      "file": "511ad4c4a2a6be04--Nic01 - Swirling Mass.avs",
+      "sha256": "511ad4c4a2a6be041a086a29b222acf71a85762373d4471fe40e22899949d26c",
+      "bytes": 5967,
+      "title": "Nic01 - Swirling Mass",
+      "source": {
+        "name": "Nic01 - Swirling Mass",
+        "sha256": "749477eca3c059dbd32dcab7e99101d931e500efe96947d0cf8beed272e7fe49"
+      },
+      "author": "Nic01",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "749477eca3c059dbd32dcab7e99101d931e500efe96947d0cf8beed272e7fe49",
+        "gridDynamicMovementPaths": [
+          "2.2",
+          "2.4"
+        ]
+      }
+    },
+    {
+      "file": "515247664ce9babb--Tribute to Catminddo.avs",
+      "sha256": "515247664ce9babb144094900d49c539b3f010c40962897822f9b1a6e4377f69",
+      "bytes": 1073,
+      "title": "Tribute to Catminddo",
+      "source": {
+        "name": "Tribute to Catminddo",
+        "sha256": "f2c6116c4e6d0e032e28fb884c12ffe3471e79381d592c271c50419b91736a66"
+      },
+      "author": null,
+      "authorBasis": "unknown (tributes compilation)",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "f2c6116c4e6d0e032e28fb884c12ffe3471e79381d592c271c50419b91736a66"
+      }
+    },
+    {
+      "file": "52d0979f2c5d56a3--10____________skupers______________angelicorifice__backtotheeightbit__rmx.avs",
+      "sha256": "52d0979f2c5d56a3d4d390d42b9b17ba64fb1ed65aee080aaa61e098b2a87ceb",
+      "bytes": 9878,
+      "title": "10____________skupers______________angelicorifice__backtotheeightbit__rmx",
+      "source": {
+        "name": "10____________skupers______________angelicorifice__backtotheeightbit__rmx",
+        "sha256": "cf3fb94b8b829ed6a37f51e25e472c39950c1a68434a637548c5e34ad99da97b"
+      },
+      "author": "skupers",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "cf3fb94b8b829ed6a37f51e25e472c39950c1a68434a637548c5e34ad99da97b",
+        "exactMovementPaths": [
+          "8.2"
+        ]
+      }
+    },
+    {
+      "file": "593e7cbdc44e1ed4--01-Userkaft -  Laser lights.avs",
+      "sha256": "593e7cbdc44e1ed424a9b16d0d4ed6264b9ce3ed951a60a6169d45cd068e9ee1",
+      "bytes": 761,
+      "title": "01-Userkaft -  Laser lights",
+      "source": {
+        "name": "01-Userkaft -  Laser lights",
+        "sha256": "257c4ffde97bdd88220233bb679d8396e69e2b4ba00c3d1393cc44e71803d994"
+      },
+      "author": "Userkaft",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "257c4ffde97bdd88220233bb679d8396e69e2b4ba00c3d1393cc44e71803d994",
+        "exactMovementPaths": [
+          "5"
+        ]
+      }
+    },
+    {
+      "file": "631c3213c81150a4--02 - 143 = I Love You.avs",
+      "sha256": "631c3213c81150a4efc31c6f00009b06d29936da3fb6c4db5193e58afde7fe61",
+      "bytes": 921,
+      "title": "02 - 143 = I Love You",
+      "source": {
+        "name": "02 - 143 = I Love You",
+        "sha256": "da7f32513fbfd79bc9a84863734bf25d4649f01c6796229db95431ab3b7282bf"
+      },
+      "author": "JjcL237",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "da7f32513fbfd79bc9a84863734bf25d4649f01c6796229db95431ab3b7282bf"
+      }
+    },
+    {
+      "file": "6352c2deedb17a73--00___________________mazzy______________intro__connectingdotzerofour.avs",
+      "sha256": "6352c2deedb17a7383fbc435ec6b90060a50a65e756760df124902805808368b",
+      "bytes": 3304,
+      "title": "00___________________mazzy______________intro__connectingdotzerofour",
+      "source": {
+        "name": "00___________________mazzy______________intro__connectingdotzerofour",
+        "sha256": "3a424d517e8fd400c28d009de51532668dbb1cd481d699b9d43ce95e2efde8ab"
+      },
+      "author": "mazzy",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "3a424d517e8fd400c28d009de51532668dbb1cd481d699b9d43ce95e2efde8ab",
+        "gridDynamicMovementPaths": [
+          "6",
+          "7.3",
+          "7.4",
+          "10"
+        ],
+        "exactMovementPaths": [
+          "5",
+          "7.2",
+          "12.1"
+        ]
+      }
+    },
+    {
+      "file": "676bc7da28f2ddd1--Space Creation.avs",
+      "sha256": "676bc7da28f2ddd12f8a0710ce5d7cc2d5d547896dfe09c67b7aecf22e7a3379",
+      "bytes": 837,
+      "title": "Space Creation",
+      "source": {
+        "name": "Space Creation",
+        "sha256": "5b1d2cdb926125202d16014d2f51287faf7fc43297113f993512f3e61cde36a9"
+      },
+      "author": null,
+      "authorBasis": "unknown (compilation pack)",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "5b1d2cdb926125202d16014d2f51287faf7fc43297113f993512f3e61cde36a9",
+        "exactMovementPaths": [
+          "1.1.5"
+        ]
+      }
+    },
+    {
+      "file": "6a16a53719adfd34--001 . heart throbs water.avs",
+      "sha256": "6a16a53719adfd34cc79e26497108fb163b797a4c165582e93bc1ddb0ccf93f6",
+      "bytes": 6383,
+      "title": "001 . heart throbs water",
+      "source": {
+        "name": "001 . heart throbs water",
+        "sha256": "5941c08bf92dbeaf8d995e9dc0a3f009d487ca5c7063520e25535153494bfc25"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "5941c08bf92dbeaf8d995e9dc0a3f009d487ca5c7063520e25535153494bfc25",
+        "gridDynamicMovementPaths": [
+          "3.1",
+          "8",
+          "10"
+        ],
+        "exactMovementPaths": [
+          "2.2.5.8.3",
+          "15.2"
+        ]
+      }
+    },
+    {
+      "file": "6f2f6699cd48ea86--18-Userkaft - Electric interferences.avs",
+      "sha256": "6f2f6699cd48ea8639a2bf260f9464e7ed4ba51037b5afb10a1ba5192755bfed",
+      "bytes": 1479,
+      "title": "18-Userkaft - Electric interferences",
+      "source": {
+        "name": "18-Userkaft - Electric interferences",
+        "sha256": "2e25d8f77b9f02803490d75c349aab78479b8dc42561348a428159cf2406892f"
+      },
+      "author": "Userkaft",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "2e25d8f77b9f02803490d75c349aab78479b8dc42561348a428159cf2406892f",
+        "gridDynamicMovementPaths": [
+          "3",
+          "7"
+        ],
+        "exactMovementPaths": [
+          "2.7",
+          "4",
+          "5",
+          "8"
+        ]
+      }
+    },
+    {
+      "file": "7012d4fc1527fbdb--3 in 1.avs",
+      "sha256": "7012d4fc1527fbdb241456d91ab6312757e9945312a3e1da20e3dbd5e3257daf",
+      "bytes": 2391,
+      "title": "3 in 1",
+      "source": {
+        "name": "3 in 1",
+        "sha256": "5ef7122ed3d618bd4b8b5273575d5180ae2c55d25f17f4de903be895bbdaaa3f"
+      },
+      "author": "unripeLemon",
+      "authorBasis": "single-author pack",
+      "noticeClass": "credit",
+      "status": "unknown; notice asks for credit",
+      "flag": "credit requested",
+      "noticeSummary": "Asks for a credit when the preset is used.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "5ef7122ed3d618bd4b8b5273575d5180ae2c55d25f17f4de903be895bbdaaa3f",
+        "exactDynamicMovementPaths": [
+          "2.7"
+        ]
+      }
+    },
+    {
+      "file": "726b32b387d41de7--01-Picasso.avs",
+      "sha256": "726b32b387d41de76bb2cc0d61fb1b6849f75c0aed8441fe8e71270db0f5033b",
+      "bytes": 1427,
+      "title": "01-Picasso",
+      "source": {
+        "name": "01-Picasso",
+        "sha256": "59e929e350016235cd65a34e0e30906f8cfc351589e377f311acd71e6c5ca8c9"
+      },
+      "author": "Amphirion",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "59e929e350016235cd65a34e0e30906f8cfc351589e377f311acd71e6c5ca8c9"
+      }
+    },
+    {
+      "file": "72df0bb4130d4a6c--Tag - Lightspeed.avs",
+      "sha256": "72df0bb4130d4a6c1ce706256c22946193de7154076988bdb132dea21a78b824",
+      "bytes": 343,
+      "title": "Tag - Lightspeed",
+      "source": {
+        "name": "Tag - Lightspeed",
+        "sha256": "98900e4c32d26c5a1edee02c6784b78bab6dec385703b42dd9bd2e5613227afe"
+      },
+      "author": "Tag",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "98900e4c32d26c5a1edee02c6784b78bab6dec385703b42dd9bd2e5613227afe"
+      }
+    },
+    {
+      "file": "750025ec96a54fc0--01- Underwater.avs",
+      "sha256": "750025ec96a54fc0b7398f962c7db10c0dbf41184bcb153de72d8891a13208c1",
+      "bytes": 2252,
+      "title": "01- Underwater",
+      "source": {
+        "name": "01- Underwater",
+        "sha256": "2180d5520b4511a04fe9af59d94fba5086e6334b228c3690b6b68aac5ce158ea"
+      },
+      "author": "Amphirion",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "2180d5520b4511a04fe9af59d94fba5086e6334b228c3690b6b68aac5ce158ea"
+      }
+    },
+    {
+      "file": "76725d27a5a65791--lone - Gold shower 3D (justinmod).avs",
+      "sha256": "76725d27a5a6579197b11a5d68a1cb7e70f4c9b9224f691ba83d442754feda53",
+      "bytes": 480,
+      "title": "lone - Gold shower 3D (justinmod)",
+      "source": {
+        "name": "lone - Gold shower 3D (justinmod)",
+        "sha256": "c58615d45fc42e61852336a46d4bafcceb9bcd10f537e13b45b35c4a743be11b"
+      },
+      "author": "lone",
+      "authorBasis": "file name",
+      "credit": "modified by justin",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c58615d45fc42e61852336a46d4bafcceb9bcd10f537e13b45b35c4a743be11b",
+        "exactMovementPaths": [
+          "2"
+        ]
+      }
+    },
+    {
+      "file": "7fe4a725cb0b9e19--el-vis - golden.avs",
+      "sha256": "7fe4a725cb0b9e19cb012e64e181b5e5935a91cb5b4751a8be95a018a4681b6f",
+      "bytes": 4744,
+      "title": "el-vis - golden",
+      "source": {
+        "name": "el-vis - golden",
+        "sha256": "0cf0150ad897f30ba3e79e05e52f45ea5233af863ca33b7e359d6f9745838768"
+      },
+      "author": "el-vis",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "0cf0150ad897f30ba3e79e05e52f45ea5233af863ca33b7e359d6f9745838768",
+        "gridDynamicMovementPaths": [
+          "2.26",
+          "6"
+        ]
+      }
+    },
+    {
+      "file": "836c2c188e5c805c--022 . prewritten humor.avs",
+      "sha256": "836c2c188e5c805cb77e33b58b4db8eaad1ae420d3130fe45e4dc3481905279c",
+      "bytes": 12193,
+      "title": "022 . prewritten humor",
+      "source": {
+        "name": "022 . prewritten humor",
+        "sha256": "d88eec27a640fef59bb48919653a55cfb047b314a8db821d9da6fac89042c9a5"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "d88eec27a640fef59bb48919653a55cfb047b314a8db821d9da6fac89042c9a5",
+        "gridDynamicMovementPaths": [
+          "2.1.3.6",
+          "4",
+          "14.3",
+          "15",
+          "17",
+          "20",
+          "28.1",
+          "29"
+        ],
+        "exactMovementPaths": [
+          "10.3",
+          "16",
+          "19",
+          "23",
+          "33.1",
+          "33.3"
+        ]
+      }
+    },
+    {
+      "file": "856c908799ef3f38--Tuggummi - Falling Heavens.avs",
+      "sha256": "856c908799ef3f383325665add008bb371e804e259a0637bf6841e6dc346f28b",
+      "bytes": 4046,
+      "title": "Tuggummi - Falling Heavens",
+      "source": {
+        "name": "Tuggummi - Falling Heavens",
+        "sha256": "cd691031f520c89c9fd9fe9c2421fdde43a613b784b643453618caeac5e094af"
+      },
+      "author": "Tuggummi",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "cd691031f520c89c9fd9fe9c2421fdde43a613b784b643453618caeac5e094af"
+      }
+    },
+    {
+      "file": "8710daee9ad8404c--02____________________stardust______________roxon__twentynineisdisconnected__rmx.avs",
+      "sha256": "8710daee9ad8404c0ab4d21b88365e526b934dec7f996bb8c6a5be9ef42f1358",
+      "bytes": 3944,
+      "title": "02____________________stardust______________roxon__twentynineisdisconnected__rmx",
+      "source": {
+        "name": "02____________________stardust______________roxon__twentynineisdisconnected__rmx",
+        "sha256": "ee07690be567ea034652460e8f16bf04c757f9b7df21e089fc06b798fb5c07be"
+      },
+      "author": "Stardust",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "ee07690be567ea034652460e8f16bf04c757f9b7df21e089fc06b798fb5c07be"
+      }
+    },
+    {
+      "file": "878f4b77c3cc58ec--wheel.avs",
+      "sha256": "878f4b77c3cc58ecbfa51c96e2ec4dc968371bac7bc4c3517a7ca0c6df38820a",
+      "bytes": 719,
+      "title": "wheel",
+      "source": {
+        "name": "wheel",
+        "sha256": "9d3abecef6f03df858c8313d58c0c3e7b8b133cbe1a8d72c5af24d8aa90ba1f7"
+      },
+      "author": "vflorelo",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "9d3abecef6f03df858c8313d58c0c3e7b8b133cbe1a8d72c5af24d8aa90ba1f7",
+        "gridDynamicMovementPaths": [
+          "2"
+        ]
+      }
+    },
+    {
+      "file": "8ac521d8974655b4--Tuggummi - 48 - PREVIEW.avs",
+      "sha256": "8ac521d8974655b4add3339c907c344a4027828d71713957cc4b2f849107b775",
+      "bytes": 3424,
+      "title": "Tuggummi - 48 - PREVIEW",
+      "source": {
+        "name": "Tuggummi - 48 - PREVIEW",
+        "sha256": "eeba7da5c4ce54782d1bcd9d98cdbf5e198bfabe205e125a1c8ac6d69bdec0be"
+      },
+      "author": "Tuggummi",
+      "authorBasis": "file name",
+      "noticeClass": "restriction",
+      "status": "unknown; notice forbids misattribution",
+      "flag": "RESTRICTION",
+      "noticeSummary": "Allows reuse of parts; forbids copying the whole preset and claiming it.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "eeba7da5c4ce54782d1bcd9d98cdbf5e198bfabe205e125a1c8ac6d69bdec0be",
+        "gridDynamicMovementPaths": [
+          "2.2"
+        ]
+      }
+    },
+    {
+      "file": "8d298b88b482be90--duo - warm freeform.avs",
+      "sha256": "8d298b88b482be9018008dcbee8c58130328131c411bac7a033e1829e5bb261d",
+      "bytes": 1207,
+      "title": "duo - warm freeform",
+      "source": {
+        "name": "duo - warm freeform",
+        "sha256": "e1010684bf90c6cdcf833adf49a04b9383b05469fe7c913873a286b25964f4fd"
+      },
+      "author": "duo",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "e1010684bf90c6cdcf833adf49a04b9383b05469fe7c913873a286b25964f4fd",
+        "gridDynamicMovementPaths": [
+          "2.2.4",
+          "2.4"
+        ],
+        "exactMovementPaths": [
+          "2.2.3"
+        ]
+      }
+    },
+    {
+      "file": "8e73d41cfc91f0a8--lone - No way to go 3.avs",
+      "sha256": "8e73d41cfc91f0a8e17096680b005528d3690eec9ce6095ba940fc0ea27b635a",
+      "bytes": 273,
+      "title": "lone - No way to go 3",
+      "source": {
+        "name": "lone - No way to go 3",
+        "sha256": "c5622f176be4125483106c993c66c47345fe82d905df1cf3f5651e89fe4afcc9"
+      },
+      "author": "lone",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c5622f176be4125483106c993c66c47345fe82d905df1cf3f5651e89fe4afcc9"
+      }
+    },
+    {
+      "file": "904fc28ffb8625cc--001 . moments become us.avs",
+      "sha256": "904fc28ffb8625ccc5372ceee6d93f0eb3d6a92991e1e1ed97a12820c055a350",
+      "bytes": 7430,
+      "title": "001 . moments become us",
+      "source": {
+        "name": "001 . moments become us",
+        "sha256": "10d2f3e7a4546058466dafa6749c4e1987309e05f2714cbdabbb25244c155ab2"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "10d2f3e7a4546058466dafa6749c4e1987309e05f2714cbdabbb25244c155ab2",
+        "gridDynamicMovementPaths": [
+          "2.1.2.2.4",
+          "2.1.2.6",
+          "3.5",
+          "22"
+        ],
+        "exactMovementPaths": [
+          "2.1.2.2.3",
+          "10",
+          "11",
+          "19",
+          "23",
+          "27.1",
+          "27.7",
+          "28",
+          "29"
+        ]
+      }
+    },
+    {
+      "file": "9dce757a7f956a86--justin - joy.avs",
+      "sha256": "9dce757a7f956a86db3665904a395eae625542dea5931529397d4b3657adde2b",
+      "bytes": 2533,
+      "title": "justin - joy",
+      "source": {
+        "name": "justin - joy",
+        "sha256": "a1c94faf54dcef92c43227253ef51effbee416f65587171585727124b6ac6d19"
+      },
+      "author": "justin",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "a1c94faf54dcef92c43227253ef51effbee416f65587171585727124b6ac6d19"
+      }
+    },
+    {
+      "file": "a996eca8f329c3d8--Universe of Lights (Green Version).avs",
+      "sha256": "a996eca8f329c3d840d34edee0e908aebc9ea55fae814351409dbb8e7b1b0cec",
+      "bytes": 860,
+      "title": "Universe of Lights (Green Version)",
+      "source": {
+        "name": "Universe of Lights (Green Version)",
+        "sha256": "02eac452bf5a3f5865e77f495f0eab93f6ab15b60e984b07ee8c2c362139d92e"
+      },
+      "author": null,
+      "authorBasis": "unknown (compilation pack)",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "02eac452bf5a3f5865e77f495f0eab93f6ab15b60e984b07ee8c2c362139d92e",
+        "exactMovementPaths": [
+          "1.3",
+          "5.2"
+        ]
+      }
+    },
+    {
+      "file": "b2e3ee4b7a50b3b0--01.____________over my head.avs",
+      "sha256": "b2e3ee4b7a50b3b0638ea608ff39f34ea2ed113d6a1fb1c3f75ee2d6cd2f05bc",
+      "bytes": 4313,
+      "title": "01.____________over my head",
+      "source": {
+        "name": "01.____________over my head",
+        "sha256": "a6cbb5c9e210a412722b058f341ae631ff28670d7cc126f1de667b5c576ac28e"
+      },
+      "author": "Amphirion",
+      "authorBasis": "single-author pack",
+      "noticeClass": "restriction",
+      "status": "unknown; notice forbids misattribution",
+      "flag": "RESTRICTION",
+      "noticeSummary": "Allows reuse of parts; forbids copying the whole preset and claiming it.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "a6cbb5c9e210a412722b058f341ae631ff28670d7cc126f1de667b5c576ac28e",
+        "gridDynamicMovementPaths": [
+          "6",
+          "9"
+        ],
+        "exactMovementPaths": [
+          "4",
+          "7.2"
+        ]
+      }
+    },
+    {
+      "file": "b43455013d1a1815--001 . earte zed naer777 v7.avs",
+      "sha256": "b43455013d1a1815159317b082ee4be793677b05bba001bf00fc87795b76d764",
+      "bytes": 7213,
+      "title": "001 . earte zed naer777 v7",
+      "source": {
+        "name": "001 . earte zed naer777 v7",
+        "sha256": "43051fa5b75c7093c281f0ebdfeb22924390f5e24f524555c0d563b2d5bea2f4"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "43051fa5b75c7093c281f0ebdfeb22924390f5e24f524555c0d563b2d5bea2f4",
+        "gridDynamicMovementPaths": [
+          "4.1",
+          "17.4"
+        ],
+        "exactMovementPaths": [
+          "4.5",
+          "10",
+          "11",
+          "12.4",
+          "13"
+        ]
+      }
+    },
+    {
+      "file": "b577d2c35a2de35e--Imported Fire.avs",
+      "sha256": "b577d2c35a2de35e802fbef7d4d68c6e201c138b2d7d5749bdb864bfdf125388",
+      "bytes": 942,
+      "title": "Imported Fire",
+      "source": {
+        "name": "Imported Fire",
+        "sha256": "95d63d9f91d53f240982be42c41d0494ce185c020d9eb1039a24c09a68f015b5"
+      },
+      "author": null,
+      "authorBasis": "unknown (compilation pack)",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "95d63d9f91d53f240982be42c41d0494ce185c020d9eb1039a24c09a68f015b5",
+        "gridDynamicMovementPaths": [
+          "1.1.13"
+        ],
+        "exactMovementPaths": [
+          "1.1.14",
+          "1.2"
+        ]
+      }
+    },
+    {
+      "file": "b68f79db0ede7898--02 - Tuggummi - Sound Pyramid.avs",
+      "sha256": "b68f79db0ede7898ada8de14596b46b69225ad24dd238bd07cc1c4d2f5201052",
+      "bytes": 4020,
+      "title": "02 - Tuggummi - Sound Pyramid",
+      "source": {
+        "name": "02 - Tuggummi - Sound Pyramid",
+        "sha256": "6be2d78e90b7497b63c7f1fcbc2e895c35713ec6b8c7aac46cc2e09fbfbccbb4"
+      },
+      "author": "Tuggummi",
+      "authorBasis": "file name",
+      "noticeClass": "restriction",
+      "status": "unknown; notice forbids misattribution",
+      "flag": "RESTRICTION",
+      "noticeSummary": "Allows reuse of parts; forbids copying the whole preset and claiming it.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "6be2d78e90b7497b63c7f1fcbc2e895c35713ec6b8c7aac46cc2e09fbfbccbb4"
+      }
+    },
+    {
+      "file": "b72fe3f9d0bfff86--000 . intro.avs",
+      "sha256": "b72fe3f9d0bfff8670c715dfd42b4f239086cdca1d30bb1bed604436d04087fd",
+      "bytes": 7624,
+      "title": "000 . intro",
+      "source": {
+        "name": "000 . intro",
+        "sha256": "c50f53f2092dd2169de991015e99f5a525020ac7482d83059e40b52559c106e3"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c50f53f2092dd2169de991015e99f5a525020ac7482d83059e40b52559c106e3",
+        "gridDynamicMovementPaths": [
+          "2.1.2.2.3",
+          "2.1.2.6",
+          "18"
+        ],
+        "exactMovementPaths": [
+          "6",
+          "13",
+          "14",
+          "24.1",
+          "25",
+          "28"
+        ]
+      }
+    },
+    {
+      "file": "b9859c93bc537ca6--justin - spiro.avs",
+      "sha256": "b9859c93bc537ca665cee71c5aa70ca48f2dd48788f40383fb485c0a8b5eb4d5",
+      "bytes": 1497,
+      "title": "justin - spiro",
+      "source": {
+        "name": "justin - spiro",
+        "sha256": "ed0c96d56e3a13a629ff6d94ebccaad4134878a3b20a05038aba63223913ff3b"
+      },
+      "author": "justin",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "ed0c96d56e3a13a629ff6d94ebccaad4134878a3b20a05038aba63223913ff3b"
+      }
+    },
+    {
+      "file": "bcc15a6e8ff1a9d2--002 . dcgjgf v4.avs",
+      "sha256": "bcc15a6e8ff1a9d218acc4e3c324ef7094a739684f09d53dcca5fe90001e7faa",
+      "bytes": 5413,
+      "title": "002 . dcgjgf v4",
+      "source": {
+        "name": "002 . dcgjgf v4",
+        "sha256": "1da7fc2a1be2ca481341a6b68532911662433be45038dd4f9546f065854fa418"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "1da7fc2a1be2ca481341a6b68532911662433be45038dd4f9546f065854fa418",
+        "gridDynamicMovementPaths": [
+          "2.5.4.14",
+          "14.1"
+        ],
+        "exactMovementPaths": [
+          "2.5.4.11.2",
+          "3",
+          "4",
+          "11",
+          "13"
+        ]
+      }
+    },
+    {
+      "file": "be8d9328f93df5f2--01-Userkaft - Phsycotic.avs",
+      "sha256": "be8d9328f93df5f2aa42806df40e17025fe0a88e2d9bdaac9732a3e16bd42c35",
+      "bytes": 1577,
+      "title": "01-Userkaft - Phsycotic",
+      "source": {
+        "name": "01-Userkaft - Phsycotic",
+        "sha256": "92c4b90551df9a4f46cf9df87e2f5badb83946e9d3926fbba4f28bf5acf3c255"
+      },
+      "author": "Userkaft",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "92c4b90551df9a4f46cf9df87e2f5badb83946e9d3926fbba4f28bf5acf3c255",
+        "gridDynamicMovementPaths": [
+          "3"
+        ]
+      }
+    },
+    {
+      "file": "bf5ddb51007243e4--ewrt.avs",
+      "sha256": "bf5ddb51007243e49f2d1011106a9b77c77fcaf26ba012070d656cddd5e5b50a",
+      "bytes": 773,
+      "title": "ewrt",
+      "source": {
+        "name": "ewrt",
+        "sha256": "e46affb1deb11f571e60885d6a8e56713caafc39ceb6a9df97131dee8ab0e5cc"
+      },
+      "author": "Catminddo",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "e46affb1deb11f571e60885d6a8e56713caafc39ceb6a9df97131dee8ab0e5cc",
+        "exactMovementPaths": [
+          "4.1"
+        ]
+      }
+    },
+    {
+      "file": "c18337408519cd09--Neverlong.avs",
+      "sha256": "c18337408519cd0972d8398c037d5387435769bd349f3b7cfb57558f80189acc",
+      "bytes": 2557,
+      "title": "Neverlong",
+      "source": {
+        "name": "Neverlong",
+        "sha256": "c61cc979ec72ac41802fb10fec1e3682c2b4a9fd2c7e260de2ccb489dd30a005"
+      },
+      "author": null,
+      "authorBasis": "unknown (compilation pack)",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c61cc979ec72ac41802fb10fec1e3682c2b4a9fd2c7e260de2ccb489dd30a005",
+        "exactMovementPaths": [
+          "1.1.7",
+          "1.2.2",
+          "1.3"
+        ]
+      }
+    },
+    {
+      "file": "c3354fec58eeebb7--01-Picasso.avs",
+      "sha256": "c3354fec58eeebb7f9995cb479e35de3649c146e348a54c54b24dd76b0ed650e",
+      "bytes": 1468,
+      "title": "01-Picasso",
+      "source": {
+        "name": "01-Picasso",
+        "sha256": "0d698cd917d1ddd37b51dd439d615a05afacfd37f15d154dcefebaeea0a37d8b"
+      },
+      "author": "Amphirion",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "0d698cd917d1ddd37b51dd439d615a05afacfd37f15d154dcefebaeea0a37d8b"
+      }
+    },
+    {
+      "file": "c51383263f5f35d6--Tuggummi - 4-way.avs",
+      "sha256": "c51383263f5f35d6ab8d928e48a23ab68a7b84088ba997ffeaaf2d9e76948f45",
+      "bytes": 1357,
+      "title": "Tuggummi - 4-way",
+      "source": {
+        "name": "Tuggummi - 4-way",
+        "sha256": "21bc3c1f7c9e99c5c6166df5a2b1647d96a692004be4b49064f9118b84b3818f"
+      },
+      "author": "Tuggummi",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "21bc3c1f7c9e99c5c6166df5a2b1647d96a692004be4b49064f9118b84b3818f"
+      }
+    },
+    {
+      "file": "c523c556b4183708--Nic01 - Interferenz.avs",
+      "sha256": "c523c556b4183708fb20bc0b028b285b38f5f9aed7080efd348c26853fa6eac9",
+      "bytes": 1117,
+      "title": "Nic01 - Interferenz",
+      "source": {
+        "name": "Nic01 - Interferenz",
+        "sha256": "40afd25641d9fafa4de9064437a57579308089a74ed4d28822d5cc278877a0ae"
+      },
+      "author": "Nic01",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "40afd25641d9fafa4de9064437a57579308089a74ed4d28822d5cc278877a0ae",
+        "gridDynamicMovementPaths": [
+          "14"
+        ],
+        "exactMovementPaths": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ]
+      }
+    },
+    {
+      "file": "c6184f2e4b0717a4--Trip sperimee243.avs",
+      "sha256": "c6184f2e4b0717a41aab397c4b4492343056ceee70db21ae84b4a4686ec54c5d",
+      "bytes": 1410,
+      "title": "Trip sperimee243",
+      "source": {
+        "name": "Trip sperimee243",
+        "sha256": "edcc1d9bfb3992380a482bde80dde2e5da5104515235a8a49780f0700740152b"
+      },
+      "author": "Catminddo",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "edcc1d9bfb3992380a482bde80dde2e5da5104515235a8a49780f0700740152b"
+      }
+    },
+    {
+      "file": "cb3b23488cf407f3--15_______zamuz______________Òleo__effulgenceaureole_rmx.avs",
+      "sha256": "cb3b23488cf407f322c96b15132ace3c404a4b7cdbd49bd1e8ca7f6dc16961dc",
+      "bytes": 5208,
+      "title": "15_______zamuz______________Òleo__effulgenceaureole_rmx",
+      "source": {
+        "name": "15_______zamuz______________Òleo__effulgenceaureole_rmx",
+        "sha256": "8574f905a87606dc21beeb4eb7a80b56dbd79c4a70d4056ade26aa4f614bf5e5"
+      },
+      "author": "zamuz",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "8574f905a87606dc21beeb4eb7a80b56dbd79c4a70d4056ade26aa4f614bf5e5",
+        "gridDynamicMovementPaths": [
+          "1.8"
+        ],
+        "exactMovementPaths": [
+          "3",
+          "4"
+        ]
+      }
+    },
+    {
+      "file": "d323b8955c54d77e--0 - exploration.avs",
+      "sha256": "d323b8955c54d77e20b54a095e5b46ba87547359c85fe734d39ea088d67490bb",
+      "bytes": 1401,
+      "title": "0 - exploration",
+      "source": {
+        "name": "0 - exploration",
+        "sha256": "c8e6774178bafd5d4b5891d84c9d216feb58293346207ac71383079f97335ea0"
+      },
+      "author": "fragmer",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c8e6774178bafd5d4b5891d84c9d216feb58293346207ac71383079f97335ea0"
+      }
+    },
+    {
+      "file": "d4693c8e03031fc5--Tuggummi - Nightmare Flower.avs",
+      "sha256": "d4693c8e03031fc55b55565a4e9d1c3cc5f369153fc73d9804e0790975496636",
+      "bytes": 981,
+      "title": "Tuggummi - Nightmare Flower",
+      "source": {
+        "name": "Tuggummi - Nightmare Flower",
+        "sha256": "2a4a4900ada7a79a7f439d70dda2c288efe001183d5e3ce132dc2d7bec13b019"
+      },
+      "author": "Tuggummi",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "2a4a4900ada7a79a7f439d70dda2c288efe001183d5e3ce132dc2d7bec13b019",
+        "exactMovementPaths": [
+          "12"
+        ]
+      }
+    },
+    {
+      "file": "d5ac0a2afd637759--002 . dcgjgf v5.avs",
+      "sha256": "d5ac0a2afd6377591baa9919ca2256b2f8270ccbc729401ef5d8eb0137855df5",
+      "bytes": 5477,
+      "title": "002 . dcgjgf v5",
+      "source": {
+        "name": "002 . dcgjgf v5",
+        "sha256": "e0465e999e930adc4cd5478db622fd9c6bba0972389b4399a105fde015217de4"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "e0465e999e930adc4cd5478db622fd9c6bba0972389b4399a105fde015217de4",
+        "gridDynamicMovementPaths": [
+          "2.5.4.14",
+          "14.1"
+        ],
+        "exactMovementPaths": [
+          "2.5.4.11.2",
+          "3",
+          "4",
+          "11",
+          "13"
+        ]
+      }
+    },
+    {
+      "file": "d90007b86395277d--02. Superscope 2k2.avs",
+      "sha256": "d90007b86395277d6e167e791e31595edced6435b08544cc910c39aa0b73abdd",
+      "bytes": 1574,
+      "title": "02. Superscope 2k2",
+      "source": {
+        "name": "02. Superscope 2k2",
+        "sha256": "f0664ed18672bc6970ef417e9952954ed85dc92a6022156914a309b4bd9409bf"
+      },
+      "author": "avs-ike (Ike Delongchamp)",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "f0664ed18672bc6970ef417e9952954ed85dc92a6022156914a309b4bd9409bf",
+        "gridDynamicMovementPaths": [
+          "3"
+        ]
+      }
+    },
+    {
+      "file": "dc7d230624b27737--yathosho__skogsklocka.avs",
+      "sha256": "dc7d230624b277370ec3269b776f268105d94e6e5b1b7acc7da25e9949d2ba6e",
+      "bytes": 864,
+      "title": "yathosho__skogsklocka",
+      "source": {
+        "name": "yathosho__skogsklocka",
+        "sha256": "c333ad84a54af5685a9b503dd7d0f1804fc8990205025daa0bcf26edb4fd6a4e"
+      },
+      "author": "yathosho",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c333ad84a54af5685a9b503dd7d0f1804fc8990205025daa0bcf26edb4fd6a4e"
+      }
+    },
+    {
+      "file": "de0b3c8bf055e485--02-Userkaft - Dimensional Gate.avs",
+      "sha256": "de0b3c8bf055e48538b5e03b3d4c06cdf28209824abcb19ad108c4e4fd166514",
+      "bytes": 1076,
+      "title": "02-Userkaft - Dimensional Gate",
+      "source": {
+        "name": "02-Userkaft - Dimensional Gate",
+        "sha256": "ab4bec1bd12f7be73c5041309209fe21d839bac70c46026644262bd3be675b45"
+      },
+      "author": "Userkaft",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "ab4bec1bd12f7be73c5041309209fe21d839bac70c46026644262bd3be675b45",
+        "exactMovementPaths": [
+          "2.8"
+        ]
+      }
+    },
+    {
+      "file": "e930ccde0cf35d08--02 - Montana - Countefeit.avs",
+      "sha256": "e930ccde0cf35d087be5d7e1a961566c2ade665c045115843e9f899bd373c086",
+      "bytes": 670,
+      "title": "02 - Montana - Countefeit",
+      "source": {
+        "name": "02 - Montana - Countefeit",
+        "sha256": "9758a28020a020365f90d6ebccc5a3188f2e517e3a1890d4d4b8867c570e5027"
+      },
+      "author": "Montana",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "9758a28020a020365f90d6ebccc5a3188f2e517e3a1890d4d4b8867c570e5027",
+        "exactDynamicMovementPaths": [
+          "2.2"
+        ]
+      }
+    },
+    {
+      "file": "f42950bcd200cdc2--acid glassex1.avs",
+      "sha256": "f42950bcd200cdc25c83f6d2d9326f9c66391f776097752d777476e420e460cb",
+      "bytes": 902,
+      "title": "acid glassex1",
+      "source": {
+        "name": "acid glassex1",
+        "sha256": "fc52da88c36ecdb02a5dbf6ae64b1f6b6d20bd73d95d15b99153efefff544151"
+      },
+      "author": "Catminddo",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "fc52da88c36ecdb02a5dbf6ae64b1f6b6d20bd73d95d15b99153efefff544151"
+      }
+    },
+    {
+      "file": "f68886b777a66ad1--justin - bouncing colorfade.avs",
+      "sha256": "f68886b777a66ad1872ce4459b58d49b28bb86d3b7243147ff3ed779df3aecc1",
+      "bytes": 493,
+      "title": "justin - bouncing colorfade",
+      "source": {
+        "name": "justin - bouncing colorfade",
+        "sha256": "91560da9c68c200559652d3777229663e8fdbaa41c23ef69b37b11445b4abca0"
+      },
+      "author": "justin",
+      "authorBasis": "file name",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "91560da9c68c200559652d3777229663e8fdbaa41c23ef69b37b11445b4abca0"
+      }
+    },
+    {
+      "file": "fbcd2e85923be414--avstut00.avs",
+      "sha256": "fbcd2e85923be41466c926a0ab5712cf2b1686f3fb697c21daa66fc15f9bfdaa",
+      "bytes": 605,
+      "title": "avstut00",
+      "source": {
+        "name": "avstut00",
+        "sha256": "c56da75b24b6a8c38b543ccd4e17672b61549235f71f58b89687c891f9695cfe"
+      },
+      "author": null,
+      "authorBasis": "unknown",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c56da75b24b6a8c38b543ccd4e17672b61549235f71f58b89687c891f9695cfe"
+      }
+    },
+    {
+      "file": "fc5d7699acfa81f0--Still Motion.avs",
+      "sha256": "fc5d7699acfa81f0652b8be94f1a98f948c148a9eca489c12b664cd87d070da9",
+      "bytes": 734,
+      "title": "Still Motion",
+      "source": {
+        "name": "Still Motion",
+        "sha256": "4656f159ac293efb28100a6928cd042e5f7ff0e584ed7a2f624365ffdd27cc9c"
+      },
+      "author": "Horse-Fly",
+      "authorBasis": "comment signature",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "4656f159ac293efb28100a6928cd042e5f7ff0e584ed7a2f624365ffdd27cc9c",
+        "exactMovementPaths": [
+          "2.5"
+        ]
+      }
+    },
+    {
+      "file": "fdd74e78a509befe--Euclid (Sonix Mix) [1 stars].avs",
+      "sha256": "fdd74e78a509befee47ec39c15f66eef8955f242b7026dfc331eb93421205a62",
+      "bytes": 3203,
+      "title": "Euclid (Sonix Mix)",
+      "source": {
+        "name": "Euclid (Sonix Mix)",
+        "sha256": "c188a76c1230ca85cb146c2cc148185fd7c1d9f3ba8efc4107a75e392409c289"
+      },
+      "author": "Horse-Fly",
+      "authorBasis": "comment signature",
+      "credit": "Sonix Mix; optimized by Tuggummi",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "c188a76c1230ca85cb146c2cc148185fd7c1d9f3ba8efc4107a75e392409c289",
+        "gridDynamicMovementPaths": [
+          "3.2",
+          "4",
+          "6",
+          "7"
+        ],
+        "exactMovementPaths": [
+          "2.1.1.1.2",
+          "2.1.1.2.2",
+          "2.1.1.3.1.2",
+          "2.1.1.3.2.2",
+          "8"
+        ]
+      }
+    },
+    {
+      "file": "fee5cd112bc0f0c9--002 . aeduqeta.avs",
+      "sha256": "fee5cd112bc0f0c9357e57458e1e85a74dada32cab5d6fcc07a977c16c10dcfd",
+      "bytes": 6088,
+      "title": "002 . aeduqeta",
+      "source": {
+        "name": "002 . aeduqeta",
+        "sha256": "f67fe5088f96efcd8242cba0cd81181b9fa477c85bc15189dc8c998681bc6d94"
+      },
+      "author": "framesofreality",
+      "authorBasis": "single-author pack",
+      "noticeClass": "none",
+      "status": "unknown",
+      "flag": "",
+      "noticeSummary": "No reuse notice found in a Comment effect.",
+      "remastered": {
+        "profile": "resident-v1",
+        "sourceSha256": "f67fe5088f96efcd8242cba0cd81181b9fa477c85bc15189dc8c998681bc6d94",
+        "gridDynamicMovementPaths": [
+          "2.5.3.20",
+          "4.1"
+        ],
+        "exactMovementPaths": [
+          "7",
+          "11"
+        ]
+      }
+    }
+  ],
+  "withheld": [
+    {
+      "title": "02 - JaVS - Frontlines - Burned",
+      "author": "JaVS",
+      "reason": "The author asks to be contacted before the preset is used; no permission is on record."
+    },
+    {
+      "title": "DarK MatteR - IV - 060 - Go tO",
+      "author": "DarK MatteR",
+      "reason": "The author asks to be contacted before the preset is used; no permission is on record."
+    }
+  ]
+}

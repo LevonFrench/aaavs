@@ -1,0 +1,2237 @@
+{
+  "format": "aaavs-node-video-bank",
+  "version": 1,
+  "name": "Native VJ studies",
+  "defaults": {
+    "captureBpm": 128,
+    "captureTimes": [
+      3,
+      7.5,
+      12
+    ]
+  },
+  "entries": [
+    {
+      "id": "paired-arc-corridor-study",
+      "name": "Paired arc corridor · Study",
+      "pairId": "paired-arc-corridor",
+      "variant": "reconstruction",
+      "graphFile": "paired-arc-corridor-study.graph.json",
+      "summary": "Two opposed arc walls, warm red/yellow contrast, receding luminous center.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 100,
+          "note": "Sampled short reference motif"
+        }
+      ],
+      "gaps": [
+        "Existing scopes draw complete contours: outer arcs crop at the canvas, but the source clip mask and red architecture are approximations."
+      ],
+      "tags": [
+        "paired-arc-corridor",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "paired-arc-corridor-remix",
+      "name": "Arclight Blossom",
+      "pairId": "paired-arc-corridor",
+      "variant": "creative",
+      "graphFile": "paired-arc-corridor-remix.graph.json",
+      "summary": "Fold the opposed warm arcs into a four-sector architectural flower; half-note accents illuminate its central corona.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 100,
+          "note": "Sampled short reference motif"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "paired-arc-corridor",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "orbital-dash-rings-study",
+      "name": "Orbital dash rings · Study",
+      "pairId": "orbital-dash-rings",
+      "variant": "reconstruction",
+      "graphFile": "orbital-dash-rings-study.graph.json",
+      "summary": "Multiple separated cap rings surrounding a small bright center.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 500,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 53,
+          "setupId": "dense-circular-radar",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "Radial caps are analytic wedges rather than independent dot sprites; the source core texture and exact ring counts differ."
+      ],
+      "tags": [
+        "orbital-dash-rings",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "orbital-dash-rings-remix",
+      "name": "Orbital Loom",
+      "pairId": "orbital-dash-rings",
+      "variant": "creative",
+      "graphFile": "orbital-dash-rings-remix.graph.json",
+      "summary": "Let traveling cap rings drift over an independent spectrum loom; bar accents illuminate the weave while the half-note core breathes.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 500,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 53,
+          "setupId": "dense-circular-radar",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "orbital-dash-rings",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "radial-spoke-flight-study",
+      "name": "Radial spoke flight · Study",
+      "pairId": "radial-spoke-flight",
+      "variant": "reconstruction",
+      "graphFile": "radial-spoke-flight-study.graph.json",
+      "summary": "Separated radial luminous bars repeated through depth, with chromatic edges.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 200,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 129,
+          "note": "Matching long reference family"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 130.75,
+          "setupId": "radial-streak-tunnel",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "Radialbars draws wedges whose width expands with radius, rather than the reference independent rectangular sprites. Motion follows musical reaches rather than matching the video camera."
+      ],
+      "tags": [
+        "radial-spoke-flight",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "radial-spoke-flight-remix",
+      "name": "Spoke Atrium",
+      "pairId": "radial-spoke-flight",
+      "variant": "creative",
+      "graphFile": "radial-spoke-flight-remix.graph.json",
+      "summary": "Fly unequal spoke rings above a resonant grid floor; bar accents bend the floor while half-note accents extend the spokes.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 200,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 129,
+          "note": "Matching long reference family"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 130.75,
+          "setupId": "radial-streak-tunnel",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "radial-spoke-flight",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "diamond-runway-study",
+      "name": "Diamond runway · Study",
+      "pairId": "diamond-runway",
+      "variant": "reconstruction",
+      "graphFile": "diamond-runway-study.graph.json",
+      "summary": "A sequence of real four-vertex scope contours grows from a central vanishing point.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 203,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 300.75,
+          "setupId": "mirrored-diamond-runway",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "Straight four-vertex outlines preserve the motif, but corner rounding, source overlay debris and exact camera travel are absent. The long reference mirrored side rows and floor reflection are not reproduced."
+      ],
+      "tags": [
+        "diamond-runway",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "diamond-runway-remix",
+      "name": "Counterphase Gate",
+      "pairId": "diamond-runway",
+      "variant": "creative",
+      "graphFile": "diamond-runway-remix.graph.json",
+      "summary": "Rotate an eight-fold mirror over a slower diamond flight; small waveform bends turn rigid gates into a resonant corridor.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 203,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 300.75,
+          "setupId": "mirrored-diamond-runway",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "diamond-runway",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "octagon-contours-study",
+      "name": "Octagon contours · Study",
+      "pairId": "octagon-contours",
+      "variant": "reconstruction",
+      "graphFile": "octagon-contours-study.graph.json",
+      "summary": "Eight-vertex luminous outlines at phase-offset radii form a nested contour corridor.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 13,
+          "setupId": "nested-octagons",
+          "note": "Verified first-cycle octagon setup"
+        }
+      ],
+      "gaps": [
+        "The reference modulates contour thickness, debris and color continuously; this study keeps editable geometric outlines and discrete palette roles."
+      ],
+      "tags": [
+        "octagon-contours",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "octagon-contours-remix",
+      "name": "Counterphase Observatory",
+      "pairId": "octagon-contours",
+      "variant": "creative",
+      "graphFile": "octagon-contours-remix.graph.json",
+      "summary": "Let a separately bar-accented phosphor orbit answer the waveform-flexing octagons inside a sixteen-fold reflected observatory.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 13,
+          "setupId": "nested-octagons",
+          "note": "Verified first-cycle octagon setup"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "octagon-contours",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "eightfold-star-study",
+      "name": "Eightfold star · Study",
+      "pairId": "eightfold-star",
+      "variant": "reconstruction",
+      "graphFile": "eightfold-star-study.graph.json",
+      "summary": "A four-vertex contour field folded into eight angular sectors produces a star contour family.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 400,
+          "note": "Sampled short reference motif"
+        }
+      ],
+      "gaps": [
+        "This is a folded polygon study: exact alternating star radii and reference streak particles are not independently controllable with the current passes."
+      ],
+      "tags": [
+        "eightfold-star",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "eightfold-star-remix",
+      "name": "Twelvefold Crown",
+      "pairId": "eightfold-star",
+      "variant": "creative",
+      "graphFile": "eightfold-star-remix.graph.json",
+      "summary": "Grow a twelve-sector rotating contour flower around an independent bar-accented corona crown while phase-offset contours continue their two-bar flight.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 400,
+          "note": "Sampled short reference motif"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "eightfold-star",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "barcode-hourglass-study",
+      "name": "Barcode hourglass · Study",
+      "pairId": "barcode-hourglass",
+      "variant": "reconstruction",
+      "graphFile": "barcode-hourglass-study.graph.json",
+      "summary": "Pinched wire-cage geometry with mirrored bars and an audio-fed moving scan band.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 1404,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 170.75,
+          "setupId": "barcode-hourglass",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "The cage uses curved longitude wires rather than clipped rectangular barcode strips; the reference tile tunnel and exact camera are absent."
+      ],
+      "tags": [
+        "barcode-hourglass",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "barcode-hourglass-remix",
+      "name": "Crossed Apertures",
+      "pairId": "barcode-hourglass",
+      "variant": "creative",
+      "graphFile": "barcode-hourglass-remix.graph.json",
+      "summary": "Repeat the pinched cage as two drifting panels and accent its ink on half notes, creating a changing double-stage aperture.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 1404,
+          "note": "Sampled short reference motif"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 170.75,
+          "setupId": "barcode-hourglass",
+          "note": "Verified first-cycle setup"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "barcode-hourglass",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "dark-vortex-study",
+      "name": "Dark vortex · Study",
+      "pairId": "dark-vortex",
+      "variant": "reconstruction",
+      "graphFile": "dark-vortex-study.graph.json",
+      "summary": "Sparse luminous logarithmic filaments circulate around a dark core.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 1100,
+          "note": "Sampled short reference motif"
+        }
+      ],
+      "gaps": [
+        "The existing vortex has a bounded subject mask; the reference full-frame soft vortex and exact shaded circle are approximated."
+      ],
+      "tags": [
+        "dark-vortex",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "dark-vortex-remix",
+      "name": "Unfolded Current",
+      "pairId": "dark-vortex",
+      "variant": "creative",
+      "graphFile": "dark-vortex-remix.graph.json",
+      "summary": "Unwrap the log spiral into a slowly rolling horizontal field; half-note ink accents reveal its filament flow.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=o4B2Ut7nciM",
+          "timeSec": 1100,
+          "note": "Sampled short reference motif"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "dark-vortex",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "rainbow-line-grid-study",
+      "name": "Rainbow line grid · Study",
+      "pairId": "rainbow-line-grid",
+      "variant": "reconstruction",
+      "graphFile": "rainbow-line-grid-study.graph.json",
+      "summary": "Bright horizontal scope rails cross full-frame vertical warp lines; phase-offset rows translate through a three-colour lattice.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 1.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "rainbow-line-grid"
+        }
+      ],
+      "gaps": [
+        "The explicit crossing rails preserve a luminous lattice, but the native warp has restrained curvature; free 3D plane transforms, continuous per-line rainbow gradients and intersection flares are absent."
+      ],
+      "tags": [
+        "rainbow-line-grid",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "rainbow-line-grid-remix",
+      "name": "Prismatic Switchyard",
+      "pairId": "rainbow-line-grid",
+      "variant": "creative",
+      "graphFile": "rainbow-line-grid-remix.graph.json",
+      "summary": "Make the horizontal rails bend with audio and re-panel their crossings on two-bar boundaries; a half-note accent lights the independent vertical field.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 1.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "rainbow-line-grid"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "rainbow-line-grid",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "wavy-contours-study",
+      "name": "Wavy contours · Study",
+      "pairId": "wavy-contours",
+      "variant": "reconstruction",
+      "graphFile": "wavy-contours-study.graph.json",
+      "summary": "Six nested neon contours combine a procedural three-lobe harmonic with a smaller two-lobe wave; independent radius sweeps keep their flight visible in quiet audio.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 28,
+          "note": "Verified first-cycle setup",
+          "setupId": "wavy-contours"
+        }
+      ],
+      "gaps": [
+        "The existing phosphor orbit supplies a fixed three-plus-two harmonic, not the source continuously changing two-to-four-lobe SDF; exact contour phase and per-ring gradients remain absent."
+      ],
+      "tags": [
+        "wavy-contours",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "wavy-contours-remix",
+      "name": "Resonant Specimen",
+      "pairId": "wavy-contours",
+      "variant": "creative",
+      "graphFile": "wavy-contours-remix.graph.json",
+      "summary": "Fold the harmonic lobes into an eight-sector specimen while four-bar flight and stronger waveform bend create a different resonant silhouette.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 28,
+          "note": "Verified first-cycle setup",
+          "setupId": "wavy-contours"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "wavy-contours",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "broken-orbit-rotor-study",
+      "name": "Broken orbit rotor · Study",
+      "pairId": "broken-orbit-rotor",
+      "variant": "reconstruction",
+      "graphFile": "broken-orbit-rotor-study.graph.json",
+      "summary": "Incomplete annular cap bands counter-rotate around a central void.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 41.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "broken-orbit-rotor"
+        }
+      ],
+      "gaps": [
+        "Radial sweep gives real missing ring sectors, but rectangular ticks and independently controlled arc masks differ from the reference."
+      ],
+      "tags": [
+        "broken-orbit-rotor",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "broken-orbit-rotor-remix",
+      "name": "Broken Compass",
+      "pairId": "broken-orbit-rotor",
+      "variant": "creative",
+      "graphFile": "broken-orbit-rotor-remix.graph.json",
+      "summary": "Fold the broken rotors across four moving axes and place slower accents on cap brightness.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 41.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "broken-orbit-rotor"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "broken-orbit-rotor",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "concentric-rings-study",
+      "name": "Concentric rings · Study",
+      "pairId": "concentric-rings",
+      "variant": "reconstruction",
+      "graphFile": "concentric-rings-study.graph.json",
+      "summary": "A frontal field of thin complete rings grows through evenly staggered musical phases.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 68.3,
+          "note": "Verified first-cycle setup",
+          "setupId": "concentric-rings"
+        }
+      ],
+      "gaps": [
+        "The source has continuous thickness/color modulation; this study uses discrete palette slots and phase-offset radius sweeps."
+      ],
+      "tags": [
+        "concentric-rings",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "concentric-rings-remix",
+      "name": "Breathing Lens",
+      "pairId": "concentric-rings",
+      "variant": "creative",
+      "graphFile": "concentric-rings-remix.graph.json",
+      "summary": "Add restrained waveform bends and a slow rotating mirror so the circle field becomes a breathing lens.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 68.3,
+          "note": "Verified first-cycle setup",
+          "setupId": "concentric-rings"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "concentric-rings",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "cyan-triangle-stack-study",
+      "name": "Cyan triangle stack · Study",
+      "pairId": "cyan-triangle-stack",
+      "variant": "reconstruction",
+      "graphFile": "cyan-triangle-stack-study.graph.json",
+      "summary": "Seven true three-vertex contours cross the vanishing point as their radii advance.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 82.4,
+          "note": "Verified first-cycle setup",
+          "setupId": "cyan-triangle-stack"
+        }
+      ],
+      "gaps": [
+        "Current polygon scopes have no per-instance 3D projection; the reference triangle tilts and depth camera are approximated."
+      ],
+      "tags": [
+        "cyan-triangle-stack",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "cyan-triangle-stack-remix",
+      "name": "Crystal Echo Gate",
+      "pairId": "cyan-triangle-stack",
+      "variant": "creative",
+      "graphFile": "cyan-triangle-stack-remix.graph.json",
+      "summary": "Rotate a six-fold reflection through waveform-flexing triangles, replacing rigid flight with a resonant crystalline gate.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 82.4,
+          "note": "Verified first-cycle setup",
+          "setupId": "cyan-triangle-stack"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "cyan-triangle-stack",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "dot-wall-stage-study",
+      "name": "Dot wall stage · Study",
+      "pairId": "dot-wall-stage",
+      "variant": "reconstruction",
+      "graphFile": "dot-wall-stage-study.graph.json",
+      "summary": "A seeded dot matrix appears above a receding low grid floor as a two-layer stage.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 90.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "dot-wall-stage"
+        }
+      ],
+      "gaps": [
+        "Particles supplies a planar procedural dot lattice, not a projected curved matrix wall; independent elliptic floor rings and per-dot hues are absent."
+      ],
+      "tags": [
+        "dot-wall-stage",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "dot-wall-stage-remix",
+      "name": "Polar Amphitheater",
+      "pairId": "dot-wall-stage",
+      "variant": "creative",
+      "graphFile": "dot-wall-stage-remix.graph.json",
+      "summary": "Wrap the stage into a rotating polar amphitheater while half-note accents light its matrix.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 90.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "dot-wall-stage"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "dot-wall-stage",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "rounded-diamonds-study",
+      "name": "Rounded diamonds · Study",
+      "pairId": "rounded-diamonds",
+      "variant": "reconstruction",
+      "graphFile": "rounded-diamonds-study.graph.json",
+      "summary": "Four-vertex contour flights pass through a large soft refractive lens.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 102.3,
+          "note": "Verified first-cycle setup",
+          "setupId": "rounded-diamonds"
+        }
+      ],
+      "gaps": [
+        "Lens refraction softens a limited region; it does not provide exact rounded-diamond SDF corners."
+      ],
+      "tags": [
+        "rounded-diamonds",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "rounded-diamonds-remix",
+      "name": "Refracted Signal Gates",
+      "pairId": "rounded-diamonds",
+      "variant": "creative",
+      "graphFile": "rounded-diamonds-remix.graph.json",
+      "summary": "Let the diamond outlines flex with audio and a moving eight-fold mirror; a larger lens refracts the central aperture.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 102.3,
+          "note": "Verified first-cycle setup",
+          "setupId": "rounded-diamonds"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "rounded-diamonds",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "radial-laser-star-study",
+      "name": "Radial laser star · Study",
+      "pairId": "radial-laser-star",
+      "variant": "reconstruction",
+      "graphFile": "radial-laser-star-study.graph.json",
+      "summary": "Three narrow radial beam fans cross a quiet procedural wire tunnel.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 117.7,
+          "note": "Verified first-cycle setup",
+          "setupId": "radial-laser-star"
+        }
+      ],
+      "gaps": [
+        "Analytic wedges widen with radius; the reference straight rectangular beam fans and independently placed crossing wires are approximated."
+      ],
+      "tags": [
+        "radial-laser-star",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "radial-laser-star-remix",
+      "name": "Laser Counterpoint",
+      "pairId": "radial-laser-star",
+      "variant": "creative",
+      "graphFile": "radial-laser-star-remix.graph.json",
+      "summary": "Move a six-fold mirror through the beam field while half-note reach accents oppose the wire grid clock.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 117.7,
+          "note": "Verified first-cycle setup",
+          "setupId": "radial-laser-star"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "radial-laser-star",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "pink-crescent-horizon-study",
+      "name": "Pink crescent horizon · Study",
+      "pairId": "pink-crescent-horizon",
+      "variant": "reconstruction",
+      "graphFile": "pink-crescent-horizon-study.graph.json",
+      "summary": "A low-framed pink corona arc sits over a quiet reflective grid with smaller orbit accents.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 140.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "pink-crescent-horizon"
+        }
+      ],
+      "gaps": [
+        "The large corona is cropped by the canvas rather than an explicit crescent mask; reference haze, projected ellipses and oblique camera differ."
+      ],
+      "tags": [
+        "pink-crescent-horizon",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "pink-crescent-horizon-remix",
+      "name": "Pink Lens Stage",
+      "pairId": "pink-crescent-horizon",
+      "variant": "creative",
+      "graphFile": "pink-crescent-horizon-remix.graph.json",
+      "summary": "Mirror the off-center arc into an asymmetric pink lens stage and accent its rim on half notes.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 140.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "pink-crescent-horizon"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "pink-crescent-horizon",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "square-doorway-corridor-study",
+      "name": "Square doorway corridor · Study",
+      "pairId": "square-doorway-corridor",
+      "variant": "reconstruction",
+      "graphFile": "square-doorway-corridor-study.graph.json",
+      "summary": "Repeated four-vertex light frames approach over a low, quiet floor.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 150.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "square-doorway-corridor"
+        }
+      ],
+      "gaps": [
+        "Scope rotation is musical rather than a fixed 45-degree doorway orientation; independent side bars, reflection and exact perspective are absent."
+      ],
+      "tags": [
+        "square-doorway-corridor",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "square-doorway-corridor-remix",
+      "name": "Resonant Doorway",
+      "pairId": "square-doorway-corridor",
+      "variant": "creative",
+      "graphFile": "square-doorway-corridor-remix.graph.json",
+      "summary": "Rotate the four-vertex gates through a slower mirrored frame field while waveform motion ripples the floor.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 150.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "square-doorway-corridor"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "square-doorway-corridor",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "triangular-chaos-tunnel-study",
+      "name": "Triangular chaos tunnel · Study",
+      "pairId": "triangular-chaos-tunnel",
+      "variant": "reconstruction",
+      "graphFile": "triangular-chaos-tunnel-study.graph.json",
+      "summary": "Ten dense three-vertex flight frames rotate over a faint radial wire tunnel.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 160.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "triangular-chaos-tunnel"
+        }
+      ],
+      "gaps": [
+        "Triangle rotation is 2D, with no free camera or per-instance 3D tilt; exact peripheral streak sprites are absent."
+      ],
+      "tags": [
+        "triangular-chaos-tunnel",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "triangular-chaos-tunnel-remix",
+      "name": "Slow Crystal Engine",
+      "pairId": "triangular-chaos-tunnel",
+      "variant": "creative",
+      "graphFile": "triangular-chaos-tunnel-remix.graph.json",
+      "summary": "Slow the triangle flights and fold them across six moving axes; the wire tunnel travels against their rotation.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 160.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "triangular-chaos-tunnel"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "triangular-chaos-tunnel",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "segmented-hex-corridor-study",
+      "name": "Segmented polygon corridor · Study",
+      "pairId": "segmented-hex-corridor",
+      "variant": "reconstruction",
+      "graphFile": "segmented-hex-corridor-study.graph.json",
+      "summary": "Repeated six-vertex contours approach over a dim floor, preserving the frontal polygon composition.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 186.5,
+          "note": "Verified first-cycle setup",
+          "setupId": "segmented-hex-corridor"
+        }
+      ],
+      "gaps": [
+        "The sampled tilted/floor-occluded polygon is not asserted to have exactly six sides; segment gaps, occlusion and camera tilt remain approximations."
+      ],
+      "tags": [
+        "segmented-hex-corridor",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "segmented-hex-corridor-remix",
+      "name": "Twelve-Axis Passage",
+      "pairId": "segmented-hex-corridor",
+      "variant": "creative",
+      "graphFile": "segmented-hex-corridor-remix.graph.json",
+      "summary": "Fold the waveform-bending polygon flights across twelve moving axes and change the floor to a resonant secondary field.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 186.5,
+          "note": "Verified first-cycle setup",
+          "setupId": "segmented-hex-corridor"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "segmented-hex-corridor",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "dark-metal-triangle-study",
+      "name": "Dark metal triangle · Study",
+      "pairId": "dark-metal-triangle",
+      "variant": "reconstruction",
+      "graphFile": "dark-metal-triangle-study.graph.json",
+      "summary": "Sparse low-intensity three-vertex frames tumble across a dark field.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 210.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "dark-metal-triangle"
+        }
+      ],
+      "gaps": [
+        "2D emissive scopes cannot reproduce the reference shaded metal materials, volumetric lighting or tumbling mesh projection."
+      ],
+      "tags": [
+        "dark-metal-triangle",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "dark-metal-triangle-remix",
+      "name": "Quiet Metal Echo",
+      "pairId": "dark-metal-triangle",
+      "variant": "creative",
+      "graphFile": "dark-metal-triangle-remix.graph.json",
+      "summary": "Make the sparse outlines bend with sound and catch a rotating six-axis reflection, keeping their black negative space.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 210.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "dark-metal-triangle"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "dark-metal-triangle",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "split-red-blue-beams-study",
+      "name": "Split red blue beams · Study",
+      "pairId": "split-red-blue-beams",
+      "variant": "reconstruction",
+      "graphFile": "split-red-blue-beams-study.graph.json",
+      "summary": "Opposed colored radial fans flank a small central cluster.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 220.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "split-red-blue-beams"
+        }
+      ],
+      "gaps": [
+        "Each native fan uses radial wedges and a sweep seam; independent straight beam masks, spark particles and exact separation are approximated."
+      ],
+      "tags": [
+        "split-red-blue-beams",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "split-red-blue-beams-remix",
+      "name": "Opposed Fan Pavilion",
+      "pairId": "split-red-blue-beams",
+      "variant": "creative",
+      "graphFile": "split-red-blue-beams-remix.graph.json",
+      "summary": "Fold the two asymmetric fan origins into a rotating four-sector stage, then accent the cluster on half notes.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 220.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "split-red-blue-beams"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "split-red-blue-beams",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "barcode-square-corridor-study",
+      "name": "Barcode square corridor · Study",
+      "pairId": "barcode-square-corridor",
+      "variant": "reconstruction",
+      "graphFile": "barcode-square-corridor-study.graph.json",
+      "summary": "Four-vertex flight frames alternate with a pulse-lit pinched barcode cage.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 230.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "barcode-square-corridor"
+        }
+      ],
+      "gaps": [
+        "The barcode field is the existing wire-cage geometry, not a masked rectangular stripe source; fixed doorway orientation and exact reflection differ."
+      ],
+      "tags": [
+        "barcode-square-corridor",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "barcode-square-corridor-remix",
+      "name": "Stripes Between Gates",
+      "pairId": "barcode-square-corridor",
+      "variant": "creative",
+      "graphFile": "barcode-square-corridor-remix.graph.json",
+      "summary": "Let the cage and waveform-flexing gates trade prominence on half notes under a slow eight-fold reflection.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 230.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "barcode-square-corridor"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "barcode-square-corridor",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "coloured-crescent-vortex-study",
+      "name": "Coloured crescent vortex · Study",
+      "pairId": "coloured-crescent-vortex",
+      "variant": "reconstruction",
+      "graphFile": "coloured-crescent-vortex-study.graph.json",
+      "summary": "Two displaced filament fields and a separated cap ring swirl around a dark core.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 243.8,
+          "note": "Verified first-cycle setup",
+          "setupId": "coloured-crescent-vortex"
+        }
+      ],
+      "gaps": [
+        "Current log-filament fields and cap wedges approximate multicolour arc/confetti instances; precise crescent shape, emission and outward travel are absent."
+      ],
+      "tags": [
+        "coloured-crescent-vortex",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "coloured-crescent-vortex-remix",
+      "name": "Confetti Compass",
+      "pairId": "coloured-crescent-vortex",
+      "variant": "creative",
+      "graphFile": "coloured-crescent-vortex-remix.graph.json",
+      "summary": "Wrap the displaced spiral fields into a rotating polar fan and illuminate the cap ring on half notes.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 243.8,
+          "note": "Verified first-cycle setup",
+          "setupId": "coloured-crescent-vortex"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "coloured-crescent-vortex",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "blue-polygon-iris-study",
+      "name": "Blue polygon iris · Study",
+      "pairId": "blue-polygon-iris",
+      "variant": "reconstruction",
+      "graphFile": "blue-polygon-iris-study.graph.json",
+      "summary": "Three cool polygon contours open and close on a triangle-shaped musical aperture signal.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 263.3,
+          "note": "Verified first-cycle setup",
+          "setupId": "blue-polygon-iris"
+        }
+      ],
+      "gaps": [
+        "Lens refraction approximates rounded corners within a bounded area; exact rounded-polygon band masks and source iris curve are absent."
+      ],
+      "tags": [
+        "blue-polygon-iris",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "blue-polygon-iris-remix",
+      "name": "Blue Aperture Prism",
+      "pairId": "blue-polygon-iris",
+      "variant": "creative",
+      "graphFile": "blue-polygon-iris-remix.graph.json",
+      "summary": "Add waveform flex and sixteen-fold reflection to the four-bar aperture; a broader lens changes the ring overlap.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 263.3,
+          "note": "Verified first-cycle setup",
+          "setupId": "blue-polygon-iris"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "blue-polygon-iris",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "angular-spike-tunnel-study",
+      "name": "Angular spike tunnel · Study",
+      "pairId": "angular-spike-tunnel",
+      "variant": "reconstruction",
+      "graphFile": "angular-spike-tunnel-study.graph.json",
+      "summary": "Three thin angular contours approach through large areas of black negative space.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 277.05,
+          "note": "Verified first-cycle setup",
+          "setupId": "angular-spike-tunnel"
+        }
+      ],
+      "gaps": [
+        "Closed three-vertex scopes approximate the source tapered V/spikes; open-instance topology and exact tapered projection are absent."
+      ],
+      "tags": [
+        "angular-spike-tunnel",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "angular-spike-tunnel-remix",
+      "name": "Negative Space Gate",
+      "pairId": "angular-spike-tunnel",
+      "variant": "creative",
+      "graphFile": "angular-spike-tunnel-remix.graph.json",
+      "summary": "Fold the sparse contours into a rotating six-sector gate while small waveform bends change the angular silhouette.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 277.05,
+          "note": "Verified first-cycle setup",
+          "setupId": "angular-spike-tunnel"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "angular-spike-tunnel",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "red-cyan-polygon-iris-study",
+      "name": "Red cyan polygon iris · Study",
+      "pairId": "red-cyan-polygon-iris",
+      "variant": "reconstruction",
+      "graphFile": "red-cyan-polygon-iris-study.graph.json",
+      "summary": "Three red/cyan six-vertex rings breathe with changed band spacing and opposed phases.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 285.6,
+          "note": "Verified first-cycle setup",
+          "setupId": "red-cyan-polygon-iris"
+        }
+      ],
+      "gaps": [
+        "This retains the source palette/layout variant without claiming a new geometry family; rounded band masks and exact aperture timing differ."
+      ],
+      "tags": [
+        "red-cyan-polygon-iris",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "red-cyan-polygon-iris-remix",
+      "name": "Red Cyan Kaleidograph",
+      "pairId": "red-cyan-polygon-iris",
+      "variant": "creative",
+      "graphFile": "red-cyan-polygon-iris-remix.graph.json",
+      "summary": "Make the red/cyan aperture feed twelve reflected sectors and audio-flexing edges at a slower four-bar period.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 285.6,
+          "note": "Verified first-cycle setup",
+          "setupId": "red-cyan-polygon-iris"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "red-cyan-polygon-iris",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "light-pillars-study",
+      "name": "Light pillars · Study",
+      "pairId": "light-pillars",
+      "variant": "reconstruction",
+      "graphFile": "light-pillars-study.graph.json",
+      "summary": "Separated tall warp tubes span a quiet floor over a dim perspective column corridor; beat accents change light without compact EQ silhouettes.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 310.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "light-pillars"
+        }
+      ],
+      "gaps": [
+        "Native warp tubes use an analytic boundary and the depth source includes arches; these approximate distributed vertical lights rather than independent 3D pillar meshes, exact floor reflections or a free camera."
+      ],
+      "tags": [
+        "light-pillars",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "light-pillars-remix",
+      "name": "Pillar Cathedral",
+      "pairId": "light-pillars",
+      "variant": "creative",
+      "graphFile": "light-pillars-remix.graph.json",
+      "summary": "Turn the separated tube corridor into six slowly rotating architectural sectors while half-note illumination drives the light.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 310.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "light-pillars"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "light-pillars",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "random-wire-triangles-study",
+      "name": "Random wire triangles · Study",
+      "pairId": "random-wire-triangles",
+      "variant": "reconstruction",
+      "graphFile": "random-wire-triangles-study.graph.json",
+      "summary": "Thin seeded triangle outlines move among deterministic held positions while tumbling at different phrase rates.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 320.57,
+          "note": "Verified first-cycle setup",
+          "setupId": "random-wire-triangles"
+        }
+      ],
+      "gaps": [
+        "Position changes are held musical steps rather than the reference continuous 3D tumbling; generic perspective instance controls are absent."
+      ],
+      "tags": [
+        "random-wire-triangles",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "random-wire-triangles-remix",
+      "name": "Constellation Switch",
+      "pairId": "random-wire-triangles",
+      "variant": "creative",
+      "graphFile": "random-wire-triangles-remix.graph.json",
+      "summary": "Change held positions each bar and fold the tangle into a six-sector constellation; each triangle keeps its own slow spin.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 320.57,
+          "note": "Verified first-cycle setup",
+          "setupId": "random-wire-triangles"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "random-wire-triangles",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "horizontal-stripe-corridor-study",
+      "name": "Horizontal stripe corridor · Study",
+      "pairId": "horizontal-stripe-corridor",
+      "variant": "reconstruction",
+      "graphFile": "horizontal-stripe-corridor-study.graph.json",
+      "summary": "A pinched cage of dense horizontal bands is reflected across the horizontal stage axis.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 329.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "horizontal-stripe-corridor"
+        }
+      ],
+      "gaps": [
+        "The native cage includes curved longitude wires and cannot expose four independently masked stripe walls; exact bar-spacing camera motion differs."
+      ],
+      "tags": [
+        "horizontal-stripe-corridor",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "horizontal-stripe-corridor-remix",
+      "name": "Unfolded Barcode River",
+      "pairId": "horizontal-stripe-corridor",
+      "variant": "creative",
+      "graphFile": "horizontal-stripe-corridor-remix.graph.json",
+      "summary": "Unwrap the cage into an opposing horizontal ribbon corridor and accent band illumination on half notes.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 329.75,
+          "note": "Verified first-cycle setup",
+          "setupId": "horizontal-stripe-corridor"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "horizontal-stripe-corridor",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "rounded-triangle-contours-study",
+      "name": "Rounded triangle contours · Study",
+      "pairId": "rounded-triangle-contours",
+      "variant": "reconstruction",
+      "graphFile": "rounded-triangle-contours-study.graph.json",
+      "summary": "Parallel three-vertex outlines pass through a central refractive lens.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 341,
+          "note": "Verified first-cycle setup",
+          "setupId": "rounded-triangle-contours"
+        }
+      ],
+      "gaps": [
+        "Three-point mitered geometry plus lens refraction approximates rounded triangle corners; a true rounded-triangle SDF and per-edge hues are absent."
+      ],
+      "tags": [
+        "rounded-triangle-contours",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "rounded-triangle-contours-remix",
+      "name": "Triangular Glass Choir",
+      "pairId": "rounded-triangle-contours",
+      "variant": "creative",
+      "graphFile": "rounded-triangle-contours-remix.graph.json",
+      "summary": "Move a six-fold reflection through waveform-flexing triangular outlines under a larger, stronger lens.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 341,
+          "note": "Verified first-cycle setup",
+          "setupId": "rounded-triangle-contours"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "rounded-triangle-contours",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "kaleidoscopic-triangle-study",
+      "name": "Kaleidoscopic triangle · Study",
+      "pairId": "kaleidoscopic-triangle",
+      "variant": "reconstruction",
+      "graphFile": "kaleidoscopic-triangle-study.graph.json",
+      "summary": "A frontal triangle flight is composited over an independently mirrored filament surround.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 357.5,
+          "note": "Verified first-cycle setup",
+          "setupId": "kaleidoscopic-triangle"
+        }
+      ],
+      "gaps": [
+        "The existing mirrored log filaments approximate the reference orb/crescent surround; exact 3D triangular camera and independent arc instances are absent."
+      ],
+      "tags": [
+        "kaleidoscopic-triangle",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "kaleidoscopic-triangle-remix",
+      "name": "Twelvefold Halo Passage",
+      "pairId": "kaleidoscopic-triangle",
+      "variant": "creative",
+      "graphFile": "kaleidoscopic-triangle-remix.graph.json",
+      "summary": "Slow the triangle flight under a twelve-sector surround and an independent bar-accented phosphor halo; separate geometry clocks create a musical counterpoint.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 357.5,
+          "note": "Verified first-cycle setup",
+          "setupId": "kaleidoscopic-triangle"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "kaleidoscopic-triangle",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "flowing-rainbow-ribbons-study",
+      "name": "Flowing rainbow ribbons · Study",
+      "pairId": "flowing-rainbow-ribbons",
+      "variant": "reconstruction",
+      "graphFile": "flowing-rainbow-ribbons-study.graph.json",
+      "summary": "Three separated bundles of four narrow parallel scope trails bend smoothly across a reduced, non-wrapping waveform window.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 376,
+          "note": "Verified first-cycle setup",
+          "setupId": "flowing-rainbow-ribbons"
+        }
+      ],
+      "gaps": [
+        "Waveform trails preserve thin parallel continuity without scrolling buffer splice cuts; arbitrary spline bends, continuous rainbow gradients and exact lateral source travel remain absent."
+      ],
+      "tags": [
+        "flowing-rainbow-ribbons",
+        "native",
+        "musical",
+        "reconstruction"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    },
+    {
+      "id": "flowing-rainbow-ribbons-remix",
+      "name": "Four-Axis Ribbon Weave",
+      "pairId": "flowing-rainbow-ribbons",
+      "variant": "creative",
+      "graphFile": "flowing-rainbow-ribbons-remix.graph.json",
+      "summary": "Fold the parallel trail bundles across four slowly moving axes and add a restrained half-note line-width accent; black gaps keep the flowing strands distinct.",
+      "sourceRefs": [
+        {
+          "url": "https://www.youtube.com/watch?v=Z0NIxY7svlM",
+          "timeSec": 376,
+          "note": "Verified first-cycle setup",
+          "setupId": "flowing-rainbow-ribbons"
+        }
+      ],
+      "gaps": [
+        "A deliberate companion variation, not a reconstruction of the source video."
+      ],
+      "tags": [
+        "flowing-rainbow-ribbons",
+        "native",
+        "musical",
+        "creative"
+      ],
+      "visualStatus": "draft",
+      "captureBpm": 128,
+      "captureTimes": [
+        3,
+        7.5,
+        12
+      ],
+      "flashMode": "limit"
+    }
+  ]
+}

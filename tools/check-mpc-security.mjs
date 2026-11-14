@@ -1,0 +1,118 @@
+import { privateCollectionEnabled, privateCollectionUnavailable } from './private-collection.mjs';
+import { build } from 'esbuild';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import { webcrypto } from 'node:crypto';
+globalThis.crypto ??= webcrypto;
+async function load(path) { const r = await build({ entryPoints:[path],bundle:true,format:'esm',write:false }); return import(`data:text/javascript;base64,${Buffer.from(r.outputFiles[0].text).toString('base64')}`); }
+const { parseLocalAvsCatalog, fetchLocalAvsPreset, isSceneKind } = await load('src/avs/local-collection.ts');
+const { localAssetUrl, boundedBytes } = await load('src/avs/local-assets.ts');
+const { SHOW_IDS } = await load('src/shows/defs.ts');
+const base = 'https://aaavs.invalid/mpc.html';
+for (const path of ['../dist/mpc-host.js','presets/unique/../x','presets/unique/%2e%2e/x','presets/unique/a\\b','https://other/x']) assert.throws(()=>localAssetUrl(path,'presets',base));
+assert.equal(localAssetUrl('presets/unique/a b.avs','presets',base),'https://aaavs.invalid/avs%20presets/presets/unique/a%20b.avs');
+const payload = new Uint8Array([1,2,3,4]);
+const digest = Buffer.from(await crypto.subtle.digest('SHA-256',payload)).toString('hex');
+const row={sha256:digest.toUpperCase(),bytes:4,display_name:'fixture',canonical_path:'presets/unique/test.avs'};
+const preset=parseLocalAvsCatalog({presets:[row]},{results:[]},base)[0];
+assert.equal(preset.notWorking,false,'legacy catalog presets are not marked broken');
+for(const notWorking of [false,true]){const parsed=parseLocalAvsCatalog({presets:[{...row,notWorking,rating:4}]},{results:[]},base)[0];assert.equal(parsed.notWorking,notWorking);assert.equal(parsed.rating,4);assert.equal(parsed.autoEligible,true,'a user flag does not prevent manual retesting');}
+for(const notWorking of [0,1,'true',null,{}])assert.throws(()=>parseLocalAvsCatalog({presets:[{...row,notWorking}]},{results:[]},base),/Invalid local AVS catalog entry/);
+// Show rows naming a show or plate this build does not have (a set taken out of the product, a collection from another build) are
+// skipped, not fatal: the other rows still load. A show row with the wrong extension is still refused.
+{
+  const showRow=(show,plate,n,ext='show')=>({sha256:n.repeat(64),bytes:4,display_name:`show ${show} ${plate}`,canonical_path:`presets/unique/${show} ${plate}.${ext}`,kind:'show',show,plate});
+  const mixed=parseLocalAvsCatalog({presets:[row,showRow('castle','candles','a'),showRow('survival-horror','pressure','b'),showRow('cinema','scanner','c'),showRow('cinema','no-such-plate','d'),showRow(7,'x','e'),showRow(undefined,undefined,'f')]},{results:[]},base);
+  assert.deepEqual(mixed.map(p=>[p.kind,p.name]),[['avs','fixture'],['show','show cinema scanner']],'unknown show and plate rows are skipped; the rest load');
+  assert.equal(mixed[1].show,'cinema');assert.equal(mixed[1].plate,'scanner');
+  assert.throws(()=>parseLocalAvsCatalog({presets:[showRow('cinema','scanner','c','avs')]},{results:[]},base),/Invalid show preset metadata/);
+}
+// HUD rows (a kind the build no longer has) are skipped, never fatal, whatever their shape; the other rows of the collection still load.
+const hudRow={sha256:'e'.repeat(64),bytes:4,display_name:'HUD fixture',canonical_path:'presets/unique/HUD Fixture.hud',kind:'hud',folder:'Showcase/Duel',hud:{id:'fixture-duel',pack:'showcase',family:'fighting',tags:['pixel','amber'],tier:'tuned',order:3,canvas:{style:'pixel',w:384,h:224,par:[1,1]}}};
+const parseRows=(...rows)=>parseLocalAvsCatalog({presets:rows},{results:[]},base);
+assert.deepEqual(parseRows(hudRow),[],'a HUD row is skipped');
+assert.deepEqual(parseRows(row,hudRow).map(p=>p.name),['fixture'],'a HUD row does not stop the rest of the collection loading');
+for(const bad of [{hud:undefined},{hud:null},{hud:[]},{hud:'x'},{hud:{id:7}},{superseded:'yes'},{canonical_path:'presets/unique/x.avs'},{folder:7}])assert.deepEqual(parseRows({...hudRow,...bad}),[],`malformed HUD row ${JSON.stringify(bad)} is skipped, not thrown`);
+assert.equal(isSceneKind({kind:'hud'}),false,'HUD is not a scene kind any more');assert.equal(isSceneKind({kind:'nerv'}),true);assert.equal(isSceneKind({kind:'show'}),true);assert.equal(isSceneKind({kind:'avs'}),false);assert.equal(isSceneKind({}),false);assert.equal(isSceneKind(null),false);assert.equal(isSceneKind(undefined),false);
+assert.ok(!('hud' in preset)&&!('folder' in preset),'legacy AVS rows gain no hud or folder keys');
+const parseOne=row=>parseRows(row)[0];
+assert.equal(parseOne({...row,kind:'weird'}).kind,'avs','unknown kinds still parse as AVS');
+assert.equal(parseOne({...row,folder:'Collections/Set'}).folder,'Collections/Set','any kind may carry a folder hint');
+const dot=String.fromCharCode(0xb7);
+assert.equal(parseOne({...row,folder:`Arcade ${dot} Fighting/Duel`}).folder,`Arcade ${dot} Fighting/Duel`,'printable non-ASCII is allowed in a folder hint');
+assert.equal(parseOne({...row,folder:'a/b/c/d/e/f'}).folder,'a/b/c/d/e/f','six segments are allowed');
+assert.equal(parseOne({...row,folder:'x'.repeat(80)}).folder,'x'.repeat(80),'80 characters are allowed');
+for(const folder of [7,'','/a','a/','a//b','a/'+'x'.repeat(81),'a/b/c/d/e/f/g','a/'+String.fromCharCode(7)+'b','a'+String.fromCharCode(0x2028)+'b','a'+String.fromCharCode(0x85)+'b',{},null,['a']])assert.equal(parseOne({...row,folder}).folder,undefined,`invalid folder hint ${JSON.stringify(folder)} is dropped, not thrown`);
+globalThis.fetch=async()=>new Response(payload);
+assert.equal((await fetchLocalAvsPreset(preset)).length,4);
+await assert.rejects(fetchLocalAvsPreset({...preset,sha256:'0'.repeat(64)}),/SHA-256/);
+await assert.rejects(fetchLocalAvsPreset({...preset,bytes:3}),/budget/);
+await assert.rejects(fetchLocalAvsPreset({...preset,bytes:5}),/size mismatch/);
+await assert.rejects(boundedBytes('fixture',3),/budget/);
+globalThis.fetch=async()=>new Response(payload,{headers:{'content-length':'100'}});
+await assert.rejects(boundedBytes('fixture',3),/budget/);
+const {decodeAvsBmp,createAvsBitmapResolver}=await load('src/avs/effects/bitmap-assets.ts');
+function bmp(w,h,length=54){const b=new Uint8Array(length),v=new DataView(b.buffer);b[0]=66;b[1]=77;v.setUint32(10,54,true);v.setUint32(14,40,true);v.setInt32(18,w,true);v.setInt32(22,h,true);v.setUint16(26,1,true);v.setUint16(28,24,true);return b;}
+const RealUint32=globalThis.Uint32Array;let allocations=0;
+globalThis.Uint32Array=class {constructor(){allocations++;throw Error('allocation reached')}};
+try{assert.throws(()=>decodeAvsBmp(bmp(65536,65536)),/budget/);assert.throws(()=>decodeAvsBmp(bmp(10,10)),/Truncated/);const rle=bmp(65536,65536);new DataView(rle.buffer).setUint32(30,1,true);new DataView(rle.buffer).setUint16(28,8,true);assert.throws(()=>decodeAvsBmp(rle),/budget/);assert.equal(allocations,0);}finally{globalThis.Uint32Array=RealUint32;}
+const valid=bmp(1,1,58);valid[54]=255;
+assert.equal(decodeAvsBmp(valid).pixels[0],255);
+const resolver=createAvsBitmapResolver(new Map([['a.bmp',new Uint8Array(valid.buffer)],['b.bmp',new Uint8Array(valid.buffer)]]));assert.equal(resolver('a.bmp'),resolver('b.bmp'));
+// Optional local metadata compatibility check; does not execute any preset or worker.
+if (privateCollectionEnabled()) try{const catalog=JSON.parse(await readFile('avs presets/catalog/presets.json','utf8'));const validation=JSON.parse(await readFile('avs presets/catalog/parser-validation.json','utf8'));assert.equal(parseLocalAvsCatalog(catalog,validation,base).length,catalog.presets.filter(entry => entry.kind !== 'hud' && !(entry.kind === 'show' && !SHOW_IDS.includes(entry.show))).length);}catch(e){if(e.code!=='ENOENT')throw e;}
+const {loadPresetBitmaps}=await load('src/mpc-bitmap-dependencies.ts');
+const bitmapHash=Buffer.from(await crypto.subtle.digest('SHA-256',valid)).toString('hex');
+const occurrence={package_id:'pack',original_path:'fixture.bmp'};
+const legacy={sha256:digest,canonical_path:'presets/unique/test.avs',occurrences:[occurrence]};
+const nerv={sha256:'a'.repeat(64),canonical_path:'presets/unique/NERV 01 - Boot.nerv',kind:'nerv',scene:'boot'};
+const dependency={sha256:bitmapHash,canonical_path:'dependencies/unique/test.bmp',type:'bmp',occurrences:[occurrence]};
+const hudRecord={sha256:'e'.repeat(64),canonical_path:'presets/unique/HUD Fixture.hud',kind:'hud'};
+let fixturePresets=[legacy,nerv,hudRecord], fixtureDependencies=[dependency], bitmapRequests=0;
+globalThis.fetch=async url=>{
+ const path=String(url);
+ if(path.endsWith('/presets.json'))return Response.json({presets:fixturePresets});
+ if(path.endsWith('/dependencies.json'))return Response.json({dependencies:fixtureDependencies});
+ assert.ok(path.endsWith('/dependencies/unique/test.bmp'),'only the package bitmap may be requested');bitmapRequests++;
+ return new Response(valid);
+};
+// Mixed catalogs must not relax legacy origin validation or let manifest entries
+// bypass the shared path/hash boundaries. Failed metadata loads must remain retryable.
+for(const malformed of [
+ {...legacy,occurrences:undefined}, {...legacy,occurrences:{}},
+ {...legacy,occurrences:[{...occurrence,original_path:42}]}, {...legacy,occurrences:Array(1025).fill(occurrence)},
+ {...nerv,sha256:'bad'}, {...nerv,canonical_path:'presets/unique/../escape.nerv'},
+ {...nerv,canonical_path:'presets/unique/NERV.avs'}, {...nerv,scene:'unknown'},
+ {...hudRecord,sha256:'bad'}, {...hudRecord,canonical_path:'presets/unique/../escape.hud'},
+]){
+ fixturePresets=[malformed];await assert.rejects(loadPresetBitmaps(digest),/Invalid/);
+}
+fixturePresets=[legacy,nerv,hudRecord];
+for(const malformed of [{...dependency,occurrences:undefined},{...dependency,occurrences:[null]},{...dependency,kind:'nerv',scene:'boot',occurrences:undefined}]){
+ fixtureDependencies=[malformed];await assert.rejects(loadPresetBitmaps(digest),/Invalid dependency record/);
+}
+assert.equal(bitmapRequests,0,'invalid metadata must not load bitmap bytes');
+fixtureDependencies=[dependency];
+const aliases=await loadPresetBitmaps(digest);
+assert.equal(aliases.length,1);assert.equal(aliases[0].name,occurrence.original_path);
+assert.deepEqual(new Uint8Array(aliases[0].bytes),valid,'legacy package bitmap survives a mixed AVS/NERV catalog');
+assert.equal(bitmapRequests,1);
+assert.deepEqual(await loadPresetBitmaps(nerv.sha256),[],'NERV manifests have no AVS bitmap package');
+assert.equal(bitmapRequests,1,'NERV bitmap lookup requests no assets');
+assert.deepEqual(await loadPresetBitmaps(hudRecord.sha256),[],'HUD rows are skipped by the bitmap dependency loader and never break bitmap parsing');
+assert.equal(bitmapRequests,1,'HUD bitmap lookup requests no assets');
+console.log('Mixed AVS/NERV catalog: legacy bitmap bytes, manifest isolation, HUD rows skipped, folder-hint validation, malformed origin/path/hash guards PASS');
+// Decode the private BMP corpus only after explicit owner opt-in.
+if (!privateCollectionEnabled()) privateCollectionUnavailable('local BMP corpus compatibility');
+if (privateCollectionEnabled()) try {
+ const data=JSON.parse(await readFile('avs presets/catalog/dependencies.json','utf8'));
+ // Baseline decoder captured from the pre-restructure history (commit c83afe96) so the check needs no git history.
+ const baseline=await readFile(new URL('./fixtures/bitmap-assets.c83afe96.ts',import.meta.url),'utf8');
+ const compiled=await build({stdin:{contents:baseline,loader:'ts'},format:'esm',write:false});
+ const old=await import(`data:text/javascript;base64,${Buffer.from(compiled.outputFiles[0].text).toString('base64')}`);
+ let count=0, unchangedFailures=0;
+ for(const entry of data.dependencies){localAssetUrl(entry.canonical_path,'dependencies',base);if(entry.type==='bmp'){const bytes=new Uint8Array(await readFile('avs presets/'+entry.canonical_path));let previous;try{previous=old.decodeAvsBmp(bytes);}catch{};if(previous){const current=decodeAvsBmp(bytes);assert.equal(current.width,previous.width);assert.equal(current.height,previous.height);assert.deepEqual(current.pixels,previous.pixels);count++;}else{unchangedFailures++;}}}
+ console.log(`Local BMP CPU decode compatibility: ${count} files unchanged PASS (${unchangedFailures} baseline-unsupported files)`);
+}catch(e){if(e.code!=='ENOENT')throw e;}
+console.log('Local asset boundaries: traversal, byte budgets, preset digests, BMP allocation guards, alias deduplication PASS');

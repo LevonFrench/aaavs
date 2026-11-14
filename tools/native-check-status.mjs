@@ -1,0 +1,1 @@
+export function nativeUnavailable(label){console.log(`SKIPPED native conformance: ${label} (native sources absent)`);if(process.env.AAAVS_REQUIRE_NATIVE==='1')throw Error(`AAAVS_REQUIRE_NATIVE=1: missing ${label}`);}

@@ -1,0 +1,19 @@
+{
+  "about": "Commands of `npm run check` that cannot run in a public export, with the reason. tools/check-chain.mjs logs each one as `SKIPPED public export: ...` when the tree carries PUBLIC-EXPORT.json. Everything not listed runs.",
+  "skips": [
+    { "command": "node tools/generate-bundled-avs-presets.mjs --check", "why": "regenerates the development catalog from the development corpus, which is not part of this repository; only the seven allowlisted presets are here (the release catalog check still runs)" },
+    { "command": "node tools/run-avs-preset-sources-check.mjs", "why": "asserts the bundled development presets, which are not part of this repository" },
+    { "command": "node tools/run-graph-check.mjs", "why": "builds graphs from the bundled development presets, which are not part of this repository" },
+    { "command": "node tools/run-studio-next-model-check.mjs", "why": "reads the development corpus, which is not part of this repository" },
+    { "command": "node tools/check-private-collection-boundary.mjs", "why": "runs four corpus checks under an access guard; those checks need the development corpus" },
+    { "command": "node tools/run-avs-movement-eel-gpu-check.mjs", "why": "audits the development corpus, which is not part of this repository" },
+    { "command": "node tools/run-avs-gpu-effects-check.mjs", "why": "audits the development corpus, which is not part of this repository" },
+    { "command": "node tools/run-avs-dynamic-movement-gpu-check.mjs", "why": "audits the development corpus, which is not part of this repository" },
+    { "command": "node tools/run-avs-dynamic-movement-resident-gpu-check.mjs", "why": "audits the development corpus, which is not part of this repository" },
+    { "command": "node tools/run-avs-compat-check.mjs", "why": "reads the development corpus inventories, which are not part of this repository" },
+    { "command": "node tools/run-avs-corpus-render-check.mjs --require-complete", "why": "renders the golden corpus, which needs the development corpus that is not part of this repository; the golden hashes (c9451b14) are never re-recorded" },
+    { "command": "node tools/run-offline-live-parity-check.mjs", "why": "reads the development corpus, which is not part of this repository" },
+    { "command": "node tools/run-show-graph-phase4-check.mjs", "why": "compares the show-graph generator with design data files that are not part of this repository" },
+    { "command": "node tools/check-perf-trace.mjs", "why": "compares against performance baselines that are not part of this repository" }
+  ]
+}

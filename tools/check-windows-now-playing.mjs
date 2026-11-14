@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import {EventEmitter} from 'node:events';
+import {createServer,request} from 'node:http';
+import {build} from 'esbuild';
+import {createWindowsNowPlayingHandler,normalizeWindowsTrack} from './windows-now-playing.mjs';
+let now=100000;
+const raw={available:true,source:'SpotifyAB.SpotifyMusic_test!Spotify',title:'Original test song',artist:'Test artist',album:'Test album',duration:180,progress:20,updatedAt:98000,sampledAt:100000,playing:true};
+const parsed=normalizeWindowsTrack(raw,now);assert.equal(parsed.progress,22);
+assert.equal(normalizeWindowsTrack({...raw,playing:false},now).progress,20);
+assert.equal(normalizeWindowsTrack({...raw,source:'OtherPlayer'},now),null);
+assert.equal(normalizeWindowsTrack({...raw,duration:NaN},now),null);
+assert.equal(normalizeWindowsTrack({...raw,sampledAt:90000},now),null);
+assert.equal(normalizeWindowsTrack({...raw,title:''},now),null);
+assert.equal(normalizeWindowsTrack({...raw,progress:179},now).progress,180);
+let launches=0,child;
+const launch=(exe,args,options)=>{
+ launches++;assert.ok(exe.endsWith('powershell.exe'));assert.ok(args.includes('-NonInteractive'));assert.equal(args[args.indexOf('-ExecutionPolicy')+1],'Bypass');assert.ok(args.indexOf('-ExecutionPolicy')<args.indexOf('-File'));assert.equal(options.windowsHide,true);
+ child=new EventEmitter();child.stdout=new EventEmitter();child.stdout.setEncoding=()=>{};child.killed=false;child.kill=()=>{child.killed=true;};return child;
+};
+let origin='';const handler=createWindowsNowPlayingHandler({origin:()=>origin,platform:'win32',launch,now:()=>now});
+const server=createServer(handler);await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));origin=`http://127.0.0.1:${server.address().port}`;
+try{
+ const url=origin+'/api/aaavs/local-now-playing';
+ const status=headers=>new Promise((resolve,reject)=>{const r=request(url+'?live=1',{headers},res=>{res.resume();res.on('end',()=>resolve(res.statusCode));});r.on('error',reject);r.end();});
+ assert.equal((await fetch(url+'?live=1',{headers:{Origin:'https://foreign.example'}})).status,403);assert.equal(launches,0);
+ assert.equal(await status({Host:'foreign.example'}),403);
+ assert.equal(await status({'Sec-Fetch-Site':'cross-site'}),403);
+ assert.equal((await fetch(url+'?live=1',{method:'POST'})).status,405);assert.equal(launches,0);
+ assert.equal((await (await fetch(url+'?live=0')).json()).track,null);assert.equal(launches,0);
+ assert.equal((await (await fetch(url+'?live=1')).json()).track,null);assert.equal(launches,1);
+ child.stdout.emit('data',JSON.stringify(raw).slice(0,20));child.stdout.emit('data',JSON.stringify(raw).slice(20)+'\n');
+ const body=await (await fetch(url+'?live=1')).json();assert.equal(body.track.title,raw.title);assert.equal(body.track.progress,22);assert.ok(!JSON.stringify(body).includes('SourceAppUserModelId'));
+ now+=6000;assert.equal((await (await fetch(url+'?live=1')).json()).track,null,'stale helper cannot drive lyric timing');
+ await fetch(url+'?live=0');assert.equal(child.killed,true,'Stop releases helper');
+}finally{handler.close();await new Promise(resolve=>server.close(resolve));}
+const load=async path=>{const output=await build({entryPoints:[path],bundle:true,format:'esm',write:false});return import('data:text/javascript;base64,'+Buffer.from(output.outputFiles[0].text).toString('base64'));};
+const {parseLocalNowPlaying,NowPlayingPublisher}=await load('src/spotify-now-playing.ts');
+const {createHostTrackStore}=await load('src/show/track-host.ts');
+const {lookupTrackLyrics}=await load('src/lyrics-online.ts');
+const track=parseLocalNowPlaying(parsed),store=createHostTrackStore(),publisher=new NowPlayingPublisher(store);
+assert.equal(parseLocalNowPlaying({...parsed,id:'foreign'}),null);assert.equal(publisher.publish(track,10,86,0),true);
+assert.ok(Math.abs(store.playbackAt(11)-22.914)<1e-6,'local progress supplies lyric clock independent of capture clock');
+let lookup;
+await lookupTrackLyrics(store.track,true,new AbortController().signal,async(_url,init)=>{lookup=JSON.parse(init.body);return {ok:true,json:async()=>({type:'lyrics',text:'[00:01.00]Original fixture'})};},true);
+assert.equal(lookup.op,'lookup-live-lyrics');assert.equal(lookup.fields.title,raw.title);assert.equal(lookup.fields.artist,raw.artist);
+const revision=store.revision;assert.equal(publisher.publish({...track,progress:30},15,86,0),false);assert.equal(store.revision,revision);
+assert.equal(publisher.publish({...track,id:track.id+'new',title:'Next original song'},16,86,0),true);assert.equal(store.track.title,'Next original song');
+console.log('Windows now-playing: origin/Host boundary, lazy hidden helper, stale/Stop cleanup, published timeline, track changes and live lyric lookup passed.');

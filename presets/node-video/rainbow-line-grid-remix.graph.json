@@ -1,0 +1,4402 @@
+{
+  "version": 1,
+  "name": "Prismatic Switchyard",
+  "seed": 1314259080,
+  "nodes": [
+    {
+      "collapsed": true,
+      "id": "cross-line-0",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -1.15,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 1 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-0-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -1.15,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 1 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-0-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-0-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 1",
+      "props": {
+        "blend": "add"
+      },
+      "x": 300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-0~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-0~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 2",
+      "props": {
+        "blend": "add"
+      },
+      "x": 550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-1",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.9966666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 2 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 1030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-1-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.9966666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 2 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-1-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-1-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 3",
+      "props": {
+        "blend": "add"
+      },
+      "x": 800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-10",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.3833333333333335,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 11 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 5530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-10-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.3833333333333335,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 11 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 5280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-10-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 5280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-10-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 21",
+      "props": {
+        "blend": "add"
+      },
+      "x": 5300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-10~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 5530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-10~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 22",
+      "props": {
+        "blend": "add"
+      },
+      "x": 5550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-11",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.5366666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 12 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 6030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-11-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.5366666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 12 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 5780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-11-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 5780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-11-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 23",
+      "props": {
+        "blend": "add"
+      },
+      "x": 5800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-11~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 6030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-11~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 24",
+      "props": {
+        "blend": "add"
+      },
+      "x": 6050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-12",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.69,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 13 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 6530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-12-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.69,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 13 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 6280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-12-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 6280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-12-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 25",
+      "props": {
+        "blend": "add"
+      },
+      "x": 6300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-12~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 6530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-12~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 26",
+      "props": {
+        "blend": "add"
+      },
+      "x": 6550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-13",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.8433333333333333,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 14 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 7030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-13-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.8433333333333333,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 14 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 6780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-13-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 6780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-13-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 27",
+      "props": {
+        "blend": "add"
+      },
+      "x": 6800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-13~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 7030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-13~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 28",
+      "props": {
+        "blend": "add"
+      },
+      "x": 7050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-14",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.9966666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 15 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 7530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-14-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.9966666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 15 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 7280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-14-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 7280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-14-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 29",
+      "props": {
+        "blend": "add"
+      },
+      "x": 7300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-14~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 7530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-14~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 30",
+      "props": {
+        "blend": "add"
+      },
+      "x": 7550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-1~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-1~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 4",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-2",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.8433333333333333,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 3 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 1530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-2-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.8433333333333333,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 3 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 1280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-2-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-2-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 5",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-2~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-2~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 6",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-3",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.69,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 4 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 2030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-3-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.69,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 4 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 1780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-3-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 1780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-3-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 7",
+      "props": {
+        "blend": "add"
+      },
+      "x": 1800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-3~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-3~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 8",
+      "props": {
+        "blend": "add"
+      },
+      "x": 2050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-4",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.5366666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 5 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 2530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-4-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.5366666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 5 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 2280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-4-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-4-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 9",
+      "props": {
+        "blend": "add"
+      },
+      "x": 2300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-4~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-4~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 10",
+      "props": {
+        "blend": "add"
+      },
+      "x": 2550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-5",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.3833333333333332,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 6 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 3030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-5-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.3833333333333332,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 6 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 2780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-5-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 2780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-5-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 11",
+      "props": {
+        "blend": "add"
+      },
+      "x": 2800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-5~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 3030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-5~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 12",
+      "props": {
+        "blend": "add"
+      },
+      "x": 3050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-6",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.22999999999999998,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 7 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 3530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-6-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.22999999999999998,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 7 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 3280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-6-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 3280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-6-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 13",
+      "props": {
+        "blend": "add"
+      },
+      "x": 3300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-6~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 3530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-6~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 14",
+      "props": {
+        "blend": "add"
+      },
+      "x": 3550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-7",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.07666666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 8 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 4030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-7-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": -0.07666666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 8 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 3780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-7-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 3780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-7-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 15",
+      "props": {
+        "blend": "add"
+      },
+      "x": 3800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-7~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 4030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-7~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 16",
+      "props": {
+        "blend": "add"
+      },
+      "x": 4050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-8",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.07666666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 9 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 4530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-8-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.07666666666666666,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 9 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 4280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-8-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 4280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-8-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 17",
+      "props": {
+        "blend": "add"
+      },
+      "x": 4300,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-8~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 4530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-8~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 18",
+      "props": {
+        "blend": "add"
+      },
+      "x": 4550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-9",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.22999999999999998,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.014,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 10 · core",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 5030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-9-shoulder",
+      "inputs": {
+        "centreX": 0,
+        "centreY": 0.22999999999999998,
+        "gain": 0.12,
+        "mode": "line",
+        "segments": 128,
+        "spread": 1.18,
+        "thickness": 0.06160000000000001,
+        "weightVar": 0.15,
+        "window": 0.2
+      },
+      "kind": "pass:scope",
+      "label": "Horizontal lattice rail 10 · shoulder",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 4780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-9-shoulder~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 4780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-9-shoulder~mix",
+      "inputs": {
+        "opacity": 0.2
+      },
+      "kind": "mix",
+      "label": "Mix 19",
+      "props": {
+        "blend": "add"
+      },
+      "x": 4800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-9~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 5030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "cross-line-9~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 20",
+      "props": {
+        "blend": "add"
+      },
+      "x": 5050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "crossing-accent",
+      "inputs": {
+        "division": "half",
+        "high": 1.8,
+        "low": 1.2
+      },
+      "kind": "group:video-accent",
+      "label": "Musical accent",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 4300,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-0",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-1",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.06666666666666667
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 530,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-10",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.6666666666666666
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 2780,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-11",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.7333333333333333
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 3030,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-12",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.8
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 3280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-13",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.8666666666666667
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 3530,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-14",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.9333333333333333
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 3780,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-2",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.13333333333333333
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 780,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-3",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.2
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 1030,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-4",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.26666666666666666
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 1280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-5",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.3333333333333333
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 1530,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-6",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.4
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 1780,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-7",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.4666666666666667
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 2030,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-8",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.5333333333333333
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 2280,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "line-travel-9",
+      "inputs": {
+        "high": 1.15,
+        "low": -1.15,
+        "periodBars": 4,
+        "phase": 0.6
+      },
+      "kind": "group:video-sweep",
+      "label": "Musical sweep",
+      "props": {
+        "groupVersion": 1
+      },
+      "x": 2530,
+      "y": 1420
+    },
+    {
+      "collapsed": true,
+      "id": "panel",
+      "inputs": {
+        "breathe": 0.03,
+        "cols": 2,
+        "colsJitter": 1,
+        "division": "2bar",
+        "mix": 0.85,
+        "rotateChance": 1,
+        "rotateSteps": 4,
+        "rows": 2,
+        "rowsJitter": 0,
+        "scaleJitter": 0.05
+      },
+      "kind": "pass:tile",
+      "label": "tile",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 8530,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "panel~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 8530,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "panel~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 34",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 8550,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow",
+      "inputs": {
+        "mix": 1,
+        "radius": 2.1,
+        "speed": 0.25,
+        "strength": 0.85
+      },
+      "kind": "pass:bloom",
+      "label": "bloom",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 9030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 9030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-glow~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 36",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 9050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon",
+      "inputs": {
+        "detail": 0.7,
+        "mix": 0.2,
+        "radius": 0.85,
+        "speed": 0.25,
+        "strength": 0.45
+      },
+      "kind": "pass:neon",
+      "label": "neon",
+      "props": {
+        "enabled": true,
+        "family": "operator",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 8780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 8780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "video-neon~mix",
+      "inputs": {
+        "opacity": 1
+      },
+      "kind": "mix",
+      "label": "Mix 35",
+      "props": {
+        "blend": "replace"
+      },
+      "x": 8800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "warp-0",
+      "inputs": {
+        "loomCenterX": -0.08,
+        "loomCenterY": 0,
+        "loomGain": 1.7,
+        "loomScale": 4,
+        "stereoSpread": 0.05,
+        "threadThickness": 0.6,
+        "warpDensity": 0.1,
+        "weavePeriodBars": 8,
+        "weftDensity": 0.1
+      },
+      "kind": "pass:spectral-loom",
+      "label": "Vertical lattice rails 1",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "primary",
+        "resolutionScale": 1
+      },
+      "x": 7780,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "warp-0~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 7780,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "warp-0~mix",
+      "inputs": {
+        "opacity": 0.48
+      },
+      "kind": "mix",
+      "label": "Mix 31",
+      "props": {
+        "blend": "add"
+      },
+      "x": 7800,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "warp-1",
+      "inputs": {
+        "loomCenterX": 0,
+        "loomCenterY": 0,
+        "loomGain": 1.7,
+        "loomScale": 4,
+        "stereoSpread": 0.05,
+        "threadThickness": 0.6,
+        "warpDensity": 0.15000000000000002,
+        "weavePeriodBars": 16,
+        "weftDensity": 0.1
+      },
+      "kind": "pass:spectral-loom",
+      "label": "Vertical lattice rails 2",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "secondary",
+        "resolutionScale": 1
+      },
+      "x": 8030,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "warp-1~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 8030,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "warp-1~mix",
+      "inputs": {
+        "opacity": 0.48
+      },
+      "kind": "mix",
+      "label": "Mix 32",
+      "props": {
+        "blend": "add"
+      },
+      "x": 8050,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "warp-2",
+      "inputs": {
+        "loomCenterX": 0.08,
+        "loomCenterY": 0,
+        "loomGain": 1.7,
+        "loomScale": 4,
+        "stereoSpread": 0.05,
+        "threadThickness": 0.6,
+        "warpDensity": 0.2,
+        "weavePeriodBars": 24,
+        "weftDensity": 0.1
+      },
+      "kind": "pass:spectral-loom",
+      "label": "Vertical lattice rails 3",
+      "props": {
+        "enabled": true,
+        "family": "source",
+        "palette": "accent",
+        "resolutionScale": 1
+      },
+      "x": 8280,
+      "y": 140
+    },
+    {
+      "collapsed": true,
+      "id": "warp-2~gate",
+      "inputs": {},
+      "kind": "gate",
+      "label": "Hold",
+      "props": {
+        "anchor": "start",
+        "envelope": {
+          "attackBeats": 0,
+          "holdBeats": 256,
+          "releaseBeats": 0
+        },
+        "trigger": {
+          "division": "bar",
+          "euclidK": 1,
+          "euclidN": 1,
+          "offsetSteps": 0,
+          "probability": 1
+        }
+      },
+      "x": 8280,
+      "y": 1040
+    },
+    {
+      "collapsed": true,
+      "id": "warp-2~mix",
+      "inputs": {
+        "opacity": 0.48
+      },
+      "kind": "mix",
+      "label": "Mix 33",
+      "props": {
+        "blend": "add"
+      },
+      "x": 8300,
+      "y": 840
+    },
+    {
+      "id": "~black",
+      "inputs": {},
+      "kind": "black",
+      "props": {},
+      "x": 0,
+      "y": 840
+    },
+    {
+      "id": "~output",
+      "inputs": {},
+      "kind": "output",
+      "label": "Protected output",
+      "props": {},
+      "x": 9590,
+      "y": 840
+    },
+    {
+      "collapsed": true,
+      "id": "~palette",
+      "inputs": {},
+      "kind": "palette",
+      "label": "Palette",
+      "props": {
+        "palette": {
+          "accent": {
+            "c": 0.085,
+            "h": 300,
+            "intensity": 3.4,
+            "l": 0.93
+          },
+          "bg": {
+            "c": 0.005,
+            "h": 25,
+            "intensity": 1,
+            "l": 0.02
+          },
+          "name": "Three-color crossing rails",
+          "primary": {
+            "c": 0.17,
+            "h": 25,
+            "intensity": 3.1,
+            "l": 0.84
+          },
+          "ramp": [
+            {
+              "at": 0,
+              "color": {
+                "c": 0.12,
+                "h": 25,
+                "intensity": 1,
+                "l": 0.32
+              }
+            },
+            {
+              "at": 1,
+              "color": {
+                "c": 0.19,
+                "h": 190,
+                "intensity": 1.7,
+                "l": 0.8
+              }
+            }
+          ],
+          "secondary": {
+            "c": 0.14,
+            "h": 190,
+            "intensity": 2.8,
+            "l": 0.86
+          }
+        }
+      },
+      "x": 0,
+      "y": 100
+    },
+    {
+      "id": "~post",
+      "inputs": {
+        "bloom": 0.22,
+        "exposure": 0.72,
+        "vignette": 0.15
+      },
+      "kind": "post",
+      "label": "Finish",
+      "props": {},
+      "x": 9330,
+      "y": 840
+    }
+  ],
+  "links": [
+    {
+      "from": {
+        "node": "line-travel-0",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-0",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-0",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-0-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "~black",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-0-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-0-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-0-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-0-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-0-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-0-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-0~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-0",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-0~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-0~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-0~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-1",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-1",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-1",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-1-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-0~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-1-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-1-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-1-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-1-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-1-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-10",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-10",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-10",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-10-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-9~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-10-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-10-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-10-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-10-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-10-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-10-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-10~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-10",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-10~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-10~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-10~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-11",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-11",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-11",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-11-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-10~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-11-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-11-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-11-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-11-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-11-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-11-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-11~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-11",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-11~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-11~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-11~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-12",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-12",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-12",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-12-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-11~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-12-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-12-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-12-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-12-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-12-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-12-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-12~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-12",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-12~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-12~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-12~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-13",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-13",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-13",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-13-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-12~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-13-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-13-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-13-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-13-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-13-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-13-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-13~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-13",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-13~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-13~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-13~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-14",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-14",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-14",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-14-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-13~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-14-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-14-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-14-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-14-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-14-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-14-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-14~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-14",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-14~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-14~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-14~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-1-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-1~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-1",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-1~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-1~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-1~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-2",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-2",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-2",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-2-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-1~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-2-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-2-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-2-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-2-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-2-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-2-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-2~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-2",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-2~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-2~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-2~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-3",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-3",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-3",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-3-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-2~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-3-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-3-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-3-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-3-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-3-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-3-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-3~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-3",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-3~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-3~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-3~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-4",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-4",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-4",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-4-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-3~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-4-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-4-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-4-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-4-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-4-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-4-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-4~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-4",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-4~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-4~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-4~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-5",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-5",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-5",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-5-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-4~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-5-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-5-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-5-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-5-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-5-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-5-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-5~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-5",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-5~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-5~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-5~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-6",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-6",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-6",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-6-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-5~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-6-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-6-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-6-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-6-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-6-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-6-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-6~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-6",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-6~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-6~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-6~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-7",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-7",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-7",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-7-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-6~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-7-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-7-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-7-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-7-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-7-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-7-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-7~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-7",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-7~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-7~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-7~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-8",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-8",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-8",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-8-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-7~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-8-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-8-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-8-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-8-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-8-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-8-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-8~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-8",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-8~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-8~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-8~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-9",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-9",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "line-travel-9",
+        "socket": "value"
+      },
+      "to": {
+        "node": "cross-line-9-shoulder",
+        "socket": "centreY"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-8~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-9-shoulder~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-9-shoulder",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-9-shoulder~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-9-shoulder~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-9-shoulder~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-9-shoulder~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-9~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-9",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "cross-line-9~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-9~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "cross-line-9~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-2~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "panel",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-2~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "panel~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "panel",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "panel~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "panel~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "panel~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-glow~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "panel~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "panel~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "video-neon~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "video-neon~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "cross-line-14~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "warp-0~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-0",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "warp-0~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-0~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "warp-0~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "crossing-accent",
+        "socket": "value"
+      },
+      "to": {
+        "node": "warp-1",
+        "socket": "loomGain"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-0~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "warp-1~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-1",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "warp-1~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-1~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "warp-1~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-1~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "warp-2~mix",
+        "socket": "a"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-2",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "warp-2~mix",
+        "socket": "b"
+      }
+    },
+    {
+      "from": {
+        "node": "warp-2~gate",
+        "socket": "gate"
+      },
+      "to": {
+        "node": "warp-2~mix",
+        "socket": "factor"
+      }
+    },
+    {
+      "from": {
+        "node": "~post",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~output",
+        "socket": "in"
+      }
+    },
+    {
+      "from": {
+        "node": "video-glow~mix",
+        "socket": "frame"
+      },
+      "to": {
+        "node": "~post",
+        "socket": "in"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "color": "#569276",
+      "h": 780,
+      "id": "music",
+      "label": "Music · editable musical groups",
+      "note": "Absolute beat clock; no wall time and no accumulated parameter writes.",
+      "w": 9930,
+      "x": -40,
+      "y": 1380
+    },
+    {
+      "color": "#6864b8",
+      "h": 1300,
+      "id": "picture",
+      "label": "Picture · Prismatic Switchyard",
+      "note": "Bright horizontal scope rails cross full-frame vertical warp lines; phase-offset rows translate through a three-colour lattice.",
+      "w": 9930,
+      "x": -40,
+      "y": 40
+    }
+  ],
+  "groups": [
+    {
+      "id": "video-accent",
+      "name": "Musical accent",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": "beat",
+            "drivable": false,
+            "label": "Division",
+            "name": "division",
+            "targets": [
+              {
+                "node": "pulse",
+                "path": [
+                  "division"
+                ]
+              }
+            ],
+            "type": "text"
+          },
+          {
+            "default": 0.025,
+            "drivable": true,
+            "label": "Attack (beats)",
+            "name": "attack",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "attack"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Hold (beats)",
+            "name": "hold",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "hold"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.6,
+            "drivable": true,
+            "label": "Release (beats)",
+            "name": "release",
+            "targets": [
+              {
+                "node": "envelope",
+                "socket": "release"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.8,
+            "drivable": true,
+            "label": "Rest value",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 1.2,
+            "drivable": true,
+            "label": "Accent value",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "envelope",
+          "inputs": {
+            "attack": 0.025,
+            "hold": 0.08,
+            "release": 0.6
+          },
+          "kind": "sig:envelope",
+          "props": {},
+          "x": 250,
+          "y": 40
+        },
+        {
+          "id": "pulse",
+          "inputs": {},
+          "kind": "sig:pulse",
+          "label": "Musical pulse",
+          "props": {
+            "division": "beat",
+            "euclidK": 1,
+            "euclidN": 1,
+            "offsetSteps": 0,
+            "probability": 1
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 1.2,
+            "toMin": 0.8
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 500,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "pulse",
+            "socket": "trigger"
+          },
+          "to": {
+            "node": "envelope",
+            "socket": "trigger"
+          }
+        },
+        {
+          "from": {
+            "node": "envelope",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 440,
+          "id": "accent-body",
+          "label": "Pulse → envelope → authored range",
+          "w": 780,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "video-sweep",
+      "name": "Musical sweep",
+      "version": 1,
+      "interface": {
+        "inputs": [
+          {
+            "default": 2,
+            "drivable": true,
+            "label": "Period (bars)",
+            "name": "periodBars",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "periodBars"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0,
+            "drivable": true,
+            "label": "Phase",
+            "name": "phase",
+            "targets": [
+              {
+                "node": "lfo",
+                "socket": "phase"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 0.08,
+            "drivable": true,
+            "label": "Start",
+            "name": "low",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMin"
+              }
+            ],
+            "type": "signal"
+          },
+          {
+            "default": 2.2,
+            "drivable": true,
+            "label": "End",
+            "name": "high",
+            "targets": [
+              {
+                "node": "range",
+                "socket": "toMax"
+              }
+            ],
+            "type": "signal"
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Value",
+            "name": "value",
+            "source": {
+              "node": "range",
+              "socket": "result"
+            },
+            "type": "signal"
+          }
+        ]
+      },
+      "nodes": [
+        {
+          "id": "lfo",
+          "inputs": {
+            "periodBars": 2,
+            "phase": 0
+          },
+          "kind": "sig:lfo",
+          "props": {
+            "shape": "saw"
+          },
+          "x": 0,
+          "y": 40
+        },
+        {
+          "id": "range",
+          "inputs": {
+            "fromMax": 1,
+            "fromMin": 0,
+            "toMax": 2.2,
+            "toMin": 0.08
+          },
+          "kind": "sig:map-range",
+          "props": {
+            "clamp": true
+          },
+          "x": 250,
+          "y": 40
+        }
+      ],
+      "links": [
+        {
+          "from": {
+            "node": "lfo",
+            "socket": "value"
+          },
+          "to": {
+            "node": "range",
+            "socket": "value"
+          }
+        }
+      ],
+      "frames": [
+        {
+          "color": "#569276",
+          "h": 410,
+          "id": "sweep-body",
+          "label": "Absolute bar phase → geometry range",
+          "w": 530,
+          "x": -30,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "view": {
+    "x": 40,
+    "y": 40,
+    "zoom": 0.125
+  },
+  "meta": {
+    "migratedFrom": "preset-v1"
+  }
+}

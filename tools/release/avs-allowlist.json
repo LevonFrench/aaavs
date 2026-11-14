@@ -1,0 +1,76 @@
+{
+  "format": "aaavs-release-avs",
+  "version": 1,
+  "presets": [
+    {
+      "collection": "community-picks",
+      "fileName": "UnConeD - Daedalus.avs",
+      "sha256": "c1764aa3728d3e9e4fbbc9ab100b11aa68ba064621c480bd6dffd3b614a9e504",
+      "bytes": 22230,
+      "author": "Steven Wittens (UnConeD)",
+      "site": "www.acko.net",
+      "notice": "(c) Steven Wittens / UnConeD\nsteven @ acko dot net - www.acko.net\n\nIf you wish to use any part (or the whole) of this preset in your own presets, packs or in another medium, you must include my name as a clear credit reference. Including my contact information/website address is not required, but appreciated.\nException to the above: you may display these presets as a projection at parties, raves or clubs without credit reference on-screen.",
+      "boot": true
+    },
+    {
+      "collection": "community-picks",
+      "fileName": "UnConeD - Butterfly Caught.avs",
+      "sha256": "ef18a57f8e7a0d419ed3e4e7a514d046f53146b4df4f9bfdce6262e1a235e467",
+      "bytes": 16570,
+      "author": "Steven Wittens (UnConeD)",
+      "site": "www.acko.net",
+      "notice": "(c) Steven Wittens / UnConeD\nsteven @ acko dot net - www.acko.net\n\nIf you wish to use any part (or the whole) of this preset in your own presets, packs or in another medium, you must include my name as a clear credit reference. Including my contact information/website address is not required, but appreciated.\nException to the above: you may display these presets as a projection at parties, raves or clubs without credit reference on-screen.",
+      "boot": false
+    },
+    {
+      "collection": "community-picks",
+      "fileName": "UnConeD - Don't Trip and Drive.avs",
+      "sha256": "7d9151648e671809068602d5da83417b61444aa853f88788c7366a09ecd5448a",
+      "bytes": 89431,
+      "author": "Steven Wittens (UnConeD)",
+      "site": "www.acko.net",
+      "notice": "(c) Steven Wittens / UnConeD\nsteven @ acko dot net - www.acko.net\n\nIf you wish to use any part (or the whole) of this preset in your own presets, packs or in another medium, you must include my name as a clear credit reference. Including my contact information/website address is not required, but appreciated.\nException to the above: you may display these presets as a projection at parties, raves or clubs without credit reference on-screen.",
+      "boot": false
+    },
+    {
+      "collection": "community-picks",
+      "fileName": "UnConeD - Goldie.avs",
+      "sha256": "748349bca7adbce4b83ab77df0c50d8f2bd4154e6e7e125fa97c656a170571a5",
+      "bytes": 45582,
+      "author": "Steven Wittens (UnConeD)",
+      "site": "www.acko.net",
+      "notice": "(c) Steven Wittens / UnConeD\nsteven @ acko dot net - www.acko.net\n\nIf you wish to use any part (or the whole) of this preset in your own presets, packs or in another medium, you must include my name as a clear credit reference. Including my contact information/website address is not required, but appreciated.\nException to the above: you may display these presets as a projection at parties, raves or clubs without credit reference on-screen.",
+      "boot": false
+    },
+    {
+      "collection": "community-picks",
+      "fileName": "UnConeD - Seismogrid.avs",
+      "sha256": "84e98997c3ace0ac7da05d3381e4ca68acb9076a01511de6becd71da6f638a4b",
+      "bytes": 9257,
+      "author": "Steven Wittens (UnConeD)",
+      "site": "www.acko.net",
+      "notice": "(c) Steven Wittens / UnConeD\nsteven @ acko dot net - www.acko.net\n\nIf you wish to use any part (or the whole) of this preset in your own presets, packs or in another medium, you must include my name as a clear credit reference. Including my contact information/website address is not required, but appreciated.\nException to the above: you may display these presets as a projection at parties, raves or clubs without credit reference on-screen.",
+      "boot": false
+    },
+    {
+      "collection": "community-picks",
+      "fileName": "UnConeD - Silk Strings.avs",
+      "sha256": "7f52861038979a50a419ba6e19ecd0bd974a4b7b0c1dacdf6db10066498ec9fe",
+      "bytes": 26455,
+      "author": "Steven Wittens (UnConeD)",
+      "site": "www.acko.net",
+      "notice": "(c) Steven Wittens / UnConeD\nsteven @ acko dot net - www.acko.net\n\nIf you wish to use any part (or the whole) of this preset in your own presets, packs or in another medium, you must include my name as a clear credit reference. Including my contact information/website address is not required, but appreciated.\nException to the above: you may display these presets as a projection at parties, raves or clubs without credit reference on-screen.",
+      "boot": false
+    },
+    {
+      "collection": "community-picks",
+      "fileName": "UnConeD - Tokyo Bullet.avs",
+      "sha256": "fd2ed0d901228661b13f74a02bfa9fc33d08e1d1cf47cf372b44d762a2a4c998",
+      "bytes": 76439,
+      "author": "Steven Wittens (UnConeD)",
+      "site": "www.acko.net",
+      "notice": "(c) Steven Wittens / UnConeD\nsteven @ acko dot net - www.acko.net\n\nIf you wish to use any part (or the whole) of this preset in your own presets, packs or in another medium, you must include my name as a clear credit reference. Including my contact information/website address is not required, but appreciated.\nException to the above: you may display these presets as a projection at parties, raves or clubs without credit reference on-screen.",
+      "boot": false
+    }
+  ]
+}

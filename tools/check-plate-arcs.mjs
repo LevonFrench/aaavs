@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import { build } from 'esbuild';
+const b=await build({stdin:{contents:`export {planShow} from './src/show/plan.ts'; export {HAUL_SHOW} from './src/shows/haul/show-def.ts'; export {dropBoundary} from './src/transition-structure.ts';`,resolveDir:process.cwd(),loader:'ts'},bundle:true,format:'esm',write:false});
+const {planShow,HAUL_SHOW,dropBoundary}=await import(`data:text/javascript;base64,${Buffer.from(b.outputFiles[0].text).toString('base64')}`);
+const map={duration:64,bpm:120,beats:Array.from({length:128},(_,i)=>i/2),downbeats:Array.from({length:33},(_,i)=>i*2),sections:[{name:'groove',role:'groove',start:0,end:32},{name:'drop',role:'drop',start:32,end:64}],confidence:{tempo:1,downbeat:1,sections:1}};
+assert(dropBoundary(map,32)); assert(!dropBoundary(map,32.3));
+const variants=Array.from({length:24},(_,i)=>planShow(map,HAUL_SHOW,{title:`song ${i}`}));
+assert(new Set(variants.map(p=>p.map(e=>e.id).join(','))).size>1,'song identity varies choices');
+assert.deepEqual(variants[4],planShow(map,HAUL_SHOW,{title:'song 4'}));
+assert(variants.every(p=>p.filter(e=>e.role==='drop').every(e=>e.params.enterFull===true)));
+console.log('PASS plate arcs: drop opening and deterministic song variety');
