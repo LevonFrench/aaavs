@@ -1,9 +1,9 @@
 {
   "format": "aaavs-public-export",
   "version": 1,
-  "sourceCommit": "5693983f780db810e216838e06943a4ba301ead3",
+  "sourceCommit": "8bdcc9498aa85750f3db656aab10fcf62e286172",
   "fileCount": 1754,
-  "totalBytes": 55543471,
+  "totalBytes": 55543158,
   "files": [
     {
       "path": ".gitattributes",
@@ -22,8 +22,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 4283,
-      "sha256": "3b015b4a6c1d9b1ae9581ad6b52068a9a6f238b74af9f4210a17a92fe9cfde3f"
+      "bytes": 4290,
+      "sha256": "e26a3091d9da3c5de1ff1edc9c6728b7278cbdea360135e339876a33cd202ccc"
     },
     {
       "path": "LICENSE",
@@ -602,8 +602,8 @@
     },
     {
       "path": "docs/RELEASE-0.1.0.md",
-      "bytes": 2741,
-      "sha256": "53afa512c4b1b608e3736f3de6a7934450e7a0d8d43c45b528fc6c083aa1fde5"
+      "bytes": 2868,
+      "sha256": "ac0801660d70b446fd11ad2effb07c219e909639903c9896d7753b545e87e258"
     },
     {
       "path": "docs/REMASTER-CREDITS.md",
@@ -3087,8 +3087,8 @@
     },
     {
       "path": "src/avs-render.worker.ts",
-      "bytes": 35514,
-      "sha256": "770df4f17ce074fbc0196d9024825e3089259798ffecb6451aaf2bd7b687ef47"
+      "bytes": 34880,
+      "sha256": "18b30dc3869ace48d5bdcac4f10d9a3a7be7dfe422b8d6777e09b014814373af"
     },
     {
       "path": "src/avs-worker-client.ts",
@@ -6922,8 +6922,8 @@
     },
     {
       "path": "tools/check-release-collection.mjs",
-      "bytes": 7052,
-      "sha256": "5c66099c12e4bcc6379e2108f9c3c255494538e6631d66296df5bc4ea2be05b5"
+      "bytes": 7188,
+      "sha256": "e2e2259a700faffc80d8ffb0b254fd6f883edc9d935954d1058520312a440ae7"
     },
     {
       "path": "tools/check-release-evidence.mjs",
@@ -6942,8 +6942,8 @@
     },
     {
       "path": "tools/check-release-package.mjs",
-      "bytes": 15546,
-      "sha256": "f08c68d3f737a055a80d319104c869b4502560ddedd1f54cb91ce892a33a460f"
+      "bytes": 15583,
+      "sha256": "74128a98d72a0b40f40f582538e163ca68e7f729c2c8fbf92fa1c664faeba077"
     },
     {
       "path": "tools/check-remaster-resolution.mjs",
@@ -7392,8 +7392,8 @@
     },
     {
       "path": "tools/install-release-collection.mjs",
-      "bytes": 6420,
-      "sha256": "f7c4255ffea5644271668c928c3ccd33d30d60bd57a6465e383d43a8fdddc1ce"
+      "bytes": 6434,
+      "sha256": "d6d3df3819120c1482d9aa091475fea2ed3c35b20e0b8a4cd61f277158a33d92"
     },
     {
       "path": "tools/install-release-remastered.mjs",

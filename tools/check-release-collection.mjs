@@ -24,9 +24,10 @@ try {
   const collection = path.join(scratch, 'fresh collection');
   const result = await installReleaseCollection(collection);
   const remasteredManifest = releaseRemasteredManifest(), remasteredCount = remasteredManifest.count;
-  assert.deepEqual(result.counts, { avs: 7 + remasteredCount, nerv: 16, show: 42 }); checks++;
+  assert.deepEqual(result.counts, { avs: 7 + remasteredCount, nerv: 16, show: 56 }); checks++;
   const catalogFile = path.join(collection, 'catalog', 'presets.json'), catalog = JSON.parse(readFileSync(catalogFile, 'utf8'));
-  check(catalog.presets.length === 65 + remasteredCount, 'collection rows: 65 plus the remastered set');
+  check(catalog.presets.length === 79 + remasteredCount, 'collection rows: 79 plus the remastered set');
+  check(catalog.presets.filter(row => row.kind === 'show' && row.folder === 'Night Desk').length === 14, 'fourteen Night Desk plates');
   check(catalog.presets.filter(row => row.kind === 'avs' && row.folder !== 'REMASTERED').length === 7, 'seven allowlisted AVS rows outside REMASTERED');
   for (const item of remasteredManifest.presets) {
     const row = catalog.presets.find(entry => entry.sha256 === item.sha256), bytes = readFileSync(path.join(collection, 'presets', 'unique', 'REMASTERED', item.file));
@@ -61,7 +62,7 @@ try {
   await assert.rejects(installReleaseCollection(poisoned), /link|redirect|reparse/i); checks++;
   check(readFileSync(sentinel, 'utf8') === 'poison' && readdirSync(sentinelDir).length === 1, 'poisoned target was not traversed or modified');
   assert.deepEqual(await installReleaseCollection(collection, { ifMissing: true }), { skipped: true, reason: 'collection already exists' }); checks++;
-  console.log(`release-collection: PASS (${checks} checks; 7 AVS plus ${remasteredCount} REMASTERED, 16 NERV, 42 show; poisoned-link refusal)`);
+  console.log(`release-collection: PASS (${checks} checks; 7 AVS plus ${remasteredCount} REMASTERED, 16 NERV, 56 show; poisoned-link refusal)`);
 } finally {
   for (const link of [poisoned, nestedLink]) {
     if (!link) continue;

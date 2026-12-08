@@ -8,7 +8,7 @@ import { installShowPresets } from './install-show-presets.mjs';
 import { installReleaseRemastered, releaseRemasteredManifest } from './install-release-remastered.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const SHOWS = ['cinema', 'haul', 'type-wall', 'vj'];
+const SHOWS = ['cinema', 'haul', 'type-wall', 'vj', 'night-desk'];
 function protectedCollectionPath() {
   try {
     const commonDir = execFileSync('git', ['rev-parse', '--git-common-dir'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
@@ -67,9 +67,9 @@ export async function installReleaseCollection(target, { ifMissing = false } = {
   const catalog = path.join(collection, 'catalog', 'presets.json'); noLinks(catalog);
   const parsed = JSON.parse(readFileSync(catalog, 'utf8'));
   const counts = Object.fromEntries(["avs", "nerv", "show"].map(kind => [kind, parsed.presets.filter(row => row.kind === kind).length]));
-  const remastered = releaseRemasteredManifest().count, expectedAvs = 7 + remastered, expectedTotal = expectedAvs + 16 + 42;
+  const remastered = releaseRemasteredManifest().count, expectedAvs = 7 + remastered, expectedTotal = expectedAvs + 16 + 56;
   if (parsed.presets.length !== expectedTotal) throw new Error(`Expected ${expectedTotal} release collection rows, found ${parsed.presets.length}: ${JSON.stringify(counts)}`);
-  if (counts.avs !== expectedAvs || counts.nerv !== 16 || counts.show !== 42) throw new Error(`Unexpected release collection counts: ${JSON.stringify(counts)}`);
+  if (counts.avs !== expectedAvs || counts.nerv !== 16 || counts.show !== 56) throw new Error(`Unexpected release collection counts: ${JSON.stringify(counts)}`);
   if (parsed.presets.filter(row => row.folder === 'REMASTERED').length !== remastered) throw new Error('Release collection REMASTERED folder row count differs from the manifest');
   const ratings = path.join(collection, 'catalog', 'ratings.lock'); noLinks(ratings); if (existsSync(ratings)) { if (!lstatSync(ratings).isFile()) throw new Error('Unexpected ratings lock object'); unlinkSync(ratings); }
   const dependencies = JSON.parse(readFileSync(path.join(collection, 'catalog', 'dependencies.json'), 'utf8'));

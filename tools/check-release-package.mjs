@@ -97,7 +97,7 @@ if (files.some(rel => rel.toLowerCase().endsWith('.bmp'))) fail('BMP files are f
 const catalog = JSON.parse(readFileSync(path.join(packageRoot,'avs presets','catalog','presets.json'),'utf8'));
 const validation = JSON.parse(readFileSync(path.join(packageRoot,'avs presets','catalog','parser-validation.json'),'utf8'));
 const counts = Object.fromEntries(['avs','nerv','show'].map(kind=>[kind,catalog.presets.filter(row=>row.kind===kind).length]));
-const remasteredManifest = releaseRemasteredManifest(), expectedCounts = {avs:7+remasteredManifest.count,nerv:16,show:42};
+const remasteredManifest = releaseRemasteredManifest(), expectedCounts = {avs:7+remasteredManifest.count,nerv:16,show:56};
 if (JSON.stringify(counts) !== JSON.stringify(expectedCounts)) fail(`Unexpected collection counts: ${JSON.stringify(counts)}`);
 const allowlist = JSON.parse(readFileSync(path.join(root,'tools/release/avs-allowlist.json'),'utf8'));
 const allowedHashes = new Set(allowlist.presets.map(row=>row.sha256));
@@ -150,7 +150,7 @@ if (!structuralOnly) {
 const built=await build({entryPoints:[path.join(root,'src/avs/local-collection.ts')],bundle:true,format:'esm',platform:'node',target:'es2022',write:false,logLevel:'silent'});
 const local=await import(`data:text/javascript;base64,${Buffer.from(built.outputFiles[0].text).toString('base64')}`);
 const parsed=local.parseLocalAvsCatalog(catalog,validation,'http://127.0.0.1/');
-if(parsed.length!==expectedCounts.avs+58||parsed.filter(row=>row.kind==='avs').length!==expectedCounts.avs)fail(`parseLocalAvsCatalog rejected release rows (${parsed.length})`);
+if(parsed.length!==expectedCounts.avs+expectedCounts.nerv+expectedCounts.show||parsed.filter(row=>row.kind==='avs').length!==expectedCounts.avs)fail(`parseLocalAvsCatalog rejected release rows (${parsed.length})`);
 const child=spawn(process.execPath,['tools/serve.mjs'],{cwd:packageRoot,env:{...process.env,PORT:'0',AAAVS_OSC_PORT:'0'},stdio:['ignore','pipe','pipe'],windowsHide:true});
 const captured={text:''};child.stdout.on('data',chunk=>captured.text+=chunk.toString());child.stderr.on('data',chunk=>captured.text+=chunk.toString());
 try {

@@ -1,6 +1,6 @@
 # AAAVS v0.1.0
 
-**Release status: candidate in preparation.** This page is the proposed release text; it is not a claim that the release gate, package scan, builds, or visual review have completed.
+**Release status: released on 2026-12-07.**
 
 ## Highlights
 
@@ -26,4 +26,6 @@ Command Center menu and folder labels are neutral. Its internal show and plate I
 
 ## Verification and acceptance
 
-The release candidate is not ready to tag until `npm run release:verify`, the builds, software still review, and package inspection complete with saved logs. Final D3D11 per-plate measurements are pending a quiet benchmark window. Visual review of the Type FX shaders and the Command Center plates is still pending. Hardware GPU evidence and visual review are recorded separately from CPU checks and builds.
+Checked for this release on the public source tree, in public mode: the static checks and the privacy scan, the three builds and the public-name scan, the CPU check chain (fast, corpus and MPC host checks) against its reviewed list of skipped checks, and the Windows package, built from the public tree and inspected again after extraction.
+
+Not part of this release check: the native conformance run, which needs the MPC-HC sources; final D3D11 per-plate measurements and hardware GPU benchmarks; and a recorded visual review of the Type FX shaders and the Command Center plates. Hardware GPU evidence and visual review are recorded separately from CPU checks and builds.

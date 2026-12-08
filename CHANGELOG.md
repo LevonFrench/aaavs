@@ -2,7 +2,7 @@
 
 This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Entries describe repository features; they do not imply that release verification has passed.
 
-## [0.1.0] - TBD
+## [0.1.0] - 2026-12-07
 
 ### Player
 
